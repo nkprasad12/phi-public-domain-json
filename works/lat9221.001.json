@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat9221.001",
+  "authorCode": "9221",
+  "workCode": "001",
+  "author": "Paulus Quaestor",
+  "title": "Carmina",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["1", "t"], [{"text": "GRATIARUM ACTIO", "scopes": [1]}, " "]],
+    [["1", "1"], "oceanum rapidis linquens repetensque quadrigis ", {"0xe3": "Aldhelmus 87,29Ehw.", "0xfa": "1"}],
+    [["2", "t"], [{"text": "INCERTAE SEDIS", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "1"}],
+    [["2", "1"], "Tartaream in sedem sequitur nova nupta maritum ", {"0xe3": "Aldhelmus 79,16Ehw.", "0xfa": "2"}],
+    [["3", "1"], "Arbiter aurarum qui fluctibus imperat atris  ", {"0xe3": "Aldhelmus 86,29Ehw.", "0xfa": "3"}]
+  ]
+}

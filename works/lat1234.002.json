@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1234.002",
+  "authorCode": "1234",
+  "workCode": "002",
+  "author": "Didascaliae et Argum. in Plautum",
+  "title": "Asinaria",
+  "edition": {
+    "publishedTitle": "Plauti Comoediae. Vol. 1",
+    "editor": "F. Leo",
+    "publishedYear": 1895,
+    "sourceEdition": "Plauti Comoediae. Vol. 1, ed. F. Leo, 1895",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "argument",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "ASINARIA", "scopes": [1]}, " "]],
+    [["ar", "t"], [{"text": "ARGVMENTVM", "scopes": [1]}, " "]],
+    [["ar", "1"], [{"text": "A", "fonts": [1]}, "manti argento filio auxiliarier "]],
+    [["ar", "2"], [{"text": "S", "fonts": [1]}, "ub império vivens volt senex uxorio. "]],
+    [["ar", "3"], [{"text": "I", "fonts": [1]}, "taque ob asinos relatum pretium Saureae "]],
+    [["ar", "4"], [{"text": "N", "fonts": [1]}, "umerari iussit servolo Leonidae. "]],
+    [["ar", "5"], [{"text": "A", "fonts": [1]}, "d amicam id fertur. cedit noctem filius. "]],
+    [["ar", "6"], [{"text": "R", "fonts": [1]}, "ivalis amens ob praereptam mulierem, "]],
+    [["ar", "7"], [{"text": "I", "fonts": [1]}, "s rem omnem uxori per parasitum nuntiat. "]],
+    [["ar", "8"], [{"text": "A", "fonts": [1]}, "ccurrit uxor ac virum e lustris rapit. "]]
+  ]
+}

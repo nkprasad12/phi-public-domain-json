@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1377.008",
+  "authorCode": "1377",
+  "workCode": "008",
+  "author": "Fragmenta Bobiensia",
+  "title": "De Metris",
+  "edition": {
+    "publishedTitle": "Grammatici Latini ex Recensione Henrici Keilii. Vol. 6",
+    "editor": "H. Keil",
+    "publishedYear": 1874,
+    "sourceEdition": "Grammatici Latini ex Recensione Henrici Keilii. Vol. 6, ed. H. Keil, 1874",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "page",
+    "line"
+  ],
+  "lines": [
+    [["629", "t"], [{"text": "DE METRIS", "scopes": [1]}, " "]],
+    [["629", "9"], "Metrum phalaecium pedibus his constat, spondeo, dactylo et tribus "],
+    [["629", "10"], "trochaeis. "],
+    [["629", "11"], "Metrum asclepiadeum [dodecasyllabum] his pedibus constat, spondeo, "],
+    [["629", "12"], "duobus choriambis et pyrrichio sive iambo, quia ultima indifferenter "],
+    [["629", "13"], "accipitur. "],
+    [["629", "14"], "Metrum glyconium his pedibus constat, spondeo, choriambo, pyrrichio "],
+    [["629", "15"], "sive iambo. "],
+    [["629", "16"], "Metrum pherecratium ⟨constat⟩ spondeo, choriambo et syllaba. "],
+    [["629", "17"], "Metrum alcaicum constat penthemimeri iambica et duobus dactylis. "],
+    [["629", "18"], "item sequentes versus sive hypercatalectus iambicus sive pindaricus, qui "],
+    [["629", "19"], "est logaoedicus. constat hypercatalectus iambicus inparibus spondiis, "],
+    [["629", "20"], "paribus iambis. pindaricus constat duobus dactylis et duobus iambis. "],
+    [["629", "21"], "Metrum sapphicum constat paeone II, choriambo, bacchio sive amphi‐"],
+    [["629", "22"], "brachi. quartus versus dactylo et spondio, qui vocatur adonius.  "]
+  ]
+}

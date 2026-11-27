@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0043.003",
+  "authorCode": "0043",
+  "workCode": "003",
+  "author": "Quintus Ennius",
+  "title": "Praetextae",
+  "edition": {
+    "publishedTitle": "Scaenicae Romanorum Poesis Fragmenta. Vol. 1",
+    "editor": "O. Ribbeck",
+    "publishedYear": 1897,
+    "sourceEdition": "Scaenicae Romanorum Poesis Fragmenta. Vol. 1, ed. O. Ribbeck, 1897",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["t1"], [{"text": "PRAETEXTAE", "scopes": [1]}, " "]],
+    [["t2"], [{"text": "AMBRACIA", "scopes": [1]}, " "]],
+    [["1"], "Ésse per gentés cluebat ómnium misérrimus. ", {"0xe3": "Non. 88M", "0xfa": "1"}],
+    [["2"], "Béne mones, tute ípse cunctas caúte: o uide fortém uirum!  ", {"0xe3": "Non. 469M", "0xfa": "2"}],
+    [["3"], "⟨Iám⟩ agros audacés depopulant sérui dominorúm domi. ", {"0xe3": "Non. 471M", "0xfa": "3"}],
+    [["4"], ". . et aequora salsa ueges ingentibus uentis. ", {"0xe3": "Non. 183M", "0xfa": "4"}],
+    [["t3"], [{"text": "SABINAE", "scopes": [1]}, " "], {"0xe3": "Non. 183M", "0xfa": "4"}],
+    [["5"], "Cum spólia generis détraxeritis, quám, ⟨patres⟩, ", {"0xe3": "Iul. Victor R.L.M. 402Halm", "0xfa": "5"}],
+    [["6"], "Inscríptionem dábitis? ", {"0xe3": "Iul. Victor R.L.M. 402Halm", "0xfa": "5"}]
+  ]
+}

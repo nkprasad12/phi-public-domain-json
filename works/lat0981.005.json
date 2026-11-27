@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0981.005",
+  "authorCode": "0981",
+  "workCode": "005",
+  "author": "Gaius Asinius Pollio",
+  "title": "Historiae",
+  "edition": {
+    "publishedTitle": "Historicorum Romanorum Reliquiae. Vol. 2",
+    "editor": "H. Peter",
+    "publishedYear": 1906,
+    "sourceEdition": "Historicorum Romanorum Reliquiae. Vol. 2, ed. H. Peter, 1906",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "HISTORIAE", "scopes": [1]}, " "]],
+    [["5", "1"], "Huius ergo uiri tot tantisque operibus mansuri in omne aeuum praedicare ", {"0xe3": "Sen. Suas. 6.24", "0xfa": "1"}],
+    [["5", "2"], "de ingenio atque industria superua⟨cuum est⟩. natura autem atque ", {"0xe3": "Sen. Suas. 6.24", "0xfa": "1"}],
+    [["5", "3"], "fortuna pariter obsecuta est ei, si quidem facies decora ad senec‐", {"0xe3": "Sen. Suas. 6.24", "0xfa": "1"}],
+    [["5", "4"], "tutem prosperaque permansit ualetudo, tum pax diutina, cuius ", {"0xe3": "Sen. Suas. 6.24", "0xfa": "1"}],
+    [["5", "5"], "instructus erat artibus, contigit. namque ad priscam seueritatem ", {"0xe3": "Sen. Suas. 6.24", "0xfa": "1"}],
+    [["5", "6"], "iudiciis exactis maxima noxiorum multitudo prouenit, quos ob‐", {"0xe3": "Sen. Suas. 6.24", "0xfa": "1"}],
+    [["5", "7"], "strictos patrocinio incolumes plerosque habebat. iam felicissima ", {"0xe3": "Sen. Suas. 6.24", "0xfa": "1"}],
+    [["5", "8"], "consulatus ei sors petendi et gerendi (magna munera deum!) ", {"0xe3": "Sen. Suas. 6.24", "0xfa": "1"}],
+    [["5", "9"], "consilio industriaque: utinam moderatius secundas res et fortius ", {"0xe3": "Sen. Suas. 6.24", "0xfa": "1"}],
+    [["5", "10"], "aduersas ferre potuisset! namque utraeque cum euenerant ei, ", {"0xe3": "Sen. Suas. 6.24", "0xfa": "1"}],
+    [["5", "11"], "mutari eas non posse rebatur. inde sunt inuidiae tempestates ", {"0xe3": "Sen. Suas. 6.24", "0xfa": "1"}],
+    [["5", "12"], "coortae graues in eum certiorque inimicis adgrediendi fiducia; ", {"0xe3": "Sen. Suas. 6.24", "0xfa": "1"}],
+    [["5", "13"], "maiore enim simultates adpetebat animo quam gerebat. sed quando ", {"0xe3": "Sen. Suas. 6.24", "0xfa": "1"}],
+    [["5", "14"], "mortalium nulli uirtus perfecta contigit, qua maior pars uitae ", {"0xe3": "Sen. Suas. 6.24", "0xfa": "1"}],
+    [["5", "15"], "atque ingenii stetit, ea iudicandum de homine est. atque ego ", {"0xe3": "Sen. Suas. 6.24", "0xfa": "1"}],
+    [["5", "16"], "ne miserandi quidem exitus eum fuisse iudicarem, nisi ipse tam ", {"0xe3": "Sen. Suas. 6.24", "0xfa": "1"}],
+    [["5", "17"], "miseram mortem putasset. ", {"0xe3": "Sen. Suas. 6.24", "0xfa": "1"}],
+    [["8", "1"], "Cuius experta uirtus bello Germaniae traducta ad custodiam Illyrici est. ", {"0xe3": "Prisc. GL 2.386K", "0xfa": "2"}]
+  ]
+}

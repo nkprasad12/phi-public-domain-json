@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0514.001",
+  "authorCode": "0514",
+  "workCode": "001",
+  "author": "Egnatius",
+  "title": "De Rerum Natura",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "De rerum natura liber I", "scopes": [1]}, " "]],
+    [["1", "1"], "Denique Mulciber ipse ferens altissima caeli ", {"0xe3": "Macr. Sat. 6.5.2", "0xfa": "1"}],
+    [["1", "2"], "†contingunt  ", {"0xe3": "Macr. Sat. 6.5.2", "0xfa": "1"}],
+    [["2", "1"], "Roscida noctivagis astris labentibus Phoebe ", {"0xe3": "Macr. Sat. 6.5.12", "0xfa": "2"}],
+    [["2", "2"], "pulsa loco cessit concedens lucibus altis. ", {"0xe3": "Macr. Sat. 6.5.12", "0xfa": "2"}]
+  ]
+}

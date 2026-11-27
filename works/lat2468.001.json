@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat2468.001",
+  "authorCode": "2468",
+  "workCode": "001",
+  "author": "Aurelius Augustinus",
+  "title": "Laus Cerei",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["t"], [{"text": "Laus Cerei", "scopes": [1]}, " "]],
+    [["1"], "Haec tua sunt, bona sunt, quia tu bonus ista creasti. ", {"0xe3": "August. C.D. 15.22", "0xfa": "1"}],
+    [["2"], "Nil nostrum est in eis, nisi quod peccamus amantes ", {"0xe3": "August. C.D. 15.22", "0xfa": "1"}],
+    [["3"], "ordine neglecto pro te, quod conditur abs te. ", {"0xe3": "August. C.D. 15.22", "0xfa": "1"}]
+  ]
+}

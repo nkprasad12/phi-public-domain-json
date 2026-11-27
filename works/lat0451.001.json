@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0451.001",
+  "authorCode": "0451",
+  "workCode": "001",
+  "author": "Sinnius Capito",
+  "title": "Grammatica, fragmenta",
+  "edition": {
+    "publishedTitle": "Grammaticae Romanae Fragmenta",
+    "editor": "G. Funaioli",
+    "publishedYear": 1907,
+    "sourceEdition": "Grammaticae Romanae Fragmenta, ed. G. Funaioli, 1907",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["1", "t1"], [{"text": "FRAGMENTA", "scopes": [1]}, " "]],
+    [["1", "t1"], [{"text": "EPISTULARUM", "scopes": [1]}, " "]],
+    [["1", "t2"], [{"text": "PLURIA NON PLURA DICI DEBERE", "scopes": [1]}, " "]],
+    [["1", "1"], "pluria . . . plura ", {"0xe3": "Gel. N.A. 5.21.6", "0xfa": "1"}],
+    [["2", "1"], "soloecismus est impar atque inconveniens com‐", {"0xe3": "Gel. N.A. 5.20.1", "0xfa": "2"}],
+    [["2", "2"], "positura partium orationis. ", {"0xe3": "Gel. N.A. 5.20.1", "0xfa": "2"}],
+    [["4", "t"], [{"text": "INCERTAE SEDIS", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "2"}],
+    [["4", "1"], "alterum . . . ἕτερον ", {"0xe3": "Paul. Fest. 6M", "0xfa": "3"}],
+    [["5", "1"], "ἵππου νῶτα ", {"0xe3": "Serv. Dan. A. 1.110", "0xfa": "4"}],
+    [["7", "1"], "monstrum ", {"0xe3": "Festus 138M", "0xfa": "5"}],
+    [["10", "1"], "pacem ", {"0xe3": "Festus 230M", "0xfa": "6"}],
+    [["12", "1"], "supplicium ", {"0xe3": "Festus 309M", "0xfa": "7"}],
+    [["13", "1"], "tensam ", {"0xe3": "Festus 364M", "0xfa": "8"}],
+    [["14", "1"], "'multi Mani Ariciae' ", {"0xe3": "Festus 145M", "0xfa": "9"}],
+    [["15", "1"], "nequam aurum est auris quod vis vehementius ambit. ", {"0xe3": "Festus 165M", "0xfa": "10"}],
+    [["16", "1"], "'⟨nuces mitti in⟩ Cerialibus' ", {"0xe3": "Festus 177M", "0xfa": "11"}],
+    [["17", "1"], "'quot servi tot hostes' . . . 'quot hostis tot servi' ", {"0xe3": "Festus 261M", "0xfa": "12"}],
+    [["18", "1"], "'rideo, inquit Galba canterio' ", {"0xe3": "Festus 282M", "0xfa": "13"}],
+    [["19", "1"], "'Sabini quod ⟨volunt somniant⟩' ", {"0xe3": "Festus 325M", "0xfa": "14"}],
+    [["20", "1"], "'Sardi venales ⟨alius alio nequ⟩ior.' ", {"0xe3": "Festus 322M", "0xfa": "15"}],
+    [["22", "1"], "'vapula Papiria' ", {"0xe3": "Festus 372M", "0xfa": "16"}],
+    [["25", "t"], [{"text": "DUBIA", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "16"}],
+    [["25", "1"], "reus ", {"0xe3": "Festus 166M", "0xfa": "17"}],
+    [["26", "1"], "⟨supparum⟩ ", {"0xe3": "Festus 340M", "0xfa": "18"}],
+    [["27", "1"], "topper ", {"0xe3": "Festus 352M", "0xfa": "19"}]
+  ]
+}

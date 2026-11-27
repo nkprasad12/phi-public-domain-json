@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat9500.023",
+  "authorCode": "9500",
+  "workCode": "023",
+  "author": "Anonymi Epici et Lyrici",
+  "title": "populares versus in Caligulam",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["t"], [{"text": "POPULARES VERSUS IN CALIGULAM", "scopes": [1]}, " "]],
+    [["1"], "In castris natus patriis, nutritus in armis ", {"0xe3": "Suet. Cal. 8", "0xfa": "1"}],
+    [["2"], "iam designati principis omen erat. ", {"0xe3": "Suet. Cal. 8", "0xfa": "1"}]
+  ]
+}

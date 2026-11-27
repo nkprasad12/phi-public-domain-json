@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0836.001",
+  "authorCode": "0836",
+  "workCode": "001",
+  "author": "Aulus Cornelius Celsus",
+  "title": "De Agricultura",
+  "edition": {
+    "publishedTitle": "Corpus Medicorum Latinorum. Vol. 1",
+    "editor": "F. Marx",
+    "publishedYear": 1915,
+    "sourceEdition": "Corpus Medicorum Latinorum. Vol. 1, ed. F. Marx, 1915",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "AGRICVLTVRAE ITEM ARTIVM ", "scopes": [1]}]],
+    [["t", "2"], [{"text": "LIBRORVM I—V QVAE SVPERSVNT", "scopes": [1]}, " "]],
+    [["4", "t"], [{"text": "AGER", "scopes": [1]}, " "]],
+    [["4", "1"], "Vbi mediocris est fructus, optimam quamque spicam legere ", {"0xe3": "Col. 2.9.10", "0xfa": "1"}],
+    [["4", "2"], "oportet separatimque ex ea semen reponere. Cum rursus amplior ", {"0xe3": "Col. 2.9.10", "0xfa": "1"}],
+    [["4", "3"], "messis prouenerit, quicquid exteretur, ⟨s⟩caphisterio expurgandum erit; ", {"0xe3": "Col. 2.9.10", "0xfa": "1"}],
+    [["4", "4"], "et semper, quod propter magnitudinem ac pondus in imo subsederit, ad ", {"0xe3": "Col. 2.9.10", "0xfa": "1"}],
+    [["4", "5"], "semen reseruandum. Nam id plurimum prodest, quia, quamuis celerius locis ", {"0xe3": "Col. 2.9.10", "0xfa": "1"}],
+    [["4", "6"], "umidis, tamen etiam siccis frumenta degenerant, nisi cura talis ad‐", {"0xe3": "Col. 2.9.10", "0xfa": "1"}],
+    [["4", "7"], "hibetur. ", {"0xe3": "Col. 2.9.10", "0xfa": "1"}],
+    [["6", "1"], "laetam formosamque cymam ", {"0xe3": "Non. p. 195M", "0xfa": "2"}],
+    [["7", "1"], "Omnes rastra et adtollunt et adigunt ", {"0xe3": "Non. p. 222M", "0xfa": "3"}],
+    [["30", "t"], [{"text": "PECORA", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "3"}],
+    [["30", "1"], "Compositio ad ", {"0xe3": "Pelagon. art. ueter. 287", "0xfa": "4"}],
+    [["30", "2"], "colicos: asari Pontici –; petroselini –; feniculi seminis –; piperis ", {"0xe3": "Pelagon. art. ueter. 287", "0xfa": "4"}],
+    [["30", "3"], "nigri – II; marrubi –; abrotoni –; anethi scrip. III; Ligustici –; ", {"0xe3": "Pelagon. art. ueter. 287", "0xfa": "4"}],
+    [["30", "4"], "centauri seminis –; chamaep⟨i⟩tys sem.; sil potorium scrip. IIII; pulei ", {"0xe3": "Pelagon. art. ueter. 287", "0xfa": "4"}],
+    [["30", "5"], "⟨–;⟩ acapni –; rutae –; apii semi‐", {"0xe3": "Pelagon. art. ueter. 287", "0xfa": "4"}],
+    [["30", "6"], "nis –; zingiberis sem.; mellis optimi P. II: mel despumas, illa omnia ", {"0xe3": "Pelagon. art. ueter. 287", "0xfa": "4"}],
+    [["30", "7"], "contundis et cernis et melli miscebis; deinde instar magnitudinis nucis ", {"0xe3": "Pelagon. art. ueter. 287", "0xfa": "4"}],
+    [["30", "8"], "Abellanae cum aquae tepidae sext. dabis. Certissima medela est. Sane ", {"0xe3": "Pelagon. art. ueter. 287", "0xfa": "4"}],
+    [["30", "9"], "si dolor perseuerauerit, feniculi seminis cocliaria quinque bene trita cum ", {"0xe3": "Pelagon. art. ueter. 287", "0xfa": "4"}],
+    [["30", "10"], "uini sinceri sed cibari sext. dabis. ", {"0xe3": "Pelagon. art. ueter. 287", "0xfa": "4"}],
+    [["37", "t"], [{"text": "AVES", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "4"}],
+    [["37", "1"], "Anser neque sine aqua nec sine multa herba facile sustinetur ", {"0xe3": "Col. 8.13.1", "0xfa": "5"}],
+    [["37", "2"], "neque utilis est locis consitis, quia, quicquid rerum contingere potest, ", {"0xe3": "Col. 8.13.1", "0xfa": "5"}],
+    [["37", "3"], "carpit. Sicubi uero flumen aut lacus est herbaeque copia, neque ", {"0xe3": "Col. 8.13.1", "0xfa": "5"}],
+    [["37", "4"], "nimis iuxta satae fruges, nutriendu⟨s⟩ est. ", {"0xe3": "Col. 8.13.1", "0xfa": "5"}],
+    [["43", "t"], [{"text": "APES", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "5"}],
+    [["43", "1"], "Apes ex floribus ceras faciunt, ex rore ", {"0xe3": "Col. 9.14.18", "0xfa": "6"}],
+    [["43", "2"], "matutino mel. ", {"0xe3": "Col. 9.14.18", "0xfa": "6"}]
+  ]
+}

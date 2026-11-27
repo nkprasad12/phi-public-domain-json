@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0630.001",
+  "authorCode": "0630",
+  "workCode": "001",
+  "author": "Sacra Argeorum",
+  "title": "Sacra Argeorum",
+  "edition": {
+    "publishedTitle": "M. Terenti Varronis De Linguae Latinae Quae Supersunt",
+    "editor": "G. Goetz; F. Schoell",
+    "publishedYear": 1910,
+    "sourceEdition": "M. Terenti Varronis De Linguae Latinae Quae Supersunt, ed. G. Goetz; F. Schoell, 1910",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "Sacra Argeorum", "scopes": [1]}, " "]],
+    [["1", "1"], "Ceroliense[s] qua[e]rticeps circa Mi‐", {"0xe3": "Var. L. 5.47", "0xfa": "1"}],
+    [["1", "2"], "nervium qua in C⟨a⟩elio monte itur in tabernola est. ", {"0xe3": "Var. L. 5.47", "0xfa": "1"}],
+    [["2", "1"], "Oppius mons princeps [quilis] [o]uls ", {"0xe3": "Var. L. 5.50", "0xfa": "2"}],
+    [["2", "2"], "lucum Facu[l]talem: sinistra quae secundum m⟨o⟩erum est. Oppius ", {"0xe3": "Var. L. 5.50", "0xfa": "2"}],
+    [["2", "3"], "mons terticeps cis lucum Esquilinum: dexterior via in tabernola est. ", {"0xe3": "Var. L. 5.50", "0xfa": "2"}],
+    [["2", "4"], "Oppius mons quarticeps c⟨i⟩s lucum Esquilinum: viam dexteriorem ", {"0xe3": "Var. L. 5.50", "0xfa": "2"}],
+    [["2", "5"], "in figlinis est. Cespius mons quinticeps cis lucum Poetelium Esquili[n]is ", {"0xe3": "Var. L. 5.50", "0xfa": "2"}],
+    [["2", "6"], "est. Cespius mons sexticeps apud ⟨a⟩edem Iunonis Lucinae ubi ⟨a⟩edi‐", {"0xe3": "Var. L. 5.50", "0xfa": "2"}],
+    [["2", "7"], "tumus habere solet. ", {"0xe3": "Var. L. 5.50", "0xfa": "2"}],
+    [["3", "1"], "collis Quirinalis terticeps ", {"0xe3": "Var. L. 5.52", "0xfa": "3"}],
+    [["3", "2"], "cis ⟨a⟩edem Quirini. collis Salutaris quarticeps adversum †est pilonarois ", {"0xe3": "Var. L. 5.52", "0xfa": "3"}],
+    [["3", "3"], "⟨a⟩edem Salutis. collis Mucialis quinticeps apud ⟨a⟩edem dei [de] ", {"0xe3": "Var. L. 5.52", "0xfa": "3"}],
+    [["3", "4"], "Fidi in delubro ubi ⟨a⟩editumus habere solet. collis Latiaris sexti‐", {"0xe3": "Var. L. 5.52", "0xfa": "3"}],
+    [["3", "5"], "ceps in vico Insteiano summo apud auraculum; aedificium solum est. ", {"0xe3": "Var. L. 5.52", "0xfa": "3"}],
+    [["4", "1"], "Germalense quinticeps apud aedem Romuli. ", {"0xe3": "Var. L. 5.54", "0xfa": "4"}],
+    [["5", "1"], "Veliense[s] sexticeps in Velia apud ⟨a⟩edem deum Penatium. ", {"0xe3": "Var. L. 5.54", "0xfa": "5"}]
+  ]
+}

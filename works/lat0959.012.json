@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0959.012",
+  "authorCode": "0959",
+  "workCode": "012",
+  "author": "Publius Ovidius Naso",
+  "title": "Carmina, fragmenta",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["1", "t"], [{"text": "PHAENOMENA", "scopes": [1]}, " "]],
+    [["1", "1"], "Pliades ante genus septem radiare feruntur, ", {"0xe3": "Prob. Verg. G. 1.138", "0xfa": "1"}],
+    [["1", "2"], "sed tamen apparet sub opaca septima nube.  ", {"0xe3": "Prob. Verg. G. 1.138", "0xfa": "1"}],
+    [["2", "1"], "Tot numero talique deus simulacra figura ", {"0xe3": "Lactant. Div. Inst. 2.5.24", "0xfa": "2"}],
+    [["2", "2"], "imposuit caelo perque atras sparsa tenebras ", {"0xe3": "Lactant. Div. Inst. 2.5.24", "0xfa": "2"}],
+    [["2", "3"], "clara pruinosae iussit dare lumina nocti. ", {"0xe3": "Lactant. Div. Inst. 2.5.24", "0xfa": "2"}],
+    [["3", "t"], [{"text": "EPIGRAMMATA", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "2"}],
+    [["3", "1"], "Larte ferox caeso Cossus opima tulit ", {"0xe3": "Prisc. GL 2.149K", "0xfa": "3"}],
+    [["4", "1"], "Cur ego non dicam, Furia, te furiam? ", {"0xe3": "Quint. Inst. 9.3.69", "0xfa": "4"}],
+    [["5", "t"], [{"text": "INCERTAE SEDIS VERSICULI", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "4"}],
+    [["5", "1"], "at si contuleris eam, lacernae ", {"0xe3": "Quint. Inst. 12.10.75", "0xfa": "5"}],
+    [["5", "2"], "conspectu melioris obruetur. ", {"0xe3": "Quint. Inst. 12.10.75", "0xfa": "5"}],
+    [["6", "1"], "Ride, si sapis, o puella, ride!  ", {"0xe3": "Mart. 2.41.1", "0xfa": "6"}],
+    [["7", "1"], "Bis rapitur vixitque semel ", {"0xe3": "Serv. G. 4.494", "0xfa": "7"}],
+    [["8", "1"], "currus crystallo lucidus albo ", {"0xe3": "Gr. inc. dub. nom. GL 5.576K", "0xfa": "8"}],
+    [["9", "1"], "innumerosque vehes ", {"0xe3": "Gr. inc. dub. nom. GL 5.592K", "0xfa": "9"}],
+    [["10", "1"], "nymphaeque salaces ", {"0xe3": "Paul. Fest. 327M", "0xfa": "10"}],
+    [["11", "1"], "viscere diviso  ", {"0xe3": "Exc. Bob. GL 1.550K", "0xfa": "11"}]
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0684.012",
+  "authorCode": "0684",
+  "workCode": "012",
+  "author": "M. Terentius Varro",
+  "title": "Epistulae",
+  "edition": {
+    "publishedTitle": "M. Terenti Varronis Saturarum Menippearum Reliquiae",
+    "editor": "A. Riese",
+    "publishedYear": 1865,
+    "sourceEdition": "M. Terenti Varronis Saturarum Menippearum Reliquiae, ed. A. Riese, 1865",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "letter",
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["t", "1", "1"], [{"text": "EPISTVLAE", "scopes": [1]}, " "]],
+    [["Caes", "t", "1"], [{"text": "Ad Caesarem", "scopes": [1]}, " "]],
+    [["Caes", "1", "1"], "Conuocat Ptolemaeum cinaedologon, Nicona petauri‐", {"0xe3": "Non. 56M", "0xfa": "1"}],
+    [["Caes", "1", "2"], "sten, Diona αὐλοποιόν. ", {"0xe3": "Non. 56M", "0xfa": "1"}],
+    [["Caes", "2", "1"], "'Interea prope ad occidentem solem horrescit mare.' ", {"0xe3": "Non. 423M", "0xfa": "2"}],
+    [["Caes", "3", "1"], "Quem simulac Romam uenisse mihi 'attigit auris nun‐", {"0xe3": "Non. 263M", "0xfa": "3"}],
+    [["Caes", "3", "2"], "tius, Extemplo meos in curriculum contuli propere pedes.' ", {"0xe3": "Non. 263M", "0xfa": "3"}],
+    [["Fab", "t", "1"], [{"text": "Ad Fabium", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "3"}],
+    [["Fab", "1", "1"], "Quod facie Satyrorum similes sunt, quod naso simi ", {"0xe3": "Non. 493M", "0xfa": "4"}],
+    [["Fab", "1", "2"], "sunt eidemque inberbi. ", {"0xe3": "Non. 493M", "0xfa": "4"}],
+    [["Fuf", "t", "1"], [{"text": "Ad Fufium", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "4"}],
+    [["Fuf", "1", "1"], "Si hodie noenum uenis, cras quidem si ueneris meri‐", {"0xe3": "Non. 144M", "0xfa": "5"}],
+    [["Fuf", "1", "2"], "die die natali Fortis Fortunae, Quintiporis Clodi Antipho ", {"0xe3": "Non. 144M", "0xfa": "5"}],
+    [["Fuf", "1", "3"], "fies ac poemata eius gargaridians dices: ", {"0xe3": "Non. 144M", "0xfa": "5"}],
+    [["Fuf", "1", "4"], "'Ó fortuna, o fórs fortuna, quántis commoditátibus ", {"0xe3": "Non. 144M", "0xfa": "5"}],
+    [["Fuf", "1", "5"], "Húnc diem—.'  ", {"0xe3": "Non. 144M", "0xfa": "5"}],
+    [["Mar", "t", "1"], [{"text": "Ad Marullum", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "5"}],
+    [["Mar", "1", "1"], "Vtrum meridie an uesperi libentius ad obbam accedas, ", {"0xe3": "Non. 545M", "0xfa": "6"}],
+    [["Mar", "1", "2"], "locus actus aduentus declarauit. ", {"0xe3": "Non. 545M", "0xfa": "6"}],
+    [["Ner", "t", "1"], [{"text": "Ad Neronem", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "6"}],
+    [["Ner", "1", "1"], "A lare familiare ", {"0xe3": "Char. GL 1.130K", "0xfa": "7"}],
+    [["Ner", "2", "1"], "Simpulum ", {"0xe3": "Gr. inc. dub. nom. GL 5.590K", "0xfa": "8"}],
+    [["Var", "t", "1"], [{"text": "Ad Varronem", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "8"}],
+    [["Var", "1", "1"], "Nam si tuam heri redam non habuissem, uarices ha‐", {"0xe3": "Non. 167M", "0xfa": "9"}],
+    [["Var", "1", "2"], "berem.  ", {"0xe3": "Non. 167M", "0xfa": "9"}]
+  ]
+}

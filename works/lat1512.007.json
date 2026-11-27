@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1512.007",
+  "authorCode": "1512",
+  "workCode": "007",
+  "author": "Pomponius Porphyrio",
+  "title": "Vita Horati",
+  "edition": {
+    "publishedTitle": "Pomponi Porfyrionis Commentum in Horatium Flaccum",
+    "editor": "A. Holder",
+    "publishedYear": 1894,
+    "sourceEdition": "Pomponi Porfyrionis Commentum in Horatium Flaccum, ed. A. Holder, 1894",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "line"
+  ],
+  "lines": [
+    [["t"], [{"text": "VITA ⟨H⟩ORATII", "scopes": [1]}, " "]],
+    [["1"], "Qui(ntus) ⟨H⟩oratius Flaccus poeta lyricus libertino "],
+    [["2"], "patre natus patria ⟨V⟩enusia ortus, dubium Apulus an Luca‐"],
+    [["3"], "nus, ut ipse confitetur: "],
+    [["4"], [{"text": "Nam Venusinus arat finem sub utrumque", "fonts": [1]}, " "]],
+    [["5"], [{"text": "colonus", "fonts": [1]}, ", "]],
+    [["6"], "puer admodum Romam cum parente migrauit, ut ipse "],
+    [["7"], "dicit: "],
+    [["8"], [{"text": "Romae nutriri mihi contigit atque doceri", "fonts": [1]}, ". "]],
+    [["9"], "Quem cum pater misisset in ludum litterarium, pau‐"],
+    [["10"], "cissimis eruditus inpensis angustias patris uicit ingenio. "],
+    [["11"], "Athenas petit iuuenis, et ibi interpellantibus sese ciuilibus "],
+    [["12"], "bellis Bruti secutus est partes. A quo militia tribunatus "],
+    [["13"], "honoratus non, ut ceteri, in partibus uictis perseuerauit; "],
+    [["14"], "sed captus a Caesare, cum carmini incumberet, [et] post "],
+    [["15"], "magnum tempus beneficio Maecenatis non solum seruatus, "],
+    [["16"], "sed etiam Caesari in amicitiam traditus. Vnde in honorem "],
+    [["17"], "Maecenatis quaedam scripsit, ut: "],
+    [["18"], [{"text": "Maecenas atauis edite regibus", "fonts": [1]}, " "]],
+    [["19"], "et beniuolentiam Caesaris carmine prosecutus, ut est illud: "],
+    [["20"], [{"text": "Neu sinas Medos agitare inultos", "fonts": [1]}, " "]],
+    [["21"], [{"text": "Te duce, Caesar", "fonts": [1]}, ".  "]],
+    [["22"], "Scripsit lyrica, carminis auctorem secutus Alc⟨a⟩eum, "],
+    [["23"], "quem in opere suo ita iactat: "],
+    [["24"], [{"text": "Aeolium carmen ad Italos", "fonts": [1]}, " "]],
+    [["25"], [{"text": "Deduxisse modos", "fonts": [1]}, ", "]],
+    [["26"], "artis poeticae unum, epodon unum, epistularum duos, ser‐"],
+    [["27"], "monum duos ⟨libros⟩, Lucil[l]ium secutus antiquissimum "],
+    [["28"], "scriptorem, cuius ita meminit dicendo: "],
+    [["29"], [{"text": "Lucili ritu[m] nostrum melioris utroque", "fonts": [1]}, ", "]],
+    [["30"], "et saeculare carmen, quod celebratu⟨r⟩ publicis uotis, felix "],
+    [["31"], "futurum posteri[u]s omen. "]
+  ]
+}

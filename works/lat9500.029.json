@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat9500.029",
+  "authorCode": "9500",
+  "workCode": "029",
+  "author": "Anonymi Epici et Lyrici",
+  "title": "Versus fortasse Clementis(?)",
+  "edition": {
+    "publishedTitle": "?) Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["1"], "eois regnator aquis in flumina centum ", {"0xe3": "Apul. Fl. 6", "0xfa": "1"}],
+    [["2"], "discurrit, centum valles illi oraque centum, ", {"0xe3": "Apul. Fl. 6", "0xfa": "1"}],
+    [["3"], "oceanique fretis centeno iungitur amni.  ", {"0xe3": "Apul. Fl. 6", "0xfa": "1"}]
+  ]
+}

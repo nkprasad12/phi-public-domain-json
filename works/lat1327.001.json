@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1327.001",
+  "authorCode": "1327",
+  "workCode": "001",
+  "author": "Sabidius",
+  "title": "Grammatica",
+  "edition": {
+    "publishedTitle": "Grammaticae Romanae Fragmenta",
+    "editor": "G. Funaioli",
+    "publishedYear": 1907,
+    "sourceEdition": "Grammaticae Romanae Fragmenta, ed. G. Funaioli, 1907",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "line"
+  ],
+  "lines": [
+    [["t1"], [{"text": "FRAGMENTUM", "scopes": [1]}, " "]],
+    [["t2"], [{"text": "VERSUUM SALIORUM COMMENTARII", "scopes": [1]}, " "]],
+    [["1"], "ut in exercitu ", {"0xe3": "Sch. Veron. Verg. A. 10.241", "0xfa": "1"}],
+    [["2"], "⟨prius quam acies instrueretur, is, penes que⟩m imp⟨erium ", {"0xe3": "Sch. Veron. Verg. A. 10.241", "0xfa": "1"}],
+    [["3"], "auspici⟩umque erat, in tabernaculo in sella ⟨se⟩dens ", {"0xe3": "Sch. Veron. Verg. A. 10.241", "0xfa": "1"}],
+    [["4"], "auspicabatur, coram exercitu pullis e cavea liberatis ", {"0xe3": "Sch. Veron. Verg. A. 10.241", "0xfa": "1"}],
+    [["5"], "⟨positisque in lo⟩cum circum sellam suam ⟨dicebat⟩, ", {"0xe3": "Sch. Veron. Verg. A. 10.241", "0xfa": "1"}],
+    [["6"], "obnuntiato a⟨ugurium bon⟩um ⟨sinisterum solisti⟩mum, ", {"0xe3": "Sch. Veron. Verg. A. 10.241", "0xfa": "1"}],
+    [["7"], "quisqu⟨is vestrum viderit⟩, tripudi⟨atum nunt⟩iato. silentio ", {"0xe3": "Sch. Veron. Verg. A. 10.241", "0xfa": "1"}],
+    [["8"], "deinde facto residebat et dicebat: equites et pedites nomen‐", {"0xe3": "Sch. Veron. Verg. A. 10.241", "0xfa": "1"}],
+    [["9"], "que Lati⟨num, contuberna⟩les, cincti armati paludati, ", {"0xe3": "Sch. Veron. Verg. A. 10.241", "0xfa": "1"}],
+    [["10"], "⟨quicumque in haec castra et hoc bellum me ducem ", {"0xe3": "Sch. Veron. Verg. A. 10.241", "0xfa": "1"}],
+    [["11"], "vestrum⟩ estis secuti, ⟨nunc tripu⟩d⟨i⟩um sinisterum ", {"0xe3": "Sch. Veron. Verg. A. 10.241", "0xfa": "1"}],
+    [["12"], "solistimum quisquis vestrum vider⟨it, nuntiato⟩. deinde ", {"0xe3": "Sch. Veron. Verg. A. 10.241", "0xfa": "1"}],
+    [["13"], "il⟨le augurio⟩ nuntiato diceba⟨t iterum: ergo di⟩, uti placet, ", {"0xe3": "Sch. Veron. Verg. A. 10.241", "0xfa": "1"}],
+    [["14"], "a legionibus invocentur faciantque, quod iis imperabitur, ", {"0xe3": "Sch. Veron. Verg. A. 10.241", "0xfa": "1"}],
+    [["15"], "⟨milites⟩ imp⟨eriumque⟩ fidemque m⟨eam servent. quod ", {"0xe3": "Sch. Veron. Verg. A. 10.241", "0xfa": "1"}],
+    [["16"], "con⟩ducat salutareque siet, viros voco, proelium ineant. ", {"0xe3": "Sch. Veron. Verg. A. 10.241", "0xfa": "1"}],
+    [["17"], "deinde exercitu in aciem educto iterum ⟨ibi auspicaba⟩tur. ", {"0xe3": "Sch. Veron. Verg. A. 10.241", "0xfa": "1"}],
+    [["18"], "interim ea mora utebantur, qui testamenta in procinctu ", {"0xe3": "Sch. Veron. Verg. A. 10.241", "0xfa": "1"}],
+    [["19"], "facere volebant. ", {"0xe3": "Sch. Veron. Verg. A. 10.241", "0xfa": "1"}]
+  ]
+}

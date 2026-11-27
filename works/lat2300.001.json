@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat2300.001",
+  "authorCode": "2300",
+  "workCode": "001",
+  "author": "Aemilius Sura",
+  "title": "De Annis Populi Romani",
+  "edition": {
+    "publishedTitle": "Historicorum Romanorum Reliquiae, Vol. 2",
+    "editor": "H. Peter",
+    "publishedYear": 1906,
+    "sourceEdition": "Historicorum Romanorum Reliquiae, Vol. 2, ed. H. Peter, 1906",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "DE ANNIS POPVLI ROMANI", "scopes": [1]}, " "]],
+    [["1", "1"], "Assyrii principes omnium gentium rerum potiti sunt, ", {"0xe3": "Gloss. Vell. 1.6.6", "0xfa": "1"}],
+    [["1", "2"], "deinde Medi, postea Persae, deinde Macedones; exinde duo‐", {"0xe3": "Gloss. Vell. 1.6.6", "0xfa": "1"}],
+    [["1", "3"], "bus regibus Philippo et Antiocho, qui a Macedonibus oriundi ", {"0xe3": "Gloss. Vell. 1.6.6", "0xfa": "1"}],
+    [["1", "4"], "erant, haud multo post Carthaginem subactam deuictis summa ", {"0xe3": "Gloss. Vell. 1.6.6", "0xfa": "1"}],
+    [["1", "5"], "imperii ad populum Romanum peruenit. inter hoc tempus et ", {"0xe3": "Gloss. Vell. 1.6.6", "0xfa": "1"}],
+    [["1", "6"], "initium regis Nini Assyriorum, qui princeps rerum potitus ⟨est⟩, ", {"0xe3": "Gloss. Vell. 1.6.6", "0xfa": "1"}],
+    [["1", "7"], ["intersunt anni ", {"text": "mdccccxcv", "fonts": [7]}, ". "], {"0xe3": "Gloss. Vell. 1.6.6", "0xfa": "1"}]
+  ]
+}

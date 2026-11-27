@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat9500.003",
+  "authorCode": "9500",
+  "workCode": "003",
+  "author": "Anonymi Epici et Lyrici",
+  "title": "sententia",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["t"], [{"text": "SENTENTIA", "scopes": [1]}, " "]],
+    [["1"], "religentem esse oportet, religiosus ne fuas.  ", {"0xe3": "Gel. N.A. 4.9.1", "0xfa": "1"}]
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat9500.039",
+  "authorCode": "9500",
+  "workCode": "039",
+  "author": "Anonymi Epici et Lyrici",
+  "title": "Versus aevi Augustei",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "Versus aevi Augustei(?)", "scopes": [1]}, " "]],
+    [["23", "1"], "Tune Clytemestrae foedasti viscera ferro? ", {"0xe3": "Char. GL 1.13K", "0xfa": "1"}],
+    [["24", "1"], "Cyclops, Aetnaeus cultor, Neptunia proles.  ", {"0xe3": "Char. GL 1.13K", "0xfa": "2"}],
+    [["25", "1"], "Horum quod mavis, stultusne malusne videri? ", {"0xe3": "Char. GL 1.270K", "0xfa": "3"}],
+    [["26", "1"], "in medio victoria ponto ", {"0xe3": "Char. GL 1.271K", "0xfa": "4"}],
+    [["27", "1"], "Iam Danai nec si referunt ⏕–⏑⏑–⏓ ", {"0xe3": "Char. GL 1.271K", "0xfa": "5"}],
+    [["28", "1"], "Mater me genuit, eadem mox gignitur ex me ", {"0xe3": "Char. GL 1.276K", "0xfa": "6"}],
+    [["29", "1"], "Iuppiter omnipotens, caeli qui sidera torques, ", {"0xe3": "Diom. GL 1.451K", "0xfa": "7"}],
+    [["29", "2"], "ore tuo dicenda loquar. ", {"0xe3": "Diom. GL 1.451K", "0xfa": "7"}],
+    [["30", "1"], "–⏑⏑–⏑⏑– implevit litora Xanthus ", {"0xe3": "Serv. C. Don. GL 4.423K", "0xfa": "8"}],
+    [["31", "1"], "Sanguine turbatus miscebat litora Xanthus  ", {"0xe3": "Ter. Maur. 1161", "0xfa": "9"}],
+    [["32", "1"], "Mors ecce †non tardat et omni adlabitur hora ", {"0xe3": "Audax GL 7.333", "0xfa": "10"}],
+    [["33", "1"], "Pontum pinus arat, sulcum premit alta carina ", {"0xe3": "Isid. Orig. 1.37.3", "0xfa": "11"}],
+    [["34", "1"], "Te, Neptune pater, cui tempora cana crepanti ", {"0xe3": "Isid. Orig. 1.37.4", "0xfa": "12"}],
+    [["34", "2"], "cincta salo resonant, magnus cui perpete mento ", {"0xe3": "Isid. Orig. 1.37.4", "0xfa": "12"}],
+    [["34", "3"], "profluit oceanus et flumina crinibus errant. ", {"0xe3": "Isid. Orig. 1.37.4", "0xfa": "12"}],
+    [["35", "1"], "Iam ⟨madet⟩ adducta salsugine nubibus aether. ", {"0xe3": "Sch. Luc. 4.82", "0xfa": "13"}],
+    [["36", "1"], "Iam ferus Hesperia lavitur Capricornus in unda  ", {"0xe3": "Mar. Victor. GL 6.125K", "0xfa": "14"}],
+    [["38", "1"], "Ignoti facie, sed noti vellere Seres ", {"0xe3": "Isid. Orig. 9.2.40", "0xfa": "15"}],
+    [["39", "1"], "Aligeros conscendit equos ", {"0xe3": "Isid. Orig. 1.37.3", "0xfa": "16"}],
+    [["40", "1"], "non male respondit, male enim prior ille rogarat. ", {"0xe3": "Quint. Inst. 5.13.42", "0xfa": "17"}],
+    [["41", "1"], "magnae nunc hiscite terrae! ", {"0xe3": "Quint. Inst. 9.2.26", "0xfa": "18"}],
+    [["42", "1"], "Alta procelloso speculatur vertice Pallas. ", {"0xe3": "Sen. Ep. 77.2", "0xfa": "19"}],
+    [["43", "1"], "Ei mihi quam celeri rapiuntur grata volatu. ", {"0xe3": "Petr. Gram. GL suppl.171", "0xfa": "20"}],
+    [["44", "1"], "Felices nuptae! moriar nisi nubere dulce est. ", {"0xe3": "Sen. Con. 6.8", "0xfa": "21"}],
+    [["45", "1"], "Musae Aonides  ", {"0xe3": "Expl. in Don. GL 4.424K", "0xfa": "22"}],
+    [["46", "1"], "Ingenia immansueta suoque simillima caelo ", {"0xe3": "Sen. Dial. 4.15.5", "0xfa": "23"}],
+    [["47", "1"], "Suspendit teneros male fortis aranea cassis ", {"0xe3": "CGL 5.175.35", "0xfa": "24"}]
+  ]
+}

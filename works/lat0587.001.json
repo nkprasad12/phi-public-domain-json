@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0587.001",
+  "authorCode": "0587",
+  "workCode": "001",
+  "author": "Naevius, iunior",
+  "title": "Ilias Cypria",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "CYPRIA ILIAS", "scopes": [1]}, " "]],
+    [["1", "t"], [{"text": "Liber I", "scopes": [1]}, " "]],
+    [["1", "1"], "Collum marmoreum torques gemmata coronat. ", {"0xe3": "Char. GL 1.145K", "0xfa": "1"}],
+    [["2", "t"], [{"text": "Liber II", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "1"}],
+    [["2", "1"], "penetrat penitus thalamoque potitur.  ", {"0xe3": "Prisc. GL 2.502K", "0xfa": "2"}]
+  ]
+}

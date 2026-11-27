@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0079.001",
+  "authorCode": "0079",
+  "workCode": "001",
+  "author": "Hostius",
+  "title": "Bellum Histricum",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "BELLUM HISTRICUM", "scopes": [1]}, " "]],
+    [["1", "t"], [{"text": "Liber I", "scopes": [1]}, " "]],
+    [["1", "1"], "Percutit atque hastam pilans prae pondere frangit ", {"0xe3": "Serv. Dan. A. 12.121", "0xfa": "1"}],
+    [["2", "1"], "Saepe greges pecuum ex hibernis pastibus pulsae ", {"0xe3": "Prisc. GL 2.270K", "0xfa": "2"}],
+    [["3", "t"], [{"text": "Liber II", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "2"}],
+    [["3", "1"], "non si mihi linguae ", {"0xe3": "Macr. Sat. 6.3.6", "0xfa": "3"}],
+    [["3", "2"], "centum atque ora sient totidem vocesque liquatae. ", {"0xe3": "Macr. Sat. 6.3.6", "0xfa": "3"}],
+    [["4", "1"], "Dia Minerva ⟨simul⟩, simul autem invictus Apollo ", {"0xe3": "Macr. Sat. 6.5.8", "0xfa": "4"}],
+    [["4", "2"], "arquitenens Latonius . . . ", {"0xe3": "Macr. Sat. 6.5.8", "0xfa": "4"}],
+    [["5", "t"], [{"text": "Ex incertis libris", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "4"}],
+    [["5", "1"], "sententia praesto ", {"0xe3": "Serv. Dan. A. 12.121", "0xfa": "5"}],
+    [["5", "2"], "pectore pilata ", {"0xe3": "Serv. Dan. A. 12.121", "0xfa": "5"}],
+    [["6", "1"], ". . . per gentes alte aetherias atque . . . ", {"0xe3": "Festus 356M", "0xfa": "6"}],
+    [["6", "2"], "i violabis templa antiqua deum.  ", {"0xe3": "Festus 356M", "0xfa": "6"}],
+    [["7", "1"], ". . . sentit scaev . . . obit penitus o . . . ", {"0xe3": "Festus 325M", "0xfa": "7"}]
+  ]
+}

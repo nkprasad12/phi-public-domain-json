@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0842.001",
+  "authorCode": "0842",
+  "workCode": "001",
+  "author": "Gaius Clodius Licinus",
+  "title": "Libri Rerum Romanarum",
+  "edition": {
+    "publishedTitle": "Historicorum Romanorum Reliquiae. Vol. 2",
+    "editor": "H. Peter",
+    "publishedYear": 1906,
+    "sourceEdition": "Historicorum Romanorum Reliquiae. Vol. 2, ed. H. Peter, 1906",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "LIBRI RERVM ROMANARVM", "scopes": [1]}, " "]],
+    [["3", "1"], "Deligata ad patibulos. deligantur et circumferuntur, ", {"0xe3": "Non. 221M", "0xfa": "1"}],
+    [["3", "2"], "cruci defiguntur. ", {"0xe3": "Non. 221M", "0xfa": "1"}],
+    [["4", "1"], "Quinque pristis (nauigium ea forma a marina bellua ", {"0xe3": "Non. 535M", "0xfa": "2"}],
+    [["4", "2"], "dicta est). ", {"0xe3": "Non. 535M", "0xfa": "2"}]
+  ]
+}

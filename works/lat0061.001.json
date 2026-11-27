@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0061.001",
+  "authorCode": "0061",
+  "workCode": "001",
+  "author": "Fabius Pictor",
+  "title": "Annales",
+  "edition": {
+    "publishedTitle": "Historicorum Romanorum Reliquiae. Vol. 1",
+    "editor": "H. Peter",
+    "publishedYear": 1914,
+    "sourceEdition": "Historicorum Romanorum Reliquiae. Vol. 1, ed. H. Peter, 1914",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "LATINI ANNALES", "scopes": [1]}, " "]],
+    [["3", "t"], [{"text": "EX LIBRO I", "scopes": [1]}, " "]],
+    [["3", "1"], "Et simul uidebant picum Martium. ", {"0xe3": "Non. 518M", "0xfa": "1"}],
+    [["4", "1"], "spelunca Martis ", {"0xe3": "Serv. Dan. A. 8.630", "0xfa": "2"}],
+    [["6", "t"], [{"text": "EX LIBRO IV", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "2"}],
+    [["6", "1"], "Quapropter tum primum ex plebe alter consul factus est, duouice‐", {"0xe3": "Gel. N.A. 5.4.3", "0xfa": "3"}],
+    [["6", "2"], "simo anno postquam Romam Galli ceperunt. ", {"0xe3": "Gel. N.A. 5.4.3", "0xfa": "3"}]
+  ]
+}

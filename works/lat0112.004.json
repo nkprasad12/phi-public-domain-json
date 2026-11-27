@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0112.004",
+  "authorCode": "0112",
+  "workCode": "004",
+  "author": "Gnaeus Naevius",
+  "title": "Praetextae",
+  "edition": {
+    "publishedTitle": "Scaenicae Romanorum Poesis Fragmenta. Vol. 1",
+    "editor": "O. Ribbeck",
+    "publishedYear": 1897,
+    "sourceEdition": "Scaenicae Romanorum Poesis Fragmenta. Vol. 1, ed. O. Ribbeck, 1897",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["1t"], [{"text": "CLASTIDIVM", "scopes": [1]}, " "]],
+    [["1"], "uitulantes ", {"0xe3": "Var. L. 7.107", "0xfa": "1"}],
+    [["2"], "Vita ínsepulta laétus in patriám redux ", {"0xe3": "Var. L. 9.78", "0xfa": "2"}],
+    [["3t"], [{"text": "ROMVLVS", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "2"}],
+    [["3"], "casca  ", {"0xe3": "Var. L. 7.54", "0xfa": "3"}],
+    [["4"], "sponsus ", {"0xe3": "Var. L. 7.107", "0xfa": "4"}],
+    [["5t"], [{"text": "LVPVS", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "4"}],
+    [["5"], "Réx Veiens regém salutat Víbe Albanum Amúlium ", {"0xe3": "Festus 270M", "0xfa": "5"}],
+    [["6"], "Cómiter seném sapientem. cóntra redhostis?—Mín salus? ", {"0xe3": "Festus 270M", "0xfa": "5"}],
+    [["7"], "Cedo quí rem uestram públicam tantam ámisistis tám cito?— ", {"0xe3": "Cic. Sen. 20", "0xfa": "6"}],
+    [["8"], "Prouéniebant orátores noueí, stulti adulescéntuli.  ", {"0xe3": "Cic. Sen. 20", "0xfa": "6"}]
+  ]
+}

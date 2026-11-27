@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat9500.035",
+  "authorCode": "9500",
+  "workCode": "035",
+  "author": "Anonymi Epici et Lyrici",
+  "title": "Versus fortasse Enniani (dub.)",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "Versus fortasse Enniani", "scopes": [1]}, " "]],
+    [["1", "1"], "Si vinco et pereo, quid ibi me vincere praestat? ", {"0xe3": "Isid. Orig. 2.21.16", "0xfa": "1"}],
+    [["2", "1"], "Sic format lingua fetum cum protulit ursa. ", {"0xe3": "Isid. Orig. 12.2.22", "0xfa": "2"}],
+    [["3", "1"], "Mortales primi ructabant gutture glandem.  ", {"0xe3": "Isid. Orig. 17.7.26", "0xfa": "3"}]
+  ]
+}

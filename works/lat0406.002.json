@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0406.002",
+  "authorCode": "0406",
+  "workCode": "002",
+  "author": "Publius Alfenus Varus",
+  "title": "Iurisprudentia, fragmenta",
+  "edition": {
+    "publishedTitle": "Iurisprudentiae Anteiustinianae Reliquiae. Vol. 1",
+    "editor": "P. E. Huschke; E. Seckel; B. Kübler",
+    "publishedYear": 1908,
+    "sourceEdition": "Iurisprudentiae Anteiustinianae Reliquiae. Vol. 1, ed. P. E. Huschke; E. Seckel; B. Kübler, 1908",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "DIGESTORVM", "scopes": [1]}, " "]],
+    [["1", "1"], "In foedere . . . quod inter populum Ro‐", {"0xe3": "Gel. N.A. 7.5.1", "0xfa": "1"}],
+    [["1", "2"], "manum et Carthaginienses factum est, scriptum inue‐", {"0xe3": "Gel. N.A. 7.5.1", "0xfa": "1"}],
+    [["1", "3"], "nitur, ut Carthaginienses quotannis populo Romano ", {"0xe3": "Gel. N.A. 7.5.1", "0xfa": "1"}],
+    [["1", "4"], "darent certum pondus argenti puri puti, quaesitumque ", {"0xe3": "Gel. N.A. 7.5.1", "0xfa": "1"}],
+    [["1", "5"], "est, quid esset purum putum. respondi . . . ego ", {"0xe3": "Gel. N.A. 7.5.1", "0xfa": "1"}],
+    [["1", "6"], "putum esse ualde purum, sicut nouum nouicium dici‐", {"0xe3": "Gel. N.A. 7.5.1", "0xfa": "1"}],
+    [["1", "7"], "mus et proprium propicium, augere atque intendere ", {"0xe3": "Gel. N.A. 7.5.1", "0xfa": "1"}],
+    [["1", "8"], "uolentes noui et proprii significationem. ", {"0xe3": "Gel. N.A. 7.5.1", "0xfa": "1"}]
+  ]
+}

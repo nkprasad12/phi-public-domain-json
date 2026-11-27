@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1234.003",
+  "authorCode": "1234",
+  "workCode": "003",
+  "author": "Didascaliae et Argum. in Plautum",
+  "title": "Aulularia",
+  "edition": {
+    "publishedTitle": "Plauti Comoediae. Vol. 1",
+    "editor": "F. Leo",
+    "publishedYear": 1895,
+    "sourceEdition": "Plauti Comoediae. Vol. 1, ed. F. Leo, 1895",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "argument",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "AVLVLARIA", "scopes": [1]}, " "]],
+    [["ar1", "t"], [{"text": "ARGVMENTVM I", "scopes": [1]}, " "]],
+    [["ar1", "1"], "Senex avarus vix sibi credens Euclio "],
+    [["ar1", "2"], "domí suae defóssam multis cúm opibus "],
+    [["ar1", "3"], "aulam invenit, rursumque penitus conditam "],
+    [["ar1", "4"], "exanguis amens servat. eius filiam "],
+    [["ar1", "5"], "Lyconides vitiarat. interea senex "],
+    [["ar1", "6"], "Megadorus a sorore suasus ducere "],
+    [["ar1", "7"], "uxorem avari gnatam deposcit sibi. "],
+    [["ar1", "8"], "durús senex víx promittit, atque aulae timens "],
+    [["ar1", "9"], "domo sublatam variis abstrudit locis. "],
+    [["ar1", "10"], "insidias servos facit huius Lyconidis "],
+    [["ar1", "11"], "qui virginem vitiarat; atque ipse obsecrat "],
+    [["ar1", "12"], "avonculum Megadorum sibimet cedere "],
+    [["ar1", "13"], "uxorem amanti. per dolum mox Euclio "],
+    [["ar1", "14"], "cum perdidisset aulam, insperato invenit "],
+    [["ar1", "15"], "laetusque natam conlocat Lyconidi. "],
+    [["ar2", "t"], [{"text": "ARGVMENTVM II", "scopes": [1]}, " "]],
+    [["ar2", "1"], [{"text": "A", "fonts": [1]}, "ulam repertam auri plenam Euclio "]],
+    [["ar2", "2"], [{"text": "V", "fonts": [1]}, "i summa servat, miseris adfectus modis. "]],
+    [["ar2", "3"], [{"text": "L", "fonts": [1]}, "yconides istius vitiat filiam. "]],
+    [["ar2", "4"], [{"text": "V", "fonts": [1]}, "olt hanc Megadorus indotatam ducere, "]],
+    [["ar2", "5"], [{"text": "L", "fonts": [1]}, "ubensque ut faciat dat coquos cum obsonio. "]],
+    [["ar2", "6"], [{"text": "A", "fonts": [1]}, "uro formidat Euclio, abstrudit foris. "]],
+    [["ar2", "7"], [{"text": "R", "fonts": [1]}, "e ómni inspecta compressoris servolus "]],
+    [["ar2", "8"], [{"text": "I", "fonts": [1]}, "d surpit. illic Euclioni rem refert. "]],
+    [["ar2", "9"], [{"text": "A", "fonts": [1]}, "b eo donatur auro, uxore et filio. "]]
+  ]
+}

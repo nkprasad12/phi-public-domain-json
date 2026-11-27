@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat9500.031",
+  "authorCode": "9500",
+  "workCode": "031",
+  "author": "Anonymi Epici et Lyrici",
+  "title": "Versus Orphici ab Arnobio conversi",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["t"], [{"text": "VERSUS ORPHICI AB ARNOBIO CONVERSI", "scopes": [1]}, " "]],
+    [["1"], "Sic effata simul vestem contraxit ab imo ", {"0xe3": "Arnob. 5.26", "0xfa": "1"}],
+    [["2"], "obiecitque oculis formatas inguinibus res. ", {"0xe3": "Arnob. 5.26", "0xfa": "1"}],
+    [["3"], "Quas †cava succutiens Baubo manu—nam puerilis ", {"0xe3": "Arnob. 5.26", "0xfa": "1"}],
+    [["4"], "ollis vultus erat—plaudit, contrectat amice. ", {"0xe3": "Arnob. 5.26", "0xfa": "1"}],
+    [["5"], "Tum dea defigens augusti luminis orbes ", {"0xe3": "Arnob. 5.26", "0xfa": "1"}],
+    [["6"], "tristitias animi paulum mollita reponit; ", {"0xe3": "Arnob. 5.26", "0xfa": "1"}],
+    [["7"], "inde manu poclum sumit risuque sequenti ", {"0xe3": "Arnob. 5.26", "0xfa": "1"}],
+    [["8"], "perducit totum cyceonis laeta liquorem. ", {"0xe3": "Arnob. 5.26", "0xfa": "1"}]
+  ]
+}

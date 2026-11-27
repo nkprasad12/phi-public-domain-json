@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1234.001",
+  "authorCode": "1234",
+  "workCode": "001",
+  "author": "Didascaliae et Argum. in Plautum",
+  "title": "Amphitruo",
+  "edition": {
+    "publishedTitle": "Plauti Comoediae. Vol. 1",
+    "editor": "F. Leo",
+    "publishedYear": 1895,
+    "sourceEdition": "Plauti Comoediae. Vol. 1, ed. F. Leo, 1895",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "argument",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "AMPHITRVO", "scopes": [1]}, " "]],
+    [["ar1", "t"], [{"text": "ARGVMENTVM I", "scopes": [1]}, " "]],
+    [["ar1", "1"], "In faciem versus Amphitruonis Iuppiter, "],
+    [["ar1", "2"], "dum bellum gereret cum Telobois hostibus, "],
+    [["ar1", "3"], "Alcmenam uxorem cepit usurariam. "],
+    [["ar1", "4"], "Mercurius formam Sosiae servi gerit "],
+    [["ar1", "5"], "absentis: his Alcmena decipitur dolis. "],
+    [["ar1", "6"], "postquam rediere veri Amphitruo et Sosia, "],
+    [["ar1", "7"], "uterque deluduntur in mirum modum. "],
+    [["ar1", "8"], "hinc iurgium, tumultus uxori et viro, "],
+    [["ar1", "9"], "donec cum tonitru voce missa ex aethere "],
+    [["ar1", "10"], "adulterum se Iuppiter confessus est. "],
+    [["ar2", "t"], [{"text": "ARGVMENTVM II", "scopes": [1]}, " "]],
+    [["ar2", "1"], [{"text": "A", "fonts": [1]}, "more captus Alcumenas Iuppiter "]],
+    [["ar2", "2"], [{"text": "M", "fonts": [1]}, "utavit sese in formam éius coniugis, "]],
+    [["ar2", "3"], [{"text": "P", "fonts": [1]}, "ro patria Amphitruo dum decernit cum hostibus. "]],
+    [["ar2", "4"], [{"text": "H", "fonts": [1]}, "abitu Mercurius ei subservit Sosiae. "]],
+    [["ar2", "5"], [{"text": "I", "fonts": [1]}, "s advenientis servum ac dominum frustra habet. "]],
+    [["ar2", "6"], [{"text": "T", "fonts": [1]}, "urbas uxori ciet Amphitruo, atque invicem "]],
+    [["ar2", "7"], [{"text": "R", "fonts": [1]}, "aptant pro moechis. Blepharo captus arbiter "]],
+    [["ar2", "8"], [{"text": "V", "fonts": [1]}, "ter sit non quit Amphitruo decernere. "]],
+    [["ar2", "9"], [{"text": "O", "fonts": [1]}, "mnem rem noscunt. geminos Alcumena enititur.† "]]
+  ]
+}

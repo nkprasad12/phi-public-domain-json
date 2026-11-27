@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1336.001",
+  "authorCode": "1336",
+  "workCode": "001",
+  "author": "Scaevus Memor",
+  "title": "Tragoediae",
+  "edition": {
+    "publishedTitle": "Scaenicae Romanorum Poesis Fragmenta. Vol. 1",
+    "editor": "O. Ribbeck",
+    "publishedYear": 1897,
+    "sourceEdition": "Scaenicae Romanorum Poesis Fragmenta. Vol. 1, ed. O. Ribbeck, 1897",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["1"], "Scindímus atras ueterí planctu, ", {"0xe3": "[Sergius] GL 4.537K"}],
+    [["2"], "Cisséi, genas.  ", {"0xe3": "[Sergius] GL 4.537K"}]
+  ]
+}

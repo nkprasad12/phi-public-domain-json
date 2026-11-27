@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0515.001",
+  "authorCode": "0515",
+  "workCode": "001",
+  "author": "Sextus (vel Spurius) Ennius",
+  "title": "Grammatica",
+  "edition": {
+    "publishedTitle": "vel Sp.) Ennius. grammatica Grammaticae Romanae Fragmenta",
+    "editor": "G. Funaioli",
+    "publishedYear": 1907,
+    "sourceEdition": "Grammaticae Romanae Fragmenta, ed. G. Funaioli, 1907",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["1", "t"], [{"text": "DUBIA FRAGMENTA", "scopes": [1]}, " "]],
+    [["1", "1"], "topper fortasse valet in Enni et Pacui scriptis. ", {"0xe3": "Festus 352M", "0xfa": "1"}],
+    [["1", "2"], "apud Ennium est: ", {"0xe3": "Festus 352M", "0xfa": "1"}],
+    [["1", "3"], "topper quam nemo melius scit. ", {"0xe3": "Festus 352M", "0xfa": "1"}],
+    [["1", "4"], "Pacuvius: ", {"0xe3": "Festus 352M", "0xfa": "1"}],
+    [["1", "5"], "topper tecum, sist potestas, faxsit; sin mecum velit. ", {"0xe3": "Festus 352M", "0xfa": "1"}],
+    [["1", "6"], "at in antiquissimis scriptis celeriter ac mature. in Odyssia ", {"0xe3": "Festus 352M", "0xfa": "1"}],
+    [["1", "7"], "vetere: ", {"0xe3": "Festus 352M", "0xfa": "1"}],
+    [["1", "8"], "topper facit homones, ut prius fuerunt. ", {"0xe3": "Festus 352M", "0xfa": "1"}],
+    [["1", "9"], "topper citi ad aedis venimus Circae, ", {"0xe3": "Festus 352M", "0xfa": "1"}],
+    [["1", "10"], "simul duona coram portant ad navis. ", {"0xe3": "Festus 352M", "0xfa": "1"}],
+    [["1", "11"], "milia alia in isdem inserinuntur. ", {"0xe3": "Festus 352M", "0xfa": "1"}],
+    [["2", "1"], "erumnam ", {"0xe3": "Char. GL 1.98K", "0xfa": "2"}]
+  ]
+}

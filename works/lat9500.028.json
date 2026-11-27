@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat9500.028",
+  "authorCode": "9500",
+  "workCode": "028",
+  "author": "Anonymi Epici et Lyrici",
+  "title": "odarium",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["t"], [{"text": "ODARIUM", "scopes": [1]}, " "]],
+    [["1"], "Dum semihiulco savio ", {"0xe3": "Gel. N.A. 19.11.4", "0xfa": "1"}],
+    [["2"], "meum puellum savior ", {"0xe3": "Gel. N.A. 19.11.4", "0xfa": "1"}],
+    [["3"], "dulcemque florem spiritus ", {"0xe3": "Gel. N.A. 19.11.4", "0xfa": "1"}],
+    [["4"], "duco ex aperto tramite, ", {"0xe3": "Gel. N.A. 19.11.4", "0xfa": "1"}],
+    [["5"], "†anima aegra et saucia ", {"0xe3": "Gel. N.A. 19.11.4", "0xfa": "1"}],
+    [["6"], "cucurrit ad labeas mihi ", {"0xe3": "Gel. N.A. 19.11.4", "0xfa": "1"}],
+    [["7"], "rictumque in oris pervium ", {"0xe3": "Gel. N.A. 19.11.4", "0xfa": "1"}],
+    [["8"], "et labra pueri mollia, ", {"0xe3": "Gel. N.A. 19.11.4", "0xfa": "1"}],
+    [["9"], "rimata itineri transitus, ", {"0xe3": "Gel. N.A. 19.11.4", "0xfa": "1"}],
+    [["10"], "ut transiliret nititur. ", {"0xe3": "Gel. N.A. 19.11.4", "0xfa": "1"}],
+    [["11"], "Tum si morae quid plusculae ", {"0xe3": "Gel. N.A. 19.11.4", "0xfa": "1"}],
+    [["12"], "fuisset in coetu osculi, ", {"0xe3": "Gel. N.A. 19.11.4", "0xfa": "1"}],
+    [["13"], "Amoris igni percita ", {"0xe3": "Gel. N.A. 19.11.4", "0xfa": "1"}],
+    [["14"], "transisset et me linqueret ", {"0xe3": "Gel. N.A. 19.11.4", "0xfa": "1"}],
+    [["15"], "et mira prorsum res foret, ", {"0xe3": "Gel. N.A. 19.11.4", "0xfa": "1"}],
+    [["16"], "ut fierem ad me mortuus, ", {"0xe3": "Gel. N.A. 19.11.4", "0xfa": "1"}],
+    [["17"], "ad puerum ⟨ut⟩ intus viverem.  ", {"0xe3": "Gel. N.A. 19.11.4", "0xfa": "1"}]
+  ]
+}

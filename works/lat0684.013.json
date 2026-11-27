@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0684.013",
+  "authorCode": "0684",
+  "workCode": "013",
+  "author": "M. Terentius Varro",
+  "title": "Epistulae Latinae",
+  "edition": {
+    "publishedTitle": "Nonii Marcelli De Conpendiosa Doctrina Libros XX. Vols. 1-3",
+    "editor": "W. M. Lindsay",
+    "publishedYear": 1903,
+    "sourceEdition": "Nonii Marcelli De Conpendiosa Doctrina Libros XX. Vols. 1–3, ed. W. M. Lindsay, 1903",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "EPISTULAE LATINAE", "scopes": [1]}, " "]],
+    [["1", "1"], "immo, cum amicorum domus fumat, hilarisco. ", {"0xe3": "Non. 121M", "0xfa": "1"}],
+    [["2", "1"], "tuum opus nemo imitare potest. ", {"0xe3": "Non. 473M", "0xfa": "2"}],
+    [["3", "1"], "si venisses Capuam, quod et pueros minutos vides libenter ", {"0xe3": "Non. 141M", "0xfa": "3"}],
+    [["3", "2"], "et maioris animadvertere non vis. ", {"0xe3": "Non. 141M", "0xfa": "3"}],
+    [["4", "1"], "si te in libertatem vindicare non potes, feres fortunam. ", {"0xe3": "Non. 419M", "0xfa": "4"}]
+  ]
+}

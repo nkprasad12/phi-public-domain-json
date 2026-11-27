@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0410.001",
+  "authorCode": "0410",
+  "workCode": "001",
+  "author": "Aprissius (?)",
+  "title": "Fragmentum",
+  "edition": {
+    "publishedTitle": "Scaenicae Romanorum Poesis Fragmenta. Vol. 2",
+    "editor": "O. Ribbeck",
+    "publishedYear": 1898,
+    "sourceEdition": "Scaenicae Romanorum Poesis Fragmenta. Vol. 2, ed. O. Ribbeck, 1898",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["1"], "Io búcco!—Quis me iúbilat?—Vicínus tuus antíquus.  ", {"0xe3": "Var. L. 6.68"}]
+  ]
+}

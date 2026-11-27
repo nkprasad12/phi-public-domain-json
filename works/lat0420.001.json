@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0420.001",
+  "authorCode": "0420",
+  "workCode": "001",
+  "author": "Publius Aufidius Namusa",
+  "title": "Iurisprudentia",
+  "edition": {
+    "publishedTitle": "Iurisprudentiae Anteiustinianae Reliquiae. Vol. 1",
+    "editor": "P. E. Huschke; E. Seckel; B. Kübler",
+    "publishedYear": 1908,
+    "sourceEdition": "Iurisprudentiae Anteiustinianae Reliquiae. Vol. 1, ed. P. E. Huschke; E. Seckel; B. Kübler, 1908",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["1", "1"], "Si quis alio uocitatur nomine tum, ", {"0xe3": "Prisc. GL 2.384K"}],
+    [["1", "2"], "cum lis contestatur, atque olim uocitabatur. ", {"0xe3": "Prisc. GL 2.384K"}]
+  ]
+}

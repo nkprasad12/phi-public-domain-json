@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1248.017",
+  "authorCode": "1248",
+  "workCode": "017",
+  "author": "Marcus Cornelius Fronto",
+  "title": "Carmina",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["2", "1"], "laetare bacchare praesente Frontone ", {"0xe3": "Diom. GL 1.513K", "0xfa": "1"}]
+  ]
+}

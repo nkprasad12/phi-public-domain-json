@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1234.010",
+  "authorCode": "1234",
+  "workCode": "010",
+  "author": "Didascaliae et Argum. in Plautum",
+  "title": "Mercator",
+  "edition": {
+    "publishedTitle": "Plauti Comoediae. Vol. 1",
+    "editor": "F. Leo",
+    "publishedYear": 1895,
+    "sourceEdition": "Plauti Comoediae. Vol. 1, ed. F. Leo, 1895",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "argument",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "MERCATOR", "scopes": [1]}, " "]],
+    [["ar1", "t"], [{"text": "ARGVMENTVM I", "scopes": [1]}, " "]],
+    [["ar1", "1"], [{"text": "M", "fonts": [1]}, "issus mercatum áb suo adulescens patre "]],
+    [["ar1", "2"], [{"text": "E", "fonts": [1]}, "mit atque adportat scita forma mulierem. "]],
+    [["ar1", "3"], [{"text": "R", "fonts": [1]}, "equirit quae sit, postquam eam vidit, senex: "]],
+    [["ar1", "4"], [{"text": "C", "fonts": [1]}, "onfingit servos emptam matri pedisequam. "]],
+    [["ar1", "5"], [{"text": "A", "fonts": [1]}, "mat senex hanc, ac se simulans vendere "]],
+    [["ar1", "6"], [{"text": "T", "fonts": [1]}, "radit vicino; eum putat uxor sibi "]],
+    [["ar1", "7"], [{"text": "O", "fonts": [1]}, "bduxe scortum. tum Charinum éx fuga "]],
+    [["ar1", "8"], [{"text": "R", "fonts": [1]}, "etrahit sodalis, postquam amicam ínvenit. "]],
+    [["ar2", "t"], [{"text": "ARGVMENTVM II", "scopes": [1]}, " "]],
+    [["ar2", "1"], "Mercatum asotum filium extrudit pater. "],
+    [["ar2", "2"], "is peregre missus redimit ancillam hospitis "],
+    [["ar2", "3"], "amore captus, advehit. nave exilit, "],
+    [["ar2", "4"], "pater advolat, ⟨vix⟩ visam ancillam deperit. "],
+    [["ar2", "5"], "cuius sit percontatur; servos pedisequam "],
+    [["ar2", "6"], "ab adulescente matri ⟨ait⟩ emptam ipsius. "],
+    [["ar2", "7"], "senex, sibi prospiciens, ut amico suo "],
+    [["ar2", "8"], "veniret natum orabat, natus ut suo: "],
+    [["ar2", "9"], "hic filium subdiderat vicini, pater "],
+    [["ar2", "10"], "vicinum; praemercatur ancillam senex. "],
+    [["ar2", "11"], "eam domi deprehensam coniunx illius "],
+    [["ar2", "12"], "vicini scortum insimulat, protelat virum. "],
+    [["ar2", "13"], "mercator expes patria fugere destinat, "],
+    [["ar2", "14"], "prohibetur a sodale, qui patrem illius "],
+    [["ar2", "15"], "orat cum suo patre, nato ut cederet.† "]
+  ]
+}

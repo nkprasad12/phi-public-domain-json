@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat2305.001",
+  "authorCode": "2305",
+  "workCode": "001",
+  "author": "Caelius Aurelianus",
+  "title": "E Parmenide de natura",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["t"], [{"text": "E Parmenide de natura", "scopes": [1]}, " "]],
+    [["1"], "Femina virque simul Veneris cum germina miscent, ", {"0xe3": "Cael. Aur. chron. 4.9.545A", "0xfa": "1"}],
+    [["2"], "venis informans diverso ex sanguine virtus ", {"0xe3": "Cael. Aur. chron. 4.9.545A", "0xfa": "1"}],
+    [["3"], "temperiem servans bene condita corpora fingit.  ", {"0xe3": "Cael. Aur. chron. 4.9.545A", "0xfa": "1"}],
+    [["4"], "Nam si virtutes permixto semine pugnent ", {"0xe3": "Cael. Aur. chron. 4.9.545A", "0xfa": "1"}],
+    [["5"], "nec faciant unam permixto in corpore, dirae ", {"0xe3": "Cael. Aur. chron. 4.9.545A", "0xfa": "1"}],
+    [["6"], "nascentem gemino vexabunt semine sexum. ", {"0xe3": "Cael. Aur. chron. 4.9.545A", "0xfa": "1"}]
+  ]
+}

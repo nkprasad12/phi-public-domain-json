@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1234.015",
+  "authorCode": "1234",
+  "workCode": "015",
+  "author": "Didascaliae et Argum. in Plautum",
+  "title": "Pseudolus",
+  "edition": {
+    "publishedTitle": "Plauti Comoediae. Vol. 2",
+    "editor": "F. Leo",
+    "publishedYear": 1896,
+    "sourceEdition": "Plauti Comoediae. Vol. 2, ed. F. Leo, 1896",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "argument",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "PSEVDOLVS", "scopes": [1]}, " "]],
+    [["di", "1"], "M. IVNIO. M. FIL. PR. VRB. "],
+    [["di", "2"], "AC. M. "],
+    [["ar1", "t"], [{"text": "ARGVMENTVM I", "scopes": [1]}, " "]],
+    [["ar1", "1"], [{"text": "P", "fonts": [1]}, "raesentis numerat quindecim miles minas, "]],
+    [["ar1", "2"], [{"text": "S", "fonts": [1]}, "imul consignat symbolum, ut Phoenicium "]],
+    [["ar1", "3"], [{"text": "E", "fonts": [1]}, "í det leno, qui eum cum rélicuo adferat. "]],
+    [["ar1", "4"], [{"text": "V", "fonts": [1]}, "enientem caculam intervortit symbolo, "]],
+    [["ar1", "5"], [{"text": "D", "fonts": [1]}, "icens Syrum se Ballionis, Pseudolus "]],
+    [["ar1", "6"], [{"text": "O", "fonts": [1]}, "pemque erili íta tulit; nam Simmiae "]],
+    [["ar1", "7"], [{"text": "L", "fonts": [1]}, "eno mulierem, quem is supposuit, tradidit. "]],
+    [["ar1", "8"], [{"text": "V", "fonts": [1]}, "enit Harpax verus: res palam cognoscitur, "]],
+    [["ar1", "9"], [{"text": "S", "fonts": [1]}, "enexque argentum, quod erat pactus, reddidit. "]],
+    [["ar2", "t"], [{"text": "ARGVMENTVM II", "scopes": [1]}, " "]],
+    [["ar2", "1"], "Calidorus ịụṿẹṇịṣ m⟨eretricem Phoenicium⟩ "],
+    [["ar2", "2"], "ecflictim deperibat, nummorum indigus; "],
+    [["ar2", "3"], "eandem miles, qui viginti mulierem "],
+    [["ar2", "4"], "minis mercatus abiit, solvit quindecim. "],
+    [["ar2", "5"], "scortum reliquit ad lenonem ac symbolum, "],
+    [["ar2", "6"], "ut qui attulisset signum simile cetero "],
+    [["ar2", "7"], "cum pretio, secum aveheret emptam mulierem. "],
+    [["ar2", "8"], "mox missus ut prehendat scortum a milite "],
+    [["ar2", "9"], "venit calator militaris. hunc ḍọḷọ "],
+    [["ar2", "10"], "adgreditur adulescentis servus Pseudolus "],
+    [["ar2", "11"], "tamquam lenonis atriensis: symbolum "],
+    [["ar2", "12"], "aufert, minas⟨que⟩ quinque acceptas mutuas "],
+    [["ar2", "13"], "dat subditicio caculae cum symbolo; "],
+    [["ar2", "14"], "lenonem fallit † secophantac̣ịẹ cacula. "],
+    [["ar2", "15"], "scorto Calidorus potitur, vino Pseudolus. "]
+  ]
+}

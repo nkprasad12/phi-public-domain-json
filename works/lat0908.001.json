@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0908.001",
+  "authorCode": "0908",
+  "workCode": "001",
+  "author": "Attius Labeo",
+  "title": "versio Latina Iliados",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["1"], "Crudum manduces Priamum Priamique pisinnos.  ", {"0xe3": "Schol. Pers. 1.4"}]
+  ]
+}

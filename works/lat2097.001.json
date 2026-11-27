@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat2097.001",
+  "authorCode": "2097",
+  "workCode": "001",
+  "author": "Sextus Paconianus",
+  "title": "carmen",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["1"], "Eoo Oceano Hyperion fulgurat Euro; ", {"0xe3": "Diom. GL 1.499K"}],
+    [["2"], "Arctoo plaustro Boreas bacchatur †rheno; ", {"0xe3": "Diom. GL 1.499K"}],
+    [["3"], "Hesperio Zephyro Orion volvitur [austro]. ", {"0xe3": "Diom. GL 1.499K"}],
+    [["4"], "fulva Paraetonio vaga Cynthia proruit Austro. ", {"0xe3": "Diom. GL 1.499K"}]
+  ]
+}

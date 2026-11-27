@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0680.001",
+  "authorCode": "0680",
+  "workCode": "001",
+  "author": "Gaius Valgius Rufus",
+  "title": "Carmina",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["1", "t"], [{"text": "EPIGRAMMA", "scopes": [1]}, " "]],
+    [["1", "1"], "–⏑⏑–⏑⏑–⏑ situ rugosa, rutunda ", {"0xe3": "Char. GL 1.108K", "0xfa": "1"}],
+    [["1", "2"], "margarita ", {"0xe3": "Char. GL 1.108K", "0xfa": "1"}],
+    [["2", "t"], [{"text": "ELEGIAE", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "1"}],
+    [["2", "1"], "Codrusq̣ụẹ ille canit, quali tu voce canebas ", {"0xe3": "Sch. Veron. Verg. Ecl. 7.22", "0xfa": "2"}],
+    [["2", "2"], "atque solet numeros dicere, Cinna, tuos, ", {"0xe3": "Sch. Veron. Verg. Ecl. 7.22", "0xfa": "2"}],
+    [["2", "3"], "dulcior ut numquam Pylio profluxerit ore ", {"0xe3": "Sch. Veron. Verg. Ecl. 7.22", "0xfa": "2"}],
+    [["2", "4"], "Nestoris aut docto pectore Demodoci ", {"0xe3": "Sch. Veron. Verg. Ecl. 7.22", "0xfa": "2"}],
+    [["2", "5"], "⟨Con⟩tra ⟨si nu⟩llam credis ṃịḥị te sine vitam, ", {"0xe3": "Sch. Veron. Verg. Ecl. 7.22", "0xfa": "2"}],
+    [["2", "6"], "noctem, non hilarum posse p⟨lacer⟩e d⟨iem⟩, ", {"0xe3": "Sch. Veron. Verg. Ecl. 7.22", "0xfa": "2"}],
+    [["2", "7"], "falleris insanus quantum si gurgite nauta ", {"0xe3": "Sch. Veron. Verg. Ecl. 7.22", "0xfa": "2"}],
+    [["2", "8"], "Criseae quaerat flumina Castaliae.  ", {"0xe3": "Sch. Veron. Verg. Ecl. 7.22", "0xfa": "2"}],
+    [["3", "1"], "et placidam fossae qua iungunt ora Padusam ", {"0xe3": "Serv. Dan. A. 11.457", "0xfa": "3"}],
+    [["3", "2"], "navigat Alpini flumina magna Padi. ", {"0xe3": "Serv. Dan. A. 11.457", "0xfa": "3"}],
+    [["4", "1"], "Hic mea me longo succedens prora remulco ", {"0xe3": "Isid. Orig. 19.4.8", "0xfa": "4"}],
+    [["4", "2"], "laetantem gratis sistit in hospitiis. ", {"0xe3": "Isid. Orig. 19.4.8", "0xfa": "4"}],
+    [["5", "t"], [{"text": "E LIBRIS INCERTIS", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "4"}],
+    [["5", "1"], "Sed nos ante casam tepidi mulgaria lactis ", {"0xe3": "Serv. Dan. G. 3.177", "0xfa": "5"}],
+    [["5", "2"], "et sinum bimi cessamus ponere Bacchi? ", {"0xe3": "Serv. Dan. G. 3.177", "0xfa": "5"}],
+    [["6", "1"], "perfusam pelvem ", {"0xe3": "Gr. inc. dub. nom. GL 5.586K", "0xfa": "6"}],
+    [["7", "1"], "unicum  ", {"0xe3": "Sen. Ep. 51.1", "0xfa": "7"}]
+  ]
+}

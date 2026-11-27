@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1908.001",
+  "authorCode": "1908",
+  "workCode": "001",
+  "author": "Gallus Antipater",
+  "title": "Historiae",
+  "edition": {
+    "publishedTitle": "Historicorum Romanorum Reliquiae, Vol. 2",
+    "editor": "H. Peter",
+    "publishedYear": 1906,
+    "sourceEdition": "Historicorum Romanorum Reliquiae, Vol. 2, ed. H. Peter, 1906",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["1", "1"], "Venimus ad imperatorem nominis sui. ", {"0xe3": "Hist. Aug. Claud. 5.4"}]
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1234.012",
+  "authorCode": "1234",
+  "workCode": "012",
+  "author": "Didascaliae et Argum. in Plautum",
+  "title": "Mostellaria",
+  "edition": {
+    "publishedTitle": "Plauti Comoediae. Vol. 2",
+    "editor": "F. Leo",
+    "publishedYear": 1896,
+    "sourceEdition": "Plauti Comoediae. Vol. 2, ed. F. Leo, 1896",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "argument",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "MOSTELLARIA", "scopes": [1]}, " "]],
+    [["ar", "t"], [{"text": "ARGVMENTVM", "scopes": [1]}, " "]],
+    [["ar", "1"], [{"text": "M", "fonts": [1]}, "anu mísit emptos suos amores Philolaches "]],
+    [["ar", "2"], [{"text": "O", "fonts": [1]}, "mnemque absente rem suo absumit patre. "]],
+    [["ar", "3"], [{"text": "S", "fonts": [1]}, "enem ut revenit ludificatur Tranio: "]],
+    [["ar", "4"], [{"text": "T", "fonts": [1]}, "errifica monstra dicit fieri in aedibus "]],
+    [["ar", "5"], [{"text": "E", "fonts": [1]}, "t inde † primum emigratum. intervenit "]],
+    [["ar", "6"], [{"text": "L", "fonts": [1]}, "ucripeta faenus faenerator postulans. "]],
+    [["ar", "7"], [{"text": "L", "fonts": [1]}, "udosque rursum fit senex; nam mutuom "]],
+    [["ar", "8"], [{"text": "A", "fonts": [1]}, "cceptum dicit pignus emptis aedibus. "]],
+    [["ar", "9"], [{"text": "R", "fonts": [1]}, "equirit quae sint: ait vicini proxumi. "]],
+    [["ar", "10"], [{"text": "I", "fonts": [1]}, "nspectat illas. post se derisum dolet, "]],
+    [["ar", "11"], [{"text": "A", "fonts": [1]}, "b sui sodale gnati exoratur tamen. "]]
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0981.001",
+  "authorCode": "0981",
+  "workCode": "001",
+  "author": "Gaius Asinius Pollio",
+  "title": "Carmina",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["1"], "–⏑⏑–⏑⏑– Veneris antistita Cupra  ", {"0xe3": "Char. GL 1.100K"}]
+  ]
+}

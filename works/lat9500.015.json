@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat9500.015",
+  "authorCode": "9500",
+  "workCode": "015",
+  "author": "Anonymi Epici et Lyrici",
+  "title": "in Carbonem versus popularis",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["t"], [{"text": "IN CARBONEM VERSUS POPULARIS", "scopes": [1]}, " "]],
+    [["1"], "Postquam Crassus carbo factus, Carbo crassus factus est. ", {"0xe3": "Plot. Sac. A. Gr. GL 6.461K", "0xfa": "1"}]
+  ]
+}

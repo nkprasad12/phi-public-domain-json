@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1234.018",
+  "authorCode": "1234",
+  "workCode": "018",
+  "author": "Didascaliae et Argum. in Plautum",
+  "title": "Trinummus",
+  "edition": {
+    "publishedTitle": "Plauti Comoediae. Vol. 2",
+    "editor": "F. Leo",
+    "publishedYear": 1896,
+    "sourceEdition": "Plauti Comoediae. Vol. 2, ed. F. Leo, 1896",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "argument",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "TRINVMMVS", "scopes": [1]}, " "]],
+    [["ar", "t"], [{"text": "ARGVMENTVM", "scopes": [1]}, " "]],
+    [["ar", "1"], [{"text": "T", "fonts": [1]}, "hensaurum abstrusum ábiens peregre Charmides, "]],
+    [["ar", "2"], [{"text": "R", "fonts": [1]}, "emque omnem amico Callicli mandat suo. "]],
+    [["ar", "3"], [{"text": "I", "fonts": [1]}, "stoc absente male rem perdit filius; "]],
+    [["ar", "4"], [{"text": "N", "fonts": [1]}, "am et aedis vendit: has mercatur Callicles. "]],
+    [["ar", "5"], [{"text": "V", "fonts": [1]}, "irgo indotata soror istius poscitur; "]],
+    [["ar", "6"], [{"text": "M", "fonts": [1]}, "inus quo cum invidia eí det dotem Callicles, "]],
+    [["ar", "7"], [{"text": "M", "fonts": [1]}, "andat qui dicat aurum ferre se a patre. "]],
+    [["ar", "8"], [{"text": "V", "fonts": [1]}, "t venit ad aedis, hunc deludit Charmides "]],
+    [["ar", "9"], [{"text": "S", "fonts": [1]}, "enex, ut rediit; quoius nubunt liberi. "]]
+  ]
+}

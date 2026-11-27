@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0405.001",
+  "authorCode": "0405",
+  "workCode": "001",
+  "author": "Clodius Tuscus",
+  "title": "Grammatica, fragmenta",
+  "edition": {
+    "publishedTitle": "Grammaticae Romanae Fragmenta",
+    "editor": "G. Funaioli",
+    "publishedYear": 1907,
+    "sourceEdition": "Grammaticae Romanae Fragmenta, ed. G. Funaioli, 1907",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["1", "1"], "mussare est ex Graeco; conprimere oculos ", {"0xe3": "Serv. Dan. A. 12.657"}],
+    [["1", "2"], "Graeci μῦσαι dicunt. ", {"0xe3": "Serv. Dan. A. 12.657"}]
+  ]
+}

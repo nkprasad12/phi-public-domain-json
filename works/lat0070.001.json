@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0070.001",
+  "authorCode": "0070",
+  "workCode": "001",
+  "author": "Gnaeus Gellius",
+  "title": "Annales",
+  "edition": {
+    "publishedTitle": "Historicorum Romanorum Reliquiae. Vol. 1",
+    "editor": "H. Peter",
+    "publishedYear": 1914,
+    "sourceEdition": "Historicorum Romanorum Reliquiae. Vol. 1, ed. H. Peter, 1914",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "ANNALES", "scopes": [1]}, " "]],
+    [["12", "t"], [{"text": "EX LIBRO II", "scopes": [1]}, " "]],
+    [["12", "1"], "Deabus . . . supplicans . . . ", {"0xe3": "Char. GL 1.54K", "0xfa": "1"}],
+    [["13", "1"], "Multitudo puerorum iam erat ex raptabus. ", {"0xe3": "Char. GL 1.54K", "0xfa": "2"}],
+    [["14", "t"], [{"text": "EX LIBRO III", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "2"}],
+    [["14", "1"], "Capite cum aliis paucabus consilium. ", {"0xe3": "Char. GL 1.54K", "0xfa": "3"}],
+    [["15", "1"], "'Neria Martis, te obsecro, pacem dato, ", {"0xe3": "Gel. N.A. 13.23.13", "0xfa": "4"}],
+    [["15", "2"], "uti liceat nuptiis propriis et prosperis uti, quod de tui coniugis ", {"0xe3": "Gel. N.A. 13.23.13", "0xfa": "4"}],
+    [["15", "3"], "consilio contigit, uti nos itidem integras raperent, unde liberos sibi ", {"0xe3": "Gel. N.A. 13.23.13", "0xfa": "4"}],
+    [["15", "4"], "et suis, posteros patriae pararent.' ", {"0xe3": "Gel. N.A. 13.23.13", "0xfa": "4"}],
+    [["22", "t"], [{"text": "EX LIBRO V", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "4"}],
+    [["22", "1"], "Puellabus . . . ", {"0xe3": "Char. GL 1.54K", "0xfa": "5"}],
+    [["23", "t"], [{"text": "EX LIBRO VII", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "5"}],
+    [["23", "1"], "Pro duabus pudicabus . . . ", {"0xe3": "Char. GL 1.54K", "0xfa": "6"}],
+    [["26", "t"], [{"text": "EX LIBRO XXXIII", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "6"}],
+    [["26", "1"], "caluariaeque eius ipsum ossum expurgarunt inauraueruntque. ", {"0xe3": "Char. GL 1.55K", "0xfa": "7"}],
+    [["29", "t"], [{"text": "EX LIBRO XCVII", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "7"}],
+    [["29", "1"], "portabus . . . oleabus ", {"0xe3": "Char. GL 1.54K", "0xfa": "8"}],
+    [["30", "t"], [{"text": "INCERTAE SEDIS RELIQVIAE", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "8"}],
+    [["30", "1"], "Postquam tempestas sedauit, Atherbal taurum immolauit. ", {"0xe3": "Gel. N.A. 18.12.6", "0xfa": "9"}],
+    [["31", "1"], "regerum . . . lapiderum ", {"0xe3": "Char. GL 1.54K", "0xfa": "10"}],
+    [["32", "1"], "fora nauium ", {"0xe3": "Char. GL 1.71K", "0xfa": "11"}],
+    [["33", "1"], "deliquium solis . . . deliquionem ", {"0xe3": "Serv. Dan. A. 4.390", "0xfa": "12"}]
+  ]
+}

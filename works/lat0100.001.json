@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0100.001",
+  "authorCode": "0100",
+  "workCode": "001",
+  "author": "Luscius Lanuvinus",
+  "title": "Palliatae",
+  "edition": {
+    "publishedTitle": "Scaenicae Romanorum Poesis Fragmenta. Vol. 2",
+    "editor": "O. Ribbeck",
+    "publishedYear": 1898,
+    "sourceEdition": "Scaenicae Romanorum Poesis Fragmenta. Vol. 2, ed. O. Ribbeck, 1898",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["t"], [{"text": "THENSAVRVS", "scopes": [1]}, " "]],
+    [["1"], "Athénienses, béllum cum Rhodiénsibus ", {"0xe3": "Don. Ter. Eu. 10", "0xfa": "1"}],
+    [["2"], "Quod fúerit quid ego hic praédicem? . . . .  ", {"0xe3": "Don. Ter. Eu. 10", "0xfa": "1"}]
+  ]
+}

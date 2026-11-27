@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0312.001",
+  "authorCode": "0312",
+  "workCode": "001",
+  "author": "Fabius Dossennus",
+  "title": "Carmina, fragmentum",
+  "edition": {
+    "publishedTitle": "C. Plini Secundi Naturalis Historiae Libri XXXVII, Vol. 2",
+    "editor": "C. Mayhoff",
+    "publishedYear": 1909,
+    "sourceEdition": "C. Plini Secundi Naturalis Historiae Libri XXXVII, Vol. 2, ed. C. Mayhoff",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["t"], [{"text": "Fragmentum", "scopes": [1]}, " "]],
+    [["1"], "Mittebam vinum pulchrum, murrinam. ", {"0xe3": "Plin. Nat. 14.92", "0xfa": "1"}]
+  ]
+}

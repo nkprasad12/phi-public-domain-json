@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0492.001",
+  "authorCode": "0492",
+  "workCode": "001",
+  "author": "Commentarii Augurum",
+  "title": "Commentarii Augurum",
+  "edition": {
+    "publishedTitle": "M. Terenti Varronis De Linguae Latinae Quae Supersunt",
+    "editor": "G. Goetz; F. Schoell",
+    "publishedYear": 1910,
+    "sourceEdition": "M. Terenti Varronis De Linguae Latinae Quae Supersunt, ed. G. Goetz; F. Schoell, 1910",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "line"
+  ],
+  "lines": [
+    [["t"], [{"text": "Commentarii Augurum", "scopes": [1]}, " "]],
+    [["1"], "[i]tem⟨pla⟩ tescaque ", {"0xe3": "Var. L. 7.8", "0xfa": "1"}],
+    [["2"], "†me ita sunto quoad ego †eas te lingua[m] nuncupavero. ullaber ", {"0xe3": "Var. L. 7.8", "0xfa": "1"}],
+    [["3"], "arbos quirquir est, quam me sentio dixisse, templum tescumque[m] ", {"0xe3": "Var. L. 7.8", "0xfa": "1"}],
+    [["4"], "†festo in sinistrum. ollaner arbos quirquir est, quod me sentio di‐", {"0xe3": "Var. L. 7.8", "0xfa": "1"}],
+    [["5"], "xisse te⟨m⟩plum tescumque[m] †festo dextrum. inter ea conregione ", {"0xe3": "Var. L. 7.8", "0xfa": "1"}],
+    [["6"], "conspicione cortumione utique ea erectissime sensi. ", {"0xe3": "Var. L. 7.8", "0xfa": "1"}]
+  ]
+}

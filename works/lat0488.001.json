@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0488.001",
+  "authorCode": "0488",
+  "workCode": "001",
+  "author": "Servius Clodius",
+  "title": "Grammatica",
+  "edition": {
+    "publishedTitle": "Grammaticae Romanae Fragmenta",
+    "editor": "G. Funaioli",
+    "publishedYear": 1907,
+    "sourceEdition": "Grammaticae Romanae Fragmenta, ed. G. Funaioli, 1907",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["1", "t1"], [{"text": "FRAGMENTA", "scopes": [1]}, " "]],
+    [["1", "t2"], [{"text": "COMMENTARIORUM", "scopes": [1]}, " "]],
+    [["1", "1"], "fomenta taleae excisae ex arboribus. ", {"0xe3": "Serv. Dan. A. 1.176", "0xfa": "1"}],
+    [["2", "1"], "astulae ambustae, ligna cavata a fungis nomine excepto. ", {"0xe3": "Serv. Dan. A. 1.176", "0xfa": "2"}],
+    [["3", "1"], "insinuem, intro eam penitus ", {"0xe3": "Serv. Dan. A. 2.229", "0xfa": "3"}],
+    [["5", "1"], "vasta, inania magna ", {"0xe3": "Serv. Dan. A. 1.52", "0xfa": "4"}],
+    [["6", "t"], [{"text": "INCERTAE SEDIS", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "4"}],
+    [["6", "1"], "axitiosas ", {"0xe3": "Var. L. 7.66", "0xfa": "5"}],
+    [["7", "1"], "delicuum ", {"0xe3": "Var. L. 7.106", "0xfa": "6"}],
+    [["8", "1"], "quae praeficeretur ancillis, ", {"0xe3": "Var. L. 7.70", "0xfa": "7"}],
+    [["8", "2"], "quem ad modum lamentarentur, praefica est dicta. ", {"0xe3": "Var. L. 7.70", "0xfa": "7"}]
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0709.001",
+  "authorCode": "0709",
+  "workCode": "001",
+  "author": "Domitius Marsus",
+  "title": "Carmina",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["1", "t"], [{"text": "CICUTA", "scopes": [1]}, " "]],
+    [["1", "1"], "Omnia cum Bavio communia frater habebat, ", {"0xe3": "Philarg. Verg. Ecl. 3.90", "0xfa": "1"}],
+    [["1", "2"], "unianimi fratres sicut habere solent, ", {"0xe3": "Philarg. Verg. Ecl. 3.90", "0xfa": "1"}],
+    [["1", "3"], "rura domum nummos atque omnia: denique ut aiunt ", {"0xe3": "Philarg. Verg. Ecl. 3.90", "0xfa": "1"}],
+    [["1", "4"], "corporibus geminis spiritus unus erat. ", {"0xe3": "Philarg. Verg. Ecl. 3.90", "0xfa": "1"}],
+    [["1", "5"], "Sed postquam alterius mulier †concubitum ", {"0xe3": "Philarg. Verg. Ecl. 3.90", "0xfa": "1"}],
+    [["1", "6"], "novit, deposuit alter amicitiam. ", {"0xe3": "Philarg. Verg. Ecl. 3.90", "0xfa": "1"}],
+    [["1", "7"], "†[Et] omnia tunc ira, tunc desoluta omnia ", {"0xe3": "Philarg. Verg. Ecl. 3.90", "0xfa": "1"}],
+    [["1", "8"], "⟨et⟩ nova regna duos accipiunt ⟨dominos.⟩ ", {"0xe3": "Philarg. Verg. Ecl. 3.90", "0xfa": "1"}],
+    [["2", "t1"], [{"text": "FABELLAE", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "1"}],
+    [["2", "t2"], [{"text": "Liber IX", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "1"}],
+    [["2", "1"], "callum sibi pectore quendam  ", {"0xe3": "Char. GL 1.72K", "0xfa": "2"}],
+    [["3", "t"], [{"text": "EX INCERTIS LIBRIS", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "2"}],
+    [["3", "1"], "Epirota tenellorum nutricula vatum ", {"0xe3": "Suet. Gram. et Rhet. 16.3", "0xfa": "3"}],
+    [["4", "1"], "Si quos Orbilius ferula scuticaque cecidit ", {"0xe3": "Suet. Gram. et Rhet. 9.3", "0xfa": "4"}],
+    [["5", "1"], "hircum et alumen olens ", {"0xe3": "Diom. GL 1.319K", "0xfa": "5"}],
+    [["6", "1"], "–⏑⏑– adipis pondo bis dena vetustae ", {"0xe3": "Prisc. GL 2.168K", "0xfa": "6"}],
+    [["7", "1"], "Te quoque Vergilio comitem non aequa, Tibulle ", {"0xe3": "Tibulli codd. in fine 171L", "0xfa": "7"}],
+    [["7", "2"], "mors iuvenem campos misit ad Elysios, ", {"0xe3": "Tibulli codd. in fine 171L", "0xfa": "7"}],
+    [["7", "3"], "ne foret aut elegis molles qui fleret amores ", {"0xe3": "Tibulli codd. in fine 171L", "0xfa": "7"}],
+    [["7", "4"], "aut caneret forti regia bella pede. ", {"0xe3": "Tibulli codd. in fine 171L", "0xfa": "7"}]
+  ]
+}

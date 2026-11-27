@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0634.001",
+  "authorCode": "0634",
+  "workCode": "001",
+  "author": "Santra",
+  "title": "Tragoediae",
+  "edition": {
+    "publishedTitle": "Scaenicae Romanorum Poesis Fragmenta. Vol. 1",
+    "editor": "O. Ribbeck",
+    "publishedYear": 1897,
+    "sourceEdition": "Scaenicae Romanorum Poesis Fragmenta. Vol. 1, ed. O. Ribbeck, 1897",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["t"], [{"text": "NVPTIAE BACCHI", "scopes": [1]}, " "]],
+    [["1"], "ita oppletúm sono ", {"0xe3": "Non. 78M", "0xfa": "1"}],
+    [["2"], "Furénter omni a párte bacchatúr nemus. ", {"0xe3": "Non. 78M", "0xfa": "1"}],
+    [["3"], ". . . ex templo éxcita euadít pia ", {"0xe3": "Non. 104M", "0xfa": "2"}],
+    [["4"], "Genetríx et omnis uócis expergít sono.  ", {"0xe3": "Non. 104M", "0xfa": "2"}]
+  ]
+}

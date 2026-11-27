@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0094.003",
+  "authorCode": "0094",
+  "workCode": "003",
+  "author": "Lucius Livius Andronicus",
+  "title": "Palliatae",
+  "edition": {
+    "publishedTitle": "Scaenicae Romanorum Poesis Fragmenta. Vol. 2",
+    "editor": "O. Ribbeck",
+    "publishedYear": 1898,
+    "sourceEdition": "Scaenicae Romanorum Poesis Fragmenta. Vol. 2, ed. O. Ribbeck, 1898",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["1t"], [{"text": "GLADIOLVS", "scopes": [1]}, " "]],
+    [["1"], "Púlicesne an címices an pédes? respondé mihi. ", {"0xe3": "Festus 210M", "0xfa": "1"}],
+    [["2t"], [{"text": "LVDIVS", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "1"}],
+    [["2"], "Córruit quasi íctus secena.—⟨Sícine?⟩—Hau multó secus. ", {"0xe3": "Festus 330M", "0xfa": "2"}],
+    [["3t"], [{"text": "VERPVS", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "2"}],
+    [["3"], ". . ornaménto incedunt gnóbiles ignóbiles  ", {"0xe3": "Festus 174M", "0xfa": "3"}],
+    [["4t"], [{"text": "INCERTI NOMINIS RELIQVIAE", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "3"}],
+    [["4"], "áffatim ", {"0xe3": "Paul. Fest. 11M", "0xfa": "4"}],
+    [["5"], "Edí bibi lusi ", {"0xe3": "Paul. Fest. 11M", "0xfa": "4"}],
+    [["6"], "uecorde et málefica ", {"0xe3": "Festus 375M", "0xfa": "5"}],
+    [["7"], "Vacérra ", {"0xe3": "Festus 375M", "0xfa": "5"}],
+    [["8"], "Lepus túte es: pulpaméntum quaéris . . .  ", {"0xe3": "Hist. Aug. Car. 13.5", "0xfa": "6"}]
+  ]
+}

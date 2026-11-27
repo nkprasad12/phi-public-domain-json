@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0600.002",
+  "authorCode": "0600",
+  "workCode": "002",
+  "author": "Gaius Oppius",
+  "title": "vitae",
+  "edition": {
+    "publishedTitle": "Historicorum Romanorum Reliquiae. Vol. 2",
+    "editor": "H. Peter",
+    "publishedYear": 1906,
+    "sourceEdition": "Historicorum Romanorum Reliquiae. Vol. 2, ed. H. Peter, 1906",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["1", "t"], [{"text": "DE VITA PRIORIS AFRICANI", "scopes": [1]}, " "]],
+    [["1", "1"], "opinante ⟨uulgu⟩ ", {"0xe3": "Char. GL 1.147K", "0xfa": "1"}],
+    [["4", "t"], [{"text": "DE VITA CASSII", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "1"}],
+    [["4", "1"], "uulgu ", {"0xe3": "Char. GL 1.147K", "0xfa": "2"}]
+  ]
+}

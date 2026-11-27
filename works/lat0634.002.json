@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0634.002",
+  "authorCode": "0634",
+  "workCode": "002",
+  "author": "Santra",
+  "title": "Grammatica",
+  "edition": {
+    "publishedTitle": "Grammaticae Romanae Fragmenta",
+    "editor": "G. Funaioli",
+    "publishedYear": 1907,
+    "sourceEdition": "Grammaticae Romanae Fragmenta, ed. G. Funaioli, 1907",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["4", "t"], [{"text": "DE ANTIQUITATE VERBORUM", "scopes": [1]}, " "]],
+    [["4", "1"], "scis enim geniales homines ab antiquis ", {"0xe3": "Non. 117M", "0xfa": "1"}],
+    [["4", "2"], "appellatos qui ad invitandum et largius adparan‐", {"0xe3": "Non. 117M", "0xfa": "1"}],
+    [["4", "3"], "dum cibum promptiores essent. ", {"0xe3": "Non. 117M", "0xfa": "1"}],
+    [["5", "1"], "quod volumen unum nos lectitavimus ", {"0xe3": "Non. 170M", "0xfa": "2"}],
+    [["5", "2"], "et postea invenimus septemfariam divisum. ", {"0xe3": "Non. 170M", "0xfa": "2"}],
+    [["7", "t"], [{"text": "INCERTAE SEDIS", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "2"}],
+    [["7", "1"], "⟨Collina⟩m ", {"0xe3": "Festus 254M", "0xfa": "3"}],
+    [["8", "1"], "dalivum ", {"0xe3": "Paul. Fest. 68M", "0xfa": "4"}],
+    [["9", "1"], "nuptias ", {"0xe3": "Festus 170M", "0xfa": "5"}],
+    [["10", "1"], "oscillum ", {"0xe3": "Festus 194M", "0xfa": "6"}],
+    [["11", "1"], "pulchrum ", {"0xe3": "Ter. Scaur. GL 7.20K", "0xfa": "7"}],
+    [["12", "1"], "querque⟨ram febrem⟩ ", {"0xe3": "Festus 257M", "0xfa": "8"}]
+  ]
+}

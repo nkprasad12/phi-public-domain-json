@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0670.001",
+  "authorCode": "0670",
+  "workCode": "001",
+  "author": "Quintus Aelius Tubero",
+  "title": "Historiae",
+  "edition": {
+    "publishedTitle": "Historicorum Romanorum Reliquiae. Vol. 1",
+    "editor": "H. Peter",
+    "publishedYear": 1914,
+    "sourceEdition": "Historicorum Romanorum Reliquiae. Vol. 1, ed. H. Peter, 1914",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "HISTORIAE", "scopes": [1]}, " "]],
+    [["1", "t"], [{"text": "EX LIBRO I", "scopes": [1]}, " "]],
+    [["1", "1"], ". . . si quod a parentibus acceptum protinus antiquae memoriae tra‐", {"0xe3": "Non. 376M", "0xfa": "1"}],
+    [["1", "2"], "diderunt. ", {"0xe3": "Non. 376M", "0xfa": "1"}],
+    [["5", "t"], [{"text": "EX LIBRO IV", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "1"}],
+    [["5", "1"], "inimiciter irascendum non est. ", {"0xe3": "Char. GL 1.202K", "0xfa": "2"}],
+    [["9", "t"], [{"text": "EX LIBRO IX", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "2"}],
+    [["9", "1"], "In atras . . . et profundas tenebras eum claudebant ac diu ", {"0xe3": "Gel. N.A. 7.4.3", "0xfa": "3"}],
+    [["9", "2"], "post, ubi erat uisus sol ardentissimus, repente educebant et aduer‐", {"0xe3": "Gel. N.A. 7.4.3", "0xfa": "3"}],
+    [["9", "3"], "sus ictus solis oppositum continebant atque intendere in caelum ", {"0xe3": "Gel. N.A. 7.4.3", "0xfa": "3"}],
+    [["9", "4"], "oculos cogebant, palpebras quoque eius, ne coniuere posset, sursum ", {"0xe3": "Gel. N.A. 7.4.3", "0xfa": "3"}],
+    [["9", "5"], "ac deorsum diductas insuebant. ", {"0xe3": "Gel. N.A. 7.4.3", "0xfa": "3"}],
+    [["10", "t"], [{"text": "EX LIBRO XIV", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "3"}],
+    [["10", "1"], "Pars omnis luxuriabat. ", {"0xe3": "Non. 481M", "0xfa": "4"}],
+    [["12", "t"], [{"text": "INCERTAE SEDIS RELIQVIAE", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "4"}],
+    [["12", "1"], "Hinc in millesimum annum eorum columine ciuitas continebatur. ", {"0xe3": "Don. Ter. Ph. 287", "0xfa": "5"}],
+    [["13", "1"], "Nam delinquat aut superet aliquid tibi, id est deficiat aut superet. ", {"0xe3": "Serv. Dan. A. 4.390", "0xfa": "6"}]
+  ]
+}

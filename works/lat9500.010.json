@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat9500.010",
+  "authorCode": "9500",
+  "workCode": "010",
+  "author": "Anonymi Epici et Lyrici",
+  "title": "praecepta rustica et medica",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "PRAECEPTA RUSTICA ET MEDICA", "scopes": [1]}, " "]],
+    [["1", "1"], "Hiberno pulvere, verno ", {"0xe3": "Paul. Fest. 93M", "0xfa": "1"}],
+    [["1", "2"], "luto grandia farra, ", {"0xe3": "Paul. Fest. 93M", "0xfa": "1"}],
+    [["1", "3"], "Camille, metes.  ", {"0xe3": "Paul. Fest. 93M", "0xfa": "1"}],
+    [["2", "1"], "Novum vetus vinum bibo. ", {"0xe3": "Var. L. 6.21", "0xfa": "2"}],
+    [["2", "2"], "novo veteri [vino] morbo medeor. ", {"0xe3": "Var. L. 6.21", "0xfa": "2"}],
+    [["3", "1"], "Pastores te invenerunt, ", {"0xe3": "Marcell. med. 21.3", "0xfa": "3"}],
+    [["3", "2"], "sine manibus colligerunt, ", {"0xe3": "Marcell. med. 21.3", "0xfa": "3"}],
+    [["3", "3"], "sine foco coxerunt, ", {"0xe3": "Marcell. med. 21.3", "0xfa": "3"}],
+    [["3", "4"], "sine dentibus comederunt ", {"0xe3": "Marcell. med. 21.3", "0xfa": "3"}],
+    [["4", "1"], "Nec mula parit nec lapis lanam fert ", {"0xe3": "Marcell. med. 8.191", "0xfa": "4"}],
+    [["4", "2"], "nec huic morbo caput crescat ", {"0xe3": "Marcell. med. 8.191", "0xfa": "4"}],
+    [["4", "3"], "aut si creverit tabescat ", {"0xe3": "Marcell. med. 8.191", "0xfa": "4"}],
+    [["5", "1"], "Ego tui memini, ", {"0xe3": "Var. R. 1.2.27", "0xfa": "5"}],
+    [["5", "2"], "medere meis pedibus. ", {"0xe3": "Var. R. 1.2.27", "0xfa": "5"}],
+    [["5", "3"], "Terra pestem teneto, ", {"0xe3": "Var. R. 1.2.27", "0xfa": "5"}],
+    [["5", "4"], "salus hic maneto ", {"0xe3": "Var. R. 1.2.27", "0xfa": "5"}],
+    [["5", "5"], "in meis pedibus.  ", {"0xe3": "Var. R. 1.2.27", "0xfa": "5"}]
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1357.002",
+  "authorCode": "1357",
+  "workCode": "002",
+  "author": "Imp. Marcus Ulpius Traianus, Trajan",
+  "title": "Dacica",
+  "edition": {
+    "publishedTitle": "Historicorum Romanorum Reliquiae. Vol. 2",
+    "editor": "H. Peter",
+    "publishedYear": 1906,
+    "sourceEdition": "Historicorum Romanorum Reliquiae. Vol. 2, ed. H. Peter, 1906",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "DACICA", "scopes": [1]}, " "]],
+    [["1", "1"], "inde Berzobim, deinde Aizi processimus. ", {"0xe3": "Prisc. GL 2.205K", "0xfa": "1"}]
+  ]
+}

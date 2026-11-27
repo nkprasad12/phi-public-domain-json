@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0533.002",
+  "authorCode": "0533",
+  "workCode": "002",
+  "author": "Gaius Iulius Hyginus",
+  "title": "Historiae",
+  "edition": {
+    "publishedTitle": "Historicorum Romanorum Reliquiae. Vol. 2",
+    "editor": "H. Peter",
+    "publishedYear": 1906,
+    "sourceEdition": "Historicorum Romanorum Reliquiae. Vol. 2, ed. H. Peter, 1906",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["17", "t"], [{"text": "FRAGMENTA HISTORICA", "scopes": [1]}, " "]],
+    [["17", "1"], "Est parra Vestae, picus Martis. ", {"0xe3": "Non. 518M", "0xfa": "1"}]
+  ]
+}

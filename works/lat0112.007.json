@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0112.007",
+  "authorCode": "0112",
+  "workCode": "007",
+  "author": "Gnaeus Naevius",
+  "title": "Versus in Metellos (dub.)",
+  "edition": {
+    "publishedTitle": "Ciceronis Orationum Scholiastae. Vol. 2",
+    "editor": "T. Stangl",
+    "publishedYear": 1912,
+    "sourceEdition": "Ciceronis Orationum Scholiastae. Vol. 2, ed. T. Stangl, 1912",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["t"], [{"text": "Versus in Metellos", "scopes": [1]}, " "]],
+    [["1"], "Fató Metélli Rómae fíúnt cónsules. ", {"0xe3": "[Asc.] Verr. 215 Stangl", "0xfa": "1"}]
+  ]
+}

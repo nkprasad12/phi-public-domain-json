@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0812.007",
+  "authorCode": "0812",
+  "workCode": "007",
+  "author": "Gaius Caesius Bassus",
+  "title": "Poeticae species Lat. (dub.)",
+  "edition": {
+    "publishedTitle": "Grammatici Latini ex Recensione Henrici Keilii. Vol. 6",
+    "editor": "H. Keil",
+    "publishedYear": 1874,
+    "sourceEdition": "Grammatici Latini ex Recensione Henrici Keilii. Vol. 6, ed. H. Keil, 1874",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "page",
+    "line"
+  ],
+  "lines": [
+    [["312", "t"], [{"text": "POETICAE SPECIES LATINAE", "scopes": [1]}, " "]],
+    [["312", "8"], "Epos sive dactylicum, epigramma, iambica, lyrica, tragoedia, satira, "],
+    [["312", "9"], "praetextata, comoedia, tabernaria, Atellana, Rhintonica, mimica. "]
+  ]
+}

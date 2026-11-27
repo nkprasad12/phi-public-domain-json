@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0652.001",
+  "authorCode": "0652",
+  "workCode": "001",
+  "author": "Lucius Cornelius Sulla",
+  "title": "Commentarii Rerum Gestarum",
+  "edition": {
+    "publishedTitle": "Historicorum Romanorum Reliquiae. Vol. 1",
+    "editor": "H. Peter",
+    "publishedYear": 1914,
+    "sourceEdition": "Historicorum Romanorum Reliquiae. Vol. 1, ed. H. Peter, 1914",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "COMMENTARII RERVM GESTARVM", "scopes": [1]}, " "]],
+    [["2", "t"], [{"text": "EX LIBRO II", "scopes": [1]}, " "]],
+    [["2", "1"], "P. Cornelius, cui primum cognomen Sullae inpositum, est ", {"0xe3": "Gel. N.A. 1.12.16", "0xfa": "1"}],
+    [["2", "2"], "flamen Dialis captus. ", {"0xe3": "Gel. N.A. 1.12.16", "0xfa": "1"}],
+    [["3", "1"], "Quod si fieri potest, ut etiam nunc nostri uobis in mentem ueniat, nosque ", {"0xe3": "Gel. N.A. 20.6.3", "0xfa": "2"}],
+    [["3", "2"], "magis dignos creditis, quibus ciuibus quam hostibus utamini, qui‐", {"0xe3": "Gel. N.A. 20.6.3", "0xfa": "2"}],
+    [["3", "3"], "que pro uobis potius quam contra uos pugnemus: neque nostro neque ", {"0xe3": "Gel. N.A. 20.6.3", "0xfa": "2"}],
+    [["3", "4"], "maiorum nostrorum merito nobis id continget. ", {"0xe3": "Gel. N.A. 20.6.3", "0xfa": "2"}],
+    [["20", "t"], [{"text": "EX LIBRO XXI", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "2"}],
+    [["20", "1"], "ad summam perniciem rem publicam peruenturum esse . . . ", {"0xe3": "Prisc. GL 2.476K", "0xfa": "3"}]
+  ]
+}

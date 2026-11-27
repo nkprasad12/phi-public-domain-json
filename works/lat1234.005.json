@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1234.005",
+  "authorCode": "1234",
+  "workCode": "005",
+  "author": "Didascaliae et Argum. in Plautum",
+  "title": "Casina",
+  "edition": {
+    "publishedTitle": "Plauti Comoediae. Vol. 1",
+    "editor": "F. Leo",
+    "publishedYear": 1895,
+    "sourceEdition": "Plauti Comoediae. Vol. 1, ed. F. Leo, 1895",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "argument",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "CASINA", "scopes": [1]}, " "]],
+    [["ar", "t"], [{"text": "ARGVMENTVM", "scopes": [1]}, " "]],
+    [["ar", "1"], [{"text": "C", "fonts": [1]}, "onservam uxorem duo conservi expetunt. "]],
+    [["ar", "2"], [{"text": "A", "fonts": [1]}, "lium senex allegat, alium filius. "]],
+    [["ar", "3"], [{"text": "S", "fonts": [1]}, "enem adiuvat sors, verum decipitur dolis. "]],
+    [["ar", "4"], [{"text": "I", "fonts": [1]}, "ta ei subicitur pro puella servolus "]],
+    [["ar", "5"], [{"text": "N", "fonts": [1]}, "equam, qui dominum mulcat atque vilicum. "]],
+    [["ar", "6"], [{"text": "A", "fonts": [1]}, "dulescens ducit civem Casinam cognitam. "]]
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0987.002",
+  "authorCode": "0987",
+  "workCode": "002",
+  "author": "Publius Pomponius Secundus",
+  "title": "Praetextae",
+  "edition": {
+    "publishedTitle": "Scaenicae Romanorum Poesis Fragmenta. Vol. 1",
+    "editor": "O. Ribbeck",
+    "publishedYear": 1897,
+    "sourceEdition": "Scaenicae Romanorum Poesis Fragmenta. Vol. 1, ed. O. Ribbeck, 1897",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["t"], [{"text": "AENEAS", "scopes": [1]}, " "]],
+    [["1"], "Ex húmile regem.  ", {"0xe3": "Char. GL 1.132K", "0xfa": "1"}]
+  ]
+}

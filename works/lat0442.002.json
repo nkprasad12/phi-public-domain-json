@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0442.002",
+  "authorCode": "0442",
+  "workCode": "002",
+  "author": "Aulus Caecina",
+  "title": "Fragmentum",
+  "edition": {
+    "publishedTitle": "Servii Grammatici Qui Feruntur in Vergilii Carmina Commentarii, Vol. 3, Fasc. 2",
+    "editor": "H. Hagen",
+    "publishedYear": 1902,
+    "sourceEdition": "Servii Grammatici Qui Feruntur in Vergilii Carmina Commentarii, Vol. 3, Fasc. 2, ed. H. Hagen, 1902",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "line"
+  ],
+  "lines": [
+    [["t"], [{"text": "Fragmentum", "scopes": [1]}, " "]],
+    [["1"], "* * * [A]rchon cum exercitu Apenninum transgressus primum oppidum con‐", {"0xe3": "Sch. Veron. Verg. A. 10.200", "0xfa": "1"}],
+    [["2"], "stituit, quod tum * * * nominavit ⟨vocatumque Tusca ", {"0xe3": "Sch. Veron. Verg. A. 10.200", "0xfa": "1"}],
+    [["3"], "lingua a⟩ Dit⟨e patre⟩ est nomen. Deinde undecim dedi‐", {"0xe3": "Sch. Veron. Verg. A. 10.200", "0xfa": "1"}],
+    [["4"], "cavit Diti patri * * * ibi constituit annum et item locum ", {"0xe3": "Sch. Veron. Verg. A. 10.200", "0xfa": "1"}],
+    [["5"], "consecravit, quo duodecim oppida ⟨condere . . . ⟩ ", {"0xe3": "Sch. Veron. Verg. A. 10.200", "0xfa": "1"}]
+  ]
+}

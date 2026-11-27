@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0530.002",
+  "authorCode": "0530",
+  "workCode": "002",
+  "author": "Aulus Hirtius",
+  "title": "Epistulae ab A. Hirtio",
+  "edition": {
+    "publishedTitle": "C. Iuli Caesaris Commentarii. Vol. 3",
+    "editor": "A. Klotz",
+    "publishedYear": 1927,
+    "sourceEdition": "C. Iuli Caesaris Commentarii. Vol. 3, ed. A. Klotz, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "Epistulae", "scopes": [1]}, " "]],
+    [["9", "sa"], "Hirtius Ciceroni suo sal. ", {"0xe3": "Cic. Att. 15.6.1", "0xfa": "1"}],
+    [["9", "1"], "Rure iam redierim quaeris. an ego cum omnes ", {"0xe3": "Cic. Att. 15.6.1", "0xfa": "1"}],
+    [["9", "2"], "caleant, ignaviter aliquid faciam? etiam ex urbe sum ", {"0xe3": "Cic. Att. 15.6.1", "0xfa": "1"}],
+    [["9", "3"], "profectus; utilius enim statui abesse. has tibi litteras ", {"0xe3": "Cic. Att. 15.6.1", "0xfa": "1"}],
+    [["9", "4"], "exiens in Tusculanum scripsi. noli autem me tam stre‐", {"0xe3": "Cic. Att. 15.6.1", "0xfa": "1"}],
+    [["9", "5"], "nuum putare ut ad Nonas recurram. nihil enim iam vi‐", {"0xe3": "Cic. Att. 15.6.1", "0xfa": "1"}],
+    [["9", "6"], "deo opus esse nostra cura, quoniam praesidia sunt in ", {"0xe3": "Cic. Att. 15.6.1", "0xfa": "1"}],
+    [["9", "7"], "tot annos provisa. Brutus et Cassius utinam quam fa‐", {"0xe3": "Cic. Att. 15.6.1", "0xfa": "1"}],
+    [["9", "8"], "cile a te de me impetrare possunt, ita per te exorentur ", {"0xe3": "Cic. Att. 15.6.1", "0xfa": "1"}],
+    [["9", "9"], "nequod calidius ineant consilium! cedentes enim haec ", {"0xe3": "Cic. Att. 15.6.1", "0xfa": "1"}],
+    [["9", "10"], "ais scripsisse—quo aut quare? retine, obsecro te, ", {"0xe3": "Cic. Att. 15.6.1", "0xfa": "1"}],
+    [["9", "11"], "Cicero, illos et noli sinere haec omnia perire quae fun‐", {"0xe3": "Cic. Att. 15.6.1", "0xfa": "1"}],
+    [["9", "12"], "ditus medius fidius rapinis incendiis caedibus perver‐", {"0xe3": "Cic. Att. 15.6.1", "0xfa": "1"}],
+    [["9", "13"], "tuntur. tantum siquid timent, caveant, nihil praeterea ", {"0xe3": "Cic. Att. 15.6.1", "0xfa": "1"}],
+    [["9", "14"], "moliantur. non medius fidius acerrimis consiliis plus ", {"0xe3": "Cic. Att. 15.6.1", "0xfa": "1"}],
+    [["9", "15"], "quam etiam inertissimis, dummodo diligentibus, con‐", {"0xe3": "Cic. Att. 15.6.1", "0xfa": "1"}],
+    [["9", "16"], "sequentur. haec enim quae fluunt per se diuturna non ", {"0xe3": "Cic. Att. 15.6.1", "0xfa": "1"}],
+    [["9", "17"], "sunt; in contentione praesentes ad nocendum habent ", {"0xe3": "Cic. Att. 15.6.1", "0xfa": "1"}],
+    [["9", "18"], "vires. quid speres de illis, in Tusculanum ad me scribe. ", {"0xe3": "Cic. Att. 15.6.1", "0xfa": "1"}],
+    [["11", "1"], "deieci praesidium, Claterna potitus sum; fugati equites, ", {"0xe3": "Cic. Phil. 8.6", "0xfa": "2"}],
+    [["11", "2"], "proelium commissum, occisi aliquot. ", {"0xe3": "Cic. Phil. 8.6", "0xfa": "2"}],
+    [["14", "1"], "de improbis et audacibus ", {"0xe3": "Cic. Phil. 14.7", "0xfa": "3"}]
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0106.001",
+  "authorCode": "0106",
+  "workCode": "001",
+  "author": "Caecilius Metellus",
+  "title": "Versus in Naevium",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["t"], [{"text": "Metellorum versus", "scopes": [1]}, " "]],
+    [["1"], "Malum dabunt Metelli Naevio poetae  ", {"0xe3": "Ps.Bas. de metr. GL 6.266K", "0xfa": "1"}]
+  ]
+}

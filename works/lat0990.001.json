@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0990.001",
+  "authorCode": "0990",
+  "workCode": "001",
+  "author": "Precatio Omnium Herbarum",
+  "title": "Precatio Omnium Herbarum",
+  "edition": {
+    "publishedTitle": "Anthologia Latina. Part 1, Vol. 1",
+    "editor": "A. Riese",
+    "publishedYear": 1904,
+    "sourceEdition": "Anthologia Latina. Part 1, Vol. 1, ed. A. Riese, 1904",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["t"], [{"text": "Precatio omnium herbarum", "scopes": [1]}, " "]],
+    [["1"], "Nunc vos, potentis omnes herbas, deprecor "],
+    [["2"], "Maiestatemque vestram, quas Tellus parens "],
+    [["3"], "Generavit atque gentibus cunctis dedit. "],
+    [["4"], "Medicinam sanitatis in vos contulit, "],
+    [["5"], "Vt omni generi humano utilissimum "],
+    [["6"], "Auxilium sitis. hoc supplex posco [et] precor: "],
+    [["7"], "Vos huc adeste vestris cum virtutibus; "],
+    [["8"], "Qui vos creavit, ipse permisit mihi, "],
+    [["9"], "Vt colligam. faveatis hoc etiam [mihi], "],
+    [["10"], "Cui tradita est medicina, quantum vestraque "],
+    [["11"], "Virtus potest, praestate medicinam bonam, "],
+    [["12"], "Causam salutis. gratiam, precor, mihi "],
+    [["13"], "Praestetis per tutelam vestram, ut omnibus "],
+    [["14"], "Virtutibus, de vobis quidquid fecero, "],
+    [["15"], "Cuique homini dedero [quique id a me acceperit], "],
+    [["16"], "Effectum habeat celerrimum et eventus bonos. "],
+    [["17"], "[Praestetis etiam], semper ut liceat mihi  "],
+    [["18"], "Favente maiestate vestra †vos colligere, "],
+    [["19"], "Ponamque vobis fruges et agam gratias "],
+    [["20"], "Per nomen eius, qui vos iussit nascier. "]
+  ]
+}

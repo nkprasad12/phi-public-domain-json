@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0676.001",
+  "authorCode": "0676",
+  "workCode": "001",
+  "author": "Valerius Antias",
+  "title": "Annales",
+  "edition": {
+    "publishedTitle": "Historicorum Romanorum Reliquiae. Vol. 1",
+    "editor": "H. Peter",
+    "publishedYear": 1914,
+    "sourceEdition": "Historicorum Romanorum Reliquiae. Vol. 1, ed. H. Peter, 1914",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "ANNALES", "scopes": [1]}, " "]],
+    [["14", "t"], [{"text": "EX LIBRO II", "scopes": [1]}, " "]],
+    [["14", "1"], "Mater cum nouissime aegrotasset . . . uouisse fertur. ", {"0xe3": "Char. GL 1.208K", "0xfa": "1"}],
+    [["16", "t"], [{"text": "EX LIBRO VI", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "1"}],
+    [["16", "1"], "Hoc senatus consultum prior factum est. ", {"0xe3": "Prisc. GL 2.347K", "0xfa": "2"}],
+    [["57", "t"], [{"text": "EX LIBRO XXII", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "2"}],
+    [["57", "1"], "Tiberius Gracchus, qui quaestor C. Mancino in Hispania fuerat, ", {"0xe3": "Gel. N.A. 6.9.12", "0xfa": "3"}],
+    [["57", "2"], "et ceteri qui pacem speponderant . . . ", {"0xe3": "Gel. N.A. 6.9.12", "0xfa": "3"}],
+    [["58", "1"], ". . . quod nouissime nobiscum foedus fecissent. ", {"0xe3": "Char. GL 1.208K", "0xfa": "4"}],
+    [["59", "t"], [{"text": "EX LIBRO XXIV", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "4"}],
+    [["59", "1"], "Si eae res ", {"0xe3": "Gel. N.A. 1.7.10", "0xfa": "5"}],
+    [["59", "2"], "diuinae factae recteque perlitatae essent, haruspices dixerunt omnia ", {"0xe3": "Gel. N.A. 1.7.10", "0xfa": "5"}],
+    [["59", "3"], "ex sententia processurum esse. ", {"0xe3": "Gel. N.A. 1.7.10", "0xfa": "5"}],
+    [["60", "t"], [{"text": "EX LIBRO XLV", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "5"}],
+    [["60", "1"], "Denique Licinius tribunus ", {"0xe3": "Gel. N.A. 6.9.9", "0xfa": "6"}],
+    [["60", "2"], "plebi ⟨propter⟩ perduellionem ei diem dixit et comitiis diem a M. ", {"0xe3": "Gel. N.A. 6.9.9", "0xfa": "6"}],
+    [["60", "3"], "Marcio praetore peposcit. ", {"0xe3": "Gel. N.A. 6.9.9", "0xfa": "6"}],
+    [["61", "t"], [{"text": "EX LIBRO LXXIV", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "6"}],
+    [["61", "1"], "Eo omnes hostiae, ui‐", {"0xe3": "Prisc. GL 2.489K", "0xfa": "7"}],
+    [["61", "2"], "tuli uiginti et septem coniecti, et ita omnia adulta sunt. ", {"0xe3": "Prisc. GL 2.489K", "0xfa": "7"}],
+    [["62", "t"], [{"text": "EX LIBRO LXXV", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "7"}],
+    [["62", "1"], "Deinde funere locato ad forum descendidit. ", {"0xe3": "Gel. N.A. 6.9.17", "0xfa": "8"}],
+    [["65", "t"], [{"text": "INCERTAE SEDIS FRAGMENTA", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "8"}],
+    [["65", "1"], "pluria . . . compluria ", {"0xe3": "Gel. N.A. 5.21.6", "0xfa": "9"}]
+  ]
+}

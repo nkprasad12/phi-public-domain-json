@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0540.001",
+  "authorCode": "0540",
+  "workCode": "001",
+  "author": "Tullius Laurea",
+  "title": "Epigramma in ciceronis obitum",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["1"], "Quo tua, Romanae vindex clarissime linguae, ", {"0xe3": "Plin. Nat. 31.8"}],
+    [["2"], "silva loco melius surgere iussa viret ", {"0xe3": "Plin. Nat. 31.8"}],
+    [["3"], "atque Academiae celebratam nomine villam ", {"0xe3": "Plin. Nat. 31.8"}],
+    [["4"], "nunc reparat cultu sub potiore Vetus, ", {"0xe3": "Plin. Nat. 31.8"}],
+    [["5"], "hoc etiam apparent lymphae non ante repertae ", {"0xe3": "Plin. Nat. 31.8"}],
+    [["6"], "languida quae infuso lumina rore levant. ", {"0xe3": "Plin. Nat. 31.8"}],
+    [["7"], "Nimirum locus ipse sui Ciceronis honori ", {"0xe3": "Plin. Nat. 31.8"}],
+    [["8"], "hoc dedit, hac fontes cum patefecit ope, ", {"0xe3": "Plin. Nat. 31.8"}],
+    [["9"], "ut, quoniam totum legitur sine fine per orbem, ", {"0xe3": "Plin. Nat. 31.8"}],
+    [["10"], "sint plures oculis quae medeantur aquae. ", {"0xe3": "Plin. Nat. 31.8"}]
+  ]
+}

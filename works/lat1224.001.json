@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1224.001",
+  "authorCode": "1224",
+  "workCode": "001",
+  "author": "Marcus Aurelius",
+  "title": "carmen",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["1"], "Nos istic vehementer aestuamus ", {"0xe3": "Fro. Aur. Caes. 2.7.2"}]
+  ]
+}

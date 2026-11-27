@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1234.004",
+  "authorCode": "1234",
+  "workCode": "004",
+  "author": "Didascaliae et Argum. in Plautum",
+  "title": "Captivi",
+  "edition": {
+    "publishedTitle": "Plauti Comoediae. Vol. 1",
+    "editor": "F. Leo",
+    "publishedYear": 1895,
+    "sourceEdition": "Plauti Comoediae. Vol. 1, ed. F. Leo, 1895",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "argument",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "CAPTIVI", "scopes": [1]}, " "]],
+    [["ar", "t"], [{"text": "ARGVMENTVM", "scopes": [1]}, " "]],
+    [["ar", "1"], [{"text": "C", "fonts": [1]}, "aptust in pugna Hégionis filius; "]],
+    [["ar", "2"], [{"text": "A", "fonts": [1]}, "lium quadrimum fugiens servus vendidit. "]],
+    [["ar", "3"], [{"text": "P", "fonts": [1]}, "ater captivos commercatur Aleos, "]],
+    [["ar", "4"], [{"text": "T", "fonts": [1]}, "antum studens ut natum ⟨captum⟩ recuperet; "]],
+    [["ar", "5"], [{"text": "E", "fonts": [1]}, "t inibi émit olim amissum filium. "]],
+    [["ar", "6"], [{"text": "I", "fonts": [1]}, "s suo cum domino veste versa ac nomine "]],
+    [["ar", "7"], [{"text": "V", "fonts": [1]}, "t amittatur fecit: ipsus plectitur; "]],
+    [["ar", "8"], [{"text": "E", "fonts": [1]}, "t is reduxit captum, et fugitivum simul, "]],
+    [["ar", "9"], [{"text": "I", "fonts": [1]}, "ndicio cuius alium agnoscit filium. "]]
+  ]
+}

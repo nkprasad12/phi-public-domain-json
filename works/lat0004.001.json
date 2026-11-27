@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0004.001",
+  "authorCode": "0004",
+  "workCode": "001",
+  "author": "Appius Claudius Caecus",
+  "title": "sententiae",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "SENTENTIAE", "scopes": [1]}, " "]],
+    [["1", "1"], ". . . ⟨ae⟩qui animi compotem esse, ", {"0xe3": "Festus 317M", "0xfa": "1"}],
+    [["1", "2"], "ne quid fraudis stuprique ferocia pariat. ", {"0xe3": "Festus 317M", "0xfa": "1"}],
+    [["2", "1"], "amicum cum vides, obliscere miserias. ", {"0xe3": "Prisc. GL 2.384K", "0xfa": "2"}],
+    [["2", "2"], "inimicus si es commentus nec libens aeque.  ", {"0xe3": "Prisc. GL 2.384K", "0xfa": "2"}]
+  ]
+}

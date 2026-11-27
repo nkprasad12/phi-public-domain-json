@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0125.001",
+  "authorCode": "0125",
+  "workCode": "001",
+  "author": "Publius Mucius Scaevola",
+  "title": "Fragmentum",
+  "edition": {
+    "publishedTitle": "Iurisprudentiae Anteiustinianae Reliquiae. Vol. 1",
+    "editor": "P. E. Huschke; E. Seckel; B. Kübler",
+    "publishedYear": 1908,
+    "sourceEdition": "Iurisprudentiae Anteiustinianae Reliquiae. Vol. 1, ed. P. E. Huschke; E. Seckel; B. Kübler, 1908",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["5", "1"], "quod in loco publico Licinia, Gai filia, iniussu ", {"0xe3": "Cic. Dom. 136"}],
+    [["5", "2"], "populi dedicasset, sacrum non uiderier. ", {"0xe3": "Cic. Dom. 136"}]
+  ]
+}

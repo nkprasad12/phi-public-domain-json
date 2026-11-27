@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1017.018",
+  "authorCode": "1017",
+  "workCode": "018",
+  "author": "L. Annaeus Seneca Iunior (Seneca the Younger)",
+  "title": "De Vita Patris",
+  "edition": {
+    "publishedTitle": "Historicorum Romanorum Reliquiae. Vol. 2",
+    "editor": "H. Peter",
+    "publishedYear": 1906,
+    "sourceEdition": "Historicorum Romanorum Reliquiae. Vol. 2, ed. H. Peter, 1906",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["1", "t"], [{"text": "DE VITA PATRIS", "scopes": [1]}, " "]],
+    [["1", "1"], "Si quaecumque composuit pater meus et edi uoluit, iam in manus ", {"0xe3": "Cod. Vat. Niebuhr 103sq.", "0xfa": "1"}],
+    [["1", "2"], "populi emisissem, ad claritatem nominis sui satis sibi ipse pro‐", {"0xe3": "Cod. Vat. Niebuhr 103sq.", "0xfa": "1"}],
+    [["1", "3"], "spexerat. nam nisi me decipit pietas, cuius honestus etiam error ", {"0xe3": "Cod. Vat. Niebuhr 103sq.", "0xfa": "1"}],
+    [["1", "4"], "est, inter eos haberetur, qui ingenio meruerunt, ut puris et inlu‐", {"0xe3": "Cod. Vat. Niebuhr 103sq.", "0xfa": "1"}],
+    [["1", "5"], "stribus titulis nobiles essent. quisquis legisset eius historias ab ", {"0xe3": "Cod. Vat. Niebuhr 103sq.", "0xfa": "1"}],
+    [["1", "6"], "initio bellorum ciuilium, unde primum ueritas retro abiit, paene ", {"0xe3": "Cod. Vat. Niebuhr 103sq.", "0xfa": "1"}],
+    [["1", "7"], "usque ad mortis suae diem, magno aestimasset scire, quibus natus ", {"0xe3": "Cod. Vat. Niebuhr 103sq.", "0xfa": "1"}],
+    [["1", "8"], "esset parentibus ille qui res Roma⟨nas⟩ . . . ", {"0xe3": "Cod. Vat. Niebuhr 103sq.", "0xfa": "1"}]
+  ]
+}

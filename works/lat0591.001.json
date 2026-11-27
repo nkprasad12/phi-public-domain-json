@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0591.001",
+  "authorCode": "0591",
+  "workCode": "001",
+  "author": "Ninnius Crassus",
+  "title": "Ilias",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "ILIAS", "scopes": [1]}, " "]],
+    [["1", "t"], [{"text": "Liber XVI", "scopes": [1]}, " "]],
+    [["1", "1"], "⟨o⟩ socii, nunc este viri ", {"0xe3": "Non. 475M", "0xfa": "1"}],
+    [["2", "t"], [{"text": "Liber XXIV", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "1"}],
+    [["2", "1"], "Nam non conivi oculos ego deinde sopore. ", {"0xe3": "Prisc. GL 2.478K", "0xfa": "2"}]
+  ]
+}

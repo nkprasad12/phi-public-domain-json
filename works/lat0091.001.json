@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0091.001",
+  "authorCode": "0091",
+  "workCode": "001",
+  "author": "Licinius Imbrex",
+  "title": "Palliatae",
+  "edition": {
+    "publishedTitle": "Scaenicae Romanorum Poesis Fragmenta. Vol. 2",
+    "editor": "O. Ribbeck",
+    "publishedYear": 1898,
+    "sourceEdition": "Scaenicae Romanorum Poesis Fragmenta. Vol. 2, ed. O. Ribbeck, 1898",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["t"], [{"text": "NEAERA", "scopes": [1]}, " "]],
+    [["1"], "Nolo égo Neaeram té uocent, sed Nérienem, ", {"0xe3": "Gel. N.A. 13.23.16", "0xfa": "1"}],
+    [["2"], "Cum quídem Mauorti es ín conubiúm data.  ", {"0xe3": "Gel. N.A. 13.23.16", "0xfa": "1"}]
+  ]
+}

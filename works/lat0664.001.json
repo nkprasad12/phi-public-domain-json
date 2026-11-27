@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0664.001",
+  "authorCode": "0664",
+  "workCode": "001",
+  "author": "Gaius Trebatius Testa",
+  "title": "Iurisprudentia et al.",
+  "edition": {
+    "publishedTitle": "Iurisprudentiae Anteiustinianae Reliquiae. Vol. 1",
+    "editor": "P. E. Huschke; E. Seckel; B. Kübler",
+    "publishedYear": 1908,
+    "sourceEdition": "Iurisprudentiae Anteiustinianae Reliquiae. Vol. 1, ed. P. E. Huschke; E. Seckel; B. Kübler, 1908",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["1a", "t"], [{"text": "DE RELIGIONIBVS", "scopes": [1]}, " "]],
+    [["1a", "1"], "Sacrum est . . . quicquid est, quod deorum habetur. ", {"0xe3": "Macr. Sat. 3.3.2", "0xfa": "1"}],
+    [["1b", "1"], "profanum ", {"0xe3": "Macr. Sat. 3.3.4", "0xfa": "2"}],
+    [["4", "1"], "Sacellum est . . . locus paruus deo sacratus cum ara. ", {"0xe3": "Gel. N.A. 7.12.5", "0xfa": "3"}],
+    [["4", "2"], "* ", {"0xe3": "Gel. N.A. 7.12.5", "0xfa": "3"}],
+    [["4", "3"], "sacellum ex duobus uerbis ", {"0xe3": "Gel. N.A. 7.12.5", "0xfa": "3"}],
+    [["4", "4"], "arbitror compositum, sacri et cellae, quasi sacra cella. ", {"0xe3": "Gel. N.A. 7.12.5", "0xfa": "3"}],
+    [["5", "1"], "Luci, qui sunt in agris, qui con‐", {"0xe3": "Serv. A. 11.316", "0xfa": "4"}],
+    [["5", "2"], "cilio capti sunt, hos lucos eadem caerimonia moreque ", {"0xe3": "Serv. A. 11.316", "0xfa": "4"}],
+    [["5", "3"], "conquiri haberique oportet, ut ceteros lucos, qui in ", {"0xe3": "Serv. A. 11.316", "0xfa": "4"}],
+    [["5", "4"], "antiquo agro sunt. ", {"0xe3": "Serv. A. 11.316", "0xfa": "4"}],
+    [["7", "1"], "Sanctum est . . . interdum idem, quod sacrum, idem‐", {"0xe3": "Macr. Sat. 3.3.5", "0xfa": "5"}],
+    [["7", "2"], "que, quod religiosum; interdum aliud, hoc est, nec ", {"0xe3": "Macr. Sat. 3.3.5", "0xfa": "5"}],
+    [["7", "3"], "sacrum nec religiosum est. ", {"0xe3": "Macr. Sat. 3.3.5", "0xfa": "5"}],
+    [["8", "1"], "compita ", {"0xe3": "Philarg. Verg. G. 2.383", "0xfa": "6"}],
+    [["9", "1"], "Inferio . . . uerbum ea causa est additum eaque ", {"0xe3": "Arnob. 7.31", "0xfa": "7"}],
+    [["9", "2"], "ratione profertur, ne uinum omne omnino, quod in ", {"0xe3": "Arnob. 7.31", "0xfa": "7"}],
+    [["9", "3"], "cellis atque apothecis est conditum, ex quibus illud, ", {"0xe3": "Arnob. 7.31", "0xfa": "7"}],
+    [["9", "4"], "quod effunditur, promptum est, esse sacrum incipiat ", {"0xe3": "Arnob. 7.31", "0xfa": "7"}],
+    [["9", "5"], "et ex usibus eripiatur humanis. addito ergo hoc uerbo ", {"0xe3": "Arnob. 7.31", "0xfa": "7"}],
+    [["9", "6"], "solum erit, quod inferetur, sacrum nec religione obli‐", {"0xe3": "Arnob. 7.31", "0xfa": "7"}],
+    [["9", "7"], "gabitur ceterum. ", {"0xe3": "Arnob. 7.31", "0xfa": "7"}]
+  ]
+}

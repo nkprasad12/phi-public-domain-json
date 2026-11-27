@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1377.003",
+  "authorCode": "1377",
+  "workCode": "003",
+  "author": "Fragmenta Bobiensia",
+  "title": "De Propriis Nominibus",
+  "edition": {
+    "publishedTitle": "Grammatici Latini ex Recensione Henrici Keilii. Vol. 7",
+    "editor": "H. Keil",
+    "publishedYear": 1880,
+    "sourceEdition": "Grammatici Latini ex Recensione Henrici Keilii. Vol. 7, ed. H. Keil, 1880",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "page",
+    "line"
+  ],
+  "lines": [
+    [["540", "t"], [{"text": "DE PROPRIIS NOMINIBVS", "scopes": [1]}, " "]],
+    [["540", "11"], "Praenomen quod nomini praeponitur, ut Publius: nomen est commune "],
+    [["540", "12"], "familiae, ut Cornelius: cognomen est quod est proprium, ut Scipio: "],
+    [["540", "13"], "agnomen est quod extrinsecus venit, ut Africanus a virtute, aut ex vitio, "],
+    [["540", "14"], "ut Fabius Gurges, Ovidius Naso. praenomen et agnomen ambiguum est: "],
+    [["540", "15"], "nomen gentis est; idcirco servi non habent nomina. nomina dicuntur "],
+    [["540", "16"], "quae sunt communia familiae, ut Cornelius a Cornelia familia, quia Cornelii "],
+    [["540", "17"], "toti appellati; et modo in usu non est, et nomen putamus quod est pro‐"],
+    [["540", "18"], "prium, quod fuit ante commune familiae, unde Vergilius 'nomine avum "],
+    [["540", "19"], "referens.' cognomen est quod est proprium unius cuiusque. "]
+  ]
+}

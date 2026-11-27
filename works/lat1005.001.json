@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1005.001",
+  "authorCode": "1005",
+  "workCode": "001",
+  "author": "Rabirius",
+  "title": "Carmina",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["1", "1"], "–⏑⏑ Idaeos summa cum margine colles  ", {"0xe3": "Char. GL 1.65K"}],
+    [["2", "1"], "Hoc habeo quodcumque dedi ⏔–⏑⏑–⏑ ", {"0xe3": "Sen. Ben. 6.3.1", "0xfa": "1"}],
+    [["3", "1"], "Ac veluti Numidis elephans circumdatur altus ", {"0xe3": "Gr. inc. dub. nom. GL 5.578K", "0xfa": "2"}],
+    [["4", "1"], "In tenerum est deducta ⟨serum⟩ pars †imonia lactis. ", {"0xe3": "Gr. inc. dub. nom. GL 5.590K", "0xfa": "3"}],
+    [["5", "1"], "portarumque fuit custos Erucius –⏑ ", {"0xe3": "Gr. inc. dub. nom. GL 5.578K", "0xfa": "4"}]
+  ]
+}

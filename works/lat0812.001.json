@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0812.001",
+  "authorCode": "0812",
+  "workCode": "001",
+  "author": "Gaius Caesius Bassus",
+  "title": "carmen",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["1", "t"], [{"text": "Lyricorum liber II", "scopes": [1]}, " "]],
+    [["1", "1"], "Calliope princeps sapienti psallerat ore. ", {"0xe3": "Prisc. GL 2.527K", "0xfa": "1"}],
+    [["2", "t"], [{"text": "Incertae sedis", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "1"}],
+    [["2", "1"], "Huc ades [o] Lyaee ", {"0xe3": "Ps.Bas. de metr. GL 6.255K", "0xfa": "2"}],
+    [["2", "2"], "Bassareu bicornis, ", {"0xe3": "Ps.Bas. de metr. GL 6.255K", "0xfa": "2"}],
+    [["2", "3"], "Maenalie bimater, ", {"0xe3": "Ps.Bas. de metr. GL 6.255K", "0xfa": "2"}],
+    [["2", "4"], "crine nitidus apto. ", {"0xe3": "Ps.Bas. de metr. GL 6.255K", "0xfa": "2"}],
+    [["2", "5"], "Luteis corymbis ", {"0xe3": "Ps.Bas. de metr. GL 6.255K", "0xfa": "2"}],
+    [["2", "6"], "hedera te, coronis ", {"0xe3": "Ps.Bas. de metr. GL 6.255K", "0xfa": "2"}],
+    [["2", "7"], "hasta viridis armet. ", {"0xe3": "Ps.Bas. de metr. GL 6.255K", "0xfa": "2"}],
+    [["2", "8"], "Placidus ades ad aras, ", {"0xe3": "Ps.Bas. de metr. GL 6.255K", "0xfa": "2"}],
+    [["2", "9"], "Bacche Bacche Bacche. ", {"0xe3": "Ps.Bas. de metr. GL 6.255K", "0xfa": "2"}],
+    [["3", "1"], "Tibi nascitur omne pecus, tibi crescit herba ", {"0xe3": "Ps.Bas. de metr. GL 6.256K", "0xfa": "3"}],
+    [["4", "1"], "Frugiferae sacra deae quae colitis mystica iunctaeque Iovi nefasto.  ", {"0xe3": "Ps.Bas. de metr. GL 6.263K", "0xfa": "4"}],
+    [["5", "1"], "Egregia percoluit ingenia musice, ", {"0xe3": "Ps.Bas. de metr. GL 6.264K", "0xfa": "5"}],
+    [["5", "2"], "carminis in ore tenet ingenium ⏑–⏑– ", {"0xe3": "Ps.Bas. de metr. GL 6.264K", "0xfa": "5"}],
+    [["6", "1"], "Sic Tiberis implacidus in maria labitur ", {"0xe3": "Ps.Bas. de metr. GL 6.264K", "0xfa": "6"}],
+    [["7", "1"], "[sed ibi] sedet ibi Bromia †devata pede mulier ", {"0xe3": "Ps.Bas. de metr. GL 6.264K", "0xfa": "7"}],
+    [["8", "1"], "modo pecora rapida caper agitat humi ", {"0xe3": "Ps.Bas. de metr. GL 6.264K", "0xfa": "8"}],
+    [["9", "1"], "caput inanime tepet avida neque manus ", {"0xe3": "Ps.Bas. de metr. GL 6.264K", "0xfa": "9"}],
+    [["10", "1"], "Romani victores Germanis devictis ", {"0xe3": "Diom. GL 1.513K", "0xfa": "10"}]
+  ]
+}

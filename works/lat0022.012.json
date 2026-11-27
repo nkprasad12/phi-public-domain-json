@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0022.012",
+  "authorCode": "0022",
+  "workCode": "012",
+  "author": "M. Porcius Cato (Cato the Elder)",
+  "title": "De Rhetorica",
+  "edition": {
+    "publishedTitle": "M. Catonis praeter Librum De Re Rustica Quae Extant",
+    "editor": "H. Jordan",
+    "publishedYear": 1860,
+    "sourceEdition": "M. Catonis praeter Librum De Re Rustica Quae Extant, ed. H. Jordan, 1860",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "⟨DE RHETORICA⟩", "scopes": [1]}, " "]],
+    [["14", "1"], "Orator est, Marce fili, uir bonus, dicendi peritus. ", {"0xe3": "Sen. Con. 1.pr.9", "0xfa": "1"}],
+    [["15", "1"], "Rem tene, uerba sequentur. ", {"0xe3": "Iul. Vict. rhet. 197Or.", "0xfa": "2"}]
+  ]
+}

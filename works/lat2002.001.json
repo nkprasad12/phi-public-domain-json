@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat2002.001",
+  "authorCode": "2002",
+  "workCode": "001",
+  "author": "Albinus, poet.",
+  "title": "Rerum Romanarum Liber I",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["t"], [{"text": "RERUM ROMANARUM LIBER I", "scopes": [1]}, " "]],
+    [["1"], "Ille cui ternis Capitolia celsa triumphis ", {"0xe3": "Prisc. GL 2.304K", "0xfa": "1"}],
+    [["2"], "sponte deum patuere, cui freta nulla repostos ", {"0xe3": "Prisc. GL 2.304K", "0xfa": "1"}],
+    [["3"], "abscondere sinus, non tutae moenibus urbes. ", {"0xe3": "Prisc. GL 2.304K", "0xfa": "1"}]
+  ]
+}

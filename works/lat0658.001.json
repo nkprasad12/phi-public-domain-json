@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0658.001",
+  "authorCode": "0658",
+  "workCode": "001",
+  "author": "Tabulae Censoriae",
+  "title": "Tabulae Censoriae",
+  "edition": {
+    "publishedTitle": "M. Terenti Varronis De Linguae Latinae Quae Supersunt",
+    "editor": "G. Goetz; F. Schoell",
+    "publishedYear": 1910,
+    "sourceEdition": "M. Terenti Varronis De Linguae Latinae Quae Supersunt, ed. G. Goetz; F. Schoell, 1910",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "line"
+  ],
+  "lines": [
+    [["t"], [{"text": "Tabulae Censoriae", "scopes": [1]}, " "]],
+    [["1"], "ubi noctu in ", {"0xe3": "Var. L. 6.86sq.", "0xfa": "1"}],
+    [["2"], "templum censor[a] auspicaverit atque de caelo nuntium erit, prae‐", {"0xe3": "Var. L. 6.86sq.", "0xfa": "1"}],
+    [["3"], "coni[s] sic imperato ut viros vocet: quod bonum fortunatum felix ", {"0xe3": "Var. L. 6.86sq.", "0xfa": "1"}],
+    [["4"], "salutareque sie[ri]t populo Romano Quiritibus reique publicae populi ", {"0xe3": "Var. L. 6.86sq.", "0xfa": "1"}],
+    [["5"], "Romani Quiritium mihique collegaeque meo, fidei magistratuique ", {"0xe3": "Var. L. 6.86sq.", "0xfa": "1"}],
+    [["6"], "nostro, omnes Quirites, pedites armatos privatosque, curatores omnium ", {"0xe3": "Var. L. 6.86sq.", "0xfa": "1"}],
+    [["7"], "tribuum, si quis pro se sive pro altero rationem dari volet, voca[t] ", {"0xe3": "Var. L. 6.86sq.", "0xfa": "1"}],
+    [["8"], "inlicium huc ad me. ", {"0xe3": "Var. L. 6.86sq.", "0xfa": "1"}],
+    [["9"], "praeco in templo primum vocat, postea de moeris item vocat. ", {"0xe3": "Var. L. 6.86sq.", "0xfa": "1"}],
+    [["10"], "ubi lucet, censor scribae magistratus murra unguentisque unguentur. ", {"0xe3": "Var. L. 6.86sq.", "0xfa": "1"}],
+    [["11"], "ubi praetores tribunique plebei quique in consilium vocati sunt ve‐", {"0xe3": "Var. L. 6.86sq.", "0xfa": "1"}],
+    [["12"], "nerunt, censores inter se sortiuntur, uter lustrum faciat. ubi templum ", {"0xe3": "Var. L. 6.86sq.", "0xfa": "1"}],
+    [["13"], "factum est, post tum conventionem habet qui lustrum conditurus est. ", {"0xe3": "Var. L. 6.86sq.", "0xfa": "1"}]
+  ]
+}

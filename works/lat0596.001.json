@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0596.001",
+  "authorCode": "0596",
+  "workCode": "001",
+  "author": "Numitorius",
+  "title": "Antibucolica",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "ANTIBUCOLICA", "scopes": [1]}, " "]],
+    [["1", "1"], "Tityre, si toga calda tibi est, quo tegmine fagi? ", {"0xe3": "Don. Vita Verg. 43Hardie", "0xfa": "1"}],
+    [["2", "1"], "Dic mihi, Damoeta, 'cuium pecus' anne Latinum? ", {"0xe3": "Don. Vita Verg. 43Hardie", "0xfa": "2"}],
+    [["2", "2"], "Non, verum Aegonis nostri sic rure locuntur. ", {"0xe3": "Don. Vita Verg. 43Hardie", "0xfa": "2"}]
+  ]
+}

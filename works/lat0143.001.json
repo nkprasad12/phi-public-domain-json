@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0143.001",
+  "authorCode": "0143",
+  "workCode": "001",
+  "author": "Trabea",
+  "title": "Palliatae",
+  "edition": {
+    "publishedTitle": "Scaenicae Romanorum Poesis Fragmenta. Vol. 2",
+    "editor": "O. Ribbeck",
+    "publishedYear": 1898,
+    "sourceEdition": "Scaenicae Romanorum Poesis Fragmenta. Vol. 2, ed. O. Ribbeck, 1898",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["t"], [{"text": "EX INCERTIS FABVLIS", "scopes": [1]}, " "]],
+    [["1"], "Léna deleníta argento nútum obseruabít meum, ", {"0xe3": "Cic. Tusc. 4.67", "0xfa": "1"}],
+    [["2"], "Quíd uelim, quid stúdeam. adueniens dígito inpellam iánuam: ", {"0xe3": "Cic. Tusc. 4.67", "0xfa": "1"}],
+    [["3"], "Fóres patebunt. de ínprouiso Chrýsis ubi me aspéxerit, ", {"0xe3": "Cic. Tusc. 4.67", "0xfa": "1"}],
+    [["4"], "Álacris obuiám mihi ueniet cómplexum exoptáns meum, ", {"0xe3": "Cic. Tusc. 4.67", "0xfa": "1"}],
+    [["5"], "Míhi se dedet: Fórtunam ipsam anteíbo fortunís meis. ", {"0xe3": "Cic. Tusc. 4.67", "0xfa": "1"}],
+    [["6"], "Égo uoluptatem ánimi nimiam súmmum esse errorem árbitror.  ", {"0xe3": "Cic. Tusc. 4.35", "0xfa": "2"}]
+  ]
+}

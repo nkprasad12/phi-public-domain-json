@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1279.001",
+  "authorCode": "1279",
+  "workCode": "001",
+  "author": "Laelius Felix",
+  "title": "Iurisprudentia, fragmenta",
+  "edition": {
+    "publishedTitle": "Iurisprudentiae Anteiustinianae Reliquiae. Vol. 1",
+    "editor": "P. E. Huschke; E. Seckel; B. Kübler",
+    "publishedYear": 1908,
+    "sourceEdition": "Iurisprudentiae Anteiustinianae Reliquiae. Vol. 1, ed. P. E. Huschke; E. Seckel; B. Kübler, 1908",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["1", "t"], [{"text": "AD Q. MVCIVM", "scopes": [1]}, " "]],
+    [["1", "1"], "calata comitia . . . curiata . . . centuriata ", {"0xe3": "Gel. N.A. 15.27.1", "0xfa": "1"}],
+    [["2", "1"], "Is, qui non uniuersum populum, sed partem aliquam ", {"0xe3": "Gel. N.A. 15.27.4", "0xfa": "2"}],
+    [["2", "2"], "adesse iubet, non comitia, sed concilium edicere debet. ", {"0xe3": "Gel. N.A. 15.27.4", "0xfa": "2"}],
+    [["2", "3"], "tribuni autem neque aduocant patricios neque ad eos ", {"0xe3": "Gel. N.A. 15.27.4", "0xfa": "2"}],
+    [["2", "4"], "referre ulla de re possunt. ita ne leges quidem pro‐", {"0xe3": "Gel. N.A. 15.27.4", "0xfa": "2"}],
+    [["2", "5"], "prie, sed plebis scita appellantur, quae tribunis plebis ", {"0xe3": "Gel. N.A. 15.27.4", "0xfa": "2"}],
+    [["2", "6"], "ferentibus accepta sunt: quibus rogationibus ante pa‐", {"0xe3": "Gel. N.A. 15.27.4", "0xfa": "2"}],
+    [["2", "7"], "tricii non tenebantur, donec Q. Hortensius dictator ", {"0xe3": "Gel. N.A. 15.27.4", "0xfa": "2"}],
+    [["2", "8"], "legem tulit, ut eo iure, quod plebs statuisset, omnes ", {"0xe3": "Gel. N.A. 15.27.4", "0xfa": "2"}],
+    [["2", "9"], "Quirites tenerentur. ", {"0xe3": "Gel. N.A. 15.27.4", "0xfa": "2"}],
+    [["3", "1"], "Cum ex generibus hominum suffragium feratur, curiata comitia ", {"0xe3": "Gel. N.A. 15.27.5", "0xfa": "3"}],
+    [["3", "2"], "esse, cum ex censu et aetate, centuriata, cum ex re‐", {"0xe3": "Gel. N.A. 15.27.5", "0xfa": "3"}],
+    [["3", "3"], "gionibus et locis, tributa. centuriata autem comitia ", {"0xe3": "Gel. N.A. 15.27.5", "0xfa": "3"}],
+    [["3", "4"], "intra pomerium fieri nefas esse, quia exercitum extra ", {"0xe3": "Gel. N.A. 15.27.5", "0xfa": "3"}],
+    [["3", "5"], "urbem imperari oporteat, intra urbem imperari ius non ", {"0xe3": "Gel. N.A. 15.27.5", "0xfa": "3"}],
+    [["3", "6"], "sit. propterea centuriata in campo Martio haberi ", {"0xe3": "Gel. N.A. 15.27.5", "0xfa": "3"}],
+    [["3", "7"], "exercitumque imperari praesidii causa solitum, quoniam ", {"0xe3": "Gel. N.A. 15.27.5", "0xfa": "3"}],
+    [["3", "8"], "populus esset in suffragiis ferendis occupatus. ", {"0xe3": "Gel. N.A. 15.27.5", "0xfa": "3"}]
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1032.001",
+  "authorCode": "1032",
+  "workCode": "001",
+  "author": "Vagellius",
+  "title": "carmen",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["1", "1"], "si . . cadendum est, ", {"0xe3": "Sen. Nat. 6.2.9"}],
+    [["1", "2"], "e caelo cecidisse velim ", {"0xe3": "Sen. Nat. 6.2.9"}],
+    [["2", "1"], "Tollimus ingentes animos et maxima parvo ", {"0xe3": "Sen. Nat. 3.pr.3", "0xfa": "1"}],
+    [["2", "2"], "tempore molimur. ", {"0xe3": "Sen. Nat. 3.pr.3", "0xfa": "1"}]
+  ]
+}

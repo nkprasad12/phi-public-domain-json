@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0932.002",
+  "authorCode": "0932",
+  "workCode": "002",
+  "author": "M. Valerius Messalla Corvinus",
+  "title": "Commentarii de Bello Civili",
+  "edition": {
+    "publishedTitle": "Historicorum Romanorum Reliquiae. Vol. 2",
+    "editor": "H. Peter",
+    "publishedYear": 1906,
+    "sourceEdition": "Historicorum Romanorum Reliquiae. Vol. 2, ed. H. Peter, 1906",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "CONMENTARII DE BELLO CIVILI", "scopes": [1]}, " "]],
+    [["7", "1"], "Armenii regis spolia gausapae. ", {"0xe3": "Char. GL 1.104K", "0xfa": "1"}],
+    [["8", "1"], "angustiae fretus. ", {"0xe3": "Char. GL 1.129K", "0xfa": "2"}],
+    [["9", "1"], "de uectigalium Asiae constitutione. ", {"0xe3": "Char. GL 1.146K", "0xfa": "3"}]
+  ]
+}

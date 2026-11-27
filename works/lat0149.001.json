@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0149.001",
+  "authorCode": "0149",
+  "workCode": "001",
+  "author": "Carmen Arvale",
+  "title": "Carmen Arvale",
+  "edition": {
+    "publishedTitle": "Anthologia Latina sive Poesis Latinae Supplementum. Part 2, Fasc. 1",
+    "editor": "F. Bücheler",
+    "publishedYear": 1895,
+    "sourceEdition": "Anthologia Latina sive Poesis Latinae Supplementum. Part 2, Fasc. 1, ed. F. Bücheler, 1895",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["t"], [{"text": "CARMEN ARVALE", "scopes": [1]}, " "]],
+    [["1"], "Enos Lases iuuate, "],
+    [["2"], "e]nos Lases iuuate, "],
+    [["3"], "enos Lases iuuate. "],
+    [["4"], "neue lue rue Marma sins incurrere in pleores, "],
+    [["5"], "neue lue rue Marmar [si]ns incurrere in pleoris, "],
+    [["6"], "neue lue rue Marmar sers incurrere in pleoris. "],
+    [["7"], "satur fu, fere Mars, limen [sal]i, sta berber. "],
+    [["8"], "satur fu, fere Mars, limen sali, sta berber. "],
+    [["9"], "satur fu, fere Mars, limen sali, sta berber. "],
+    [["10"], "sem]unis alternei aduocapit conctos, "],
+    [["11"], "semunis alternei aduocapit conctos, "],
+    [["12"], "simunis alternei aduocapit [conct]os. "],
+    [["13"], "enos Marmor iuuato, "],
+    [["14"], "enos Marmor iuuato, "],
+    [["15"], "enos Mamor iuuato. "],
+    [["16"], "triumpe triumpe triumpe, trium[pe tri]umpe. "]
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0043.002",
+  "authorCode": "0043",
+  "workCode": "002",
+  "author": "Quintus Ennius",
+  "title": "Palliatae",
+  "edition": {
+    "publishedTitle": "Scaenicae Romanorum Poesis Fragmenta. Vol. 2",
+    "editor": "O. Ribbeck",
+    "publishedYear": 1898,
+    "sourceEdition": "Scaenicae Romanorum Poesis Fragmenta. Vol. 2, ed. O. Ribbeck, 1898",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["t1"], [{"text": "PALLIATAE", "scopes": [1]}, " "]],
+    [["t2"], [{"text": "CAVPVNCVLA", "scopes": [1]}, " "]],
+    [["1"], "huic est ánimus propitiábilis. ", {"0xe3": "Non. 155M", "0xfa": "1"}],
+    [["t3"], [{"text": "PANCRATIASTES", "scopes": [1]}, " "], {"0xe3": "Non. 155M", "0xfa": "1"}],
+    [["2"], "Quis ést qui nostris fóribus tam protéruiter—? ", {"0xe3": "Non. 513M", "0xfa": "2"}],
+    [["3"], "Cúm desubito me órat mulier lácrimansque ad genua áccidit.  ", {"0xe3": "Non. 517M", "0xfa": "3"}],
+    [["4"], "Quo núnc me ducis?—V́bi molarum strépitum audibis máximum. ", {"0xe3": "Non. 506M", "0xfa": "4"}]
+  ]
+}

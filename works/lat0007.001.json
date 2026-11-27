@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0007.001",
+  "authorCode": "0007",
+  "workCode": "001",
+  "author": "Atilius",
+  "title": "Palliatae",
+  "edition": {
+    "publishedTitle": "Scaenicae Romanorum Poesis Fragmenta. Vol. 2",
+    "editor": "O. Ribbeck",
+    "publishedYear": 1898,
+    "sourceEdition": "Scaenicae Romanorum Poesis Fragmenta. Vol. 2, ed. O. Ribbeck, 1898",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["t"], [{"text": "EX INCERTIS FABVLIS", "scopes": [1]}, " "]],
+    [["1"], "Suam quoíque sponsam, míhi meam: suum quoíque amorem, míhi meum. ", {"0xe3": "Cic. Att. 14.20.3", "0xfa": "1"}],
+    [["2-3"], "Pér laetitiam líquitur animus.  ", {"0xe3": "Var. L. 7.106", "0xfa": "2"}],
+    [["4"], "Cape caéde, Lyde, cóme conde . . .  ", {"0xe3": "Var. L. 7.90", "0xfa": "3"}]
+  ]
+}

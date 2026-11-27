@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat9500.036",
+  "authorCode": "9500",
+  "workCode": "036",
+  "author": "Anonymi Epici et Lyrici",
+  "title": "Versus fortasse Luciliani (dub.)",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "Versus fort. Luciliani", "scopes": [1]}, " "]],
+    [["4", "1"], "Ibant qua poterant, qua non poterant non ibant. ", {"0xe3": "Char. GL 1.271K", "0xfa": "1"}],
+    [["5", "1"], "Oppius advenit, comes est quoque Tettius illi ", {"0xe3": "Ter. Maur. 1246", "0xfa": "2"}],
+    [["6", "1"], "laus alit artes ", {"0xe3": "Sen. Ep. 102.16", "0xfa": "3"}],
+    [["7", "1"], "Videre non vult Caelium Panaetius ", {"0xe3": "Rufin. GL 6.562K", "0xfa": "4"}]
+  ]
+}

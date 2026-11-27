@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0684.006",
+  "authorCode": "0684",
+  "workCode": "006",
+  "author": "M. Terentius Varro",
+  "title": "De Gente Populi Romani",
+  "edition": {
+    "publishedTitle": "Studi Varroniani: De Gente Populi Romani Libri IV",
+    "editor": "P. Fraccaro",
+    "publishedYear": 1907,
+    "sourceEdition": "Studi Varroniani: De Gente Populi Romani Libri IV, ed. P. Fraccaro, 1907",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "DE GENTE POPULI ROMANI LIBRI IV", "scopes": [1]}, " "]],
+    [["1", "t"], [{"text": "I", "scopes": [1]}, " "]],
+    [["1", "1"], "fagus quas Graece φηγούς vocant ", {"0xe3": "Char. GL 1.130K", "0xfa": "1"}],
+    [["2", "1"], "Genethliaci quidam scripserunt ", {"0xe3": "August. C.D. 22.28", "0xfa": "2"}],
+    [["2", "2"], ". . . esse in renascendis hominibus quam ap‐", {"0xe3": "August. C.D. 22.28", "0xfa": "2"}],
+    [["2", "3"], "pellant παλιγγενεσίαν Graeci; hac scripserunt ", {"0xe3": "August. C.D. 22.28", "0xfa": "2"}],
+    [["2", "4"], "confici in annis numero quadringentis qua‐", {"0xe3": "August. C.D. 22.28", "0xfa": "2"}],
+    [["2", "5"], "draginta, ut idem corpus et eadem anima, quae ", {"0xe3": "August. C.D. 22.28", "0xfa": "2"}],
+    [["2", "6"], "fuerint coniuncta in homine aliquando, eadem ", {"0xe3": "August. C.D. 22.28", "0xfa": "2"}],
+    [["2", "7"], "rursus redeant in coniunctionem. ", {"0xe3": "August. C.D. 22.28", "0xfa": "2"}],
+    [["4", "1"], "Ogyges ", {"0xe3": "Lact. Stat. Theb. 1.173", "0xfa": "3"}],
+    [["5", "1"], "In caelo . . . mirabile exstitit ", {"0xe3": "August. C.D. 21.8", "0xfa": "4"}],
+    [["5", "2"], "portentum; nam stellam Veneris nobilissimam, ", {"0xe3": "August. C.D. 21.8", "0xfa": "4"}],
+    [["5", "3"], "quam Plautus Vesperuginem, Homerus Hespe‐", {"0xe3": "August. C.D. 21.8", "0xfa": "4"}],
+    [["5", "4"], "ron appellat, pulcherrimam dicens, Castor scri‐", {"0xe3": "August. C.D. 21.8", "0xfa": "4"}],
+    [["5", "5"], "bit tantum portentum exstitisse, ut mutaret ", {"0xe3": "August. C.D. 21.8", "0xfa": "4"}],
+    [["5", "6"], "colorem, magnitudinem, figuram, cursum; quod ", {"0xe3": "August. C.D. 21.8", "0xfa": "4"}],
+    [["5", "7"], "factum ita neque antea nec postea sit. Hoc ", {"0xe3": "August. C.D. 21.8", "0xfa": "4"}],
+    [["5", "8"], "factum Ogygo rege dicebant Adrastos Cyzice‐", {"0xe3": "August. C.D. 21.8", "0xfa": "4"}],
+    [["5", "9"], "nos et Dion Neapolites, mathematici nobiles. ", {"0xe3": "August. C.D. 21.8", "0xfa": "4"}],
+    [["7", "1"], "in terra continenti ", {"0xe3": "Char. GL 1.125K", "0xfa": "5"}],
+    [["14", "1"], "Serapis ", {"0xe3": "August. C.D. 18.5", "0xfa": "6"}],
+    [["17", "t"], [{"text": "II", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "6"}],
+    [["17", "1"], "Athenae ", {"0xe3": "August. C.D. 18.9", "0xfa": "7"}],
+    [["18", "1"], "Areon pagon ", {"0xe3": "August. C.D. 18.10", "0xfa": "8"}],
+    [["32", "t"], [{"text": "III", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "8"}],
+    [["32", "1"], "ludos Olympia fecerat ", {"0xe3": "Char. GL 1.99K", "0xfa": "9"}],
+    [["33", "1"], "a mare operta oppida ", {"0xe3": "Char. GL 1.61K, 1.137K", "0xfa": "10"}]
+  ]
+}

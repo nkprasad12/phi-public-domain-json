@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0413.002",
+  "authorCode": "0413",
+  "workCode": "002",
+  "author": "Gavius Bassus",
+  "title": "Fragmentum",
+  "edition": {
+    "publishedTitle": "Grammaticae Romanae Fragmenta",
+    "editor": "G. Funaioli",
+    "publishedYear": 1907,
+    "sourceEdition": "Grammaticae Romanae Fragmenta, ed. G. Funaioli, 1907",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "line"
+  ],
+  "lines": [
+    [["t"], [{"text": "Fragmentum", "scopes": [1]}, " "]],
+    [["1"], "Ueruina confodiende, non te nauci facio. ", {"0xe3": "Fulg. serm. antiq. 33", "0xfa": "1"}]
+  ]
+}

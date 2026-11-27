@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0518.001",
+  "authorCode": "0518",
+  "workCode": "001",
+  "author": "Aulus Furius Antias",
+  "title": "Carmina",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["1"], "Sanguine diluitur tellus, cava terra lutescit. ", {"0xe3": "Gel. N.A. 18.11.4"}],
+    [["2"], "Omnia noctescunt tenebris caliginis atrae. ", {"0xe3": "Gel. N.A. 18.11.4"}],
+    [["3"], "Increscunt animi, virescit volnere virtus. ", {"0xe3": "Gel. N.A. 18.11.4"}],
+    [["4"], "Sicut ful[i]ca levis volitat super aequora classis, ", {"0xe3": "Gel. N.A. 18.11.4"}],
+    [["5"], "Spiritus Eurorum viridis cum purpurat undas. ", {"0xe3": "Gel. N.A. 18.11.4"}],
+    [["6"], "Quo magis in patriis possint opulescere campis. ", {"0xe3": "Gel. N.A. 18.11.4"}]
+  ]
+}

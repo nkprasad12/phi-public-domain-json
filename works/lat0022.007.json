@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0022.007",
+  "authorCode": "0022",
+  "workCode": "007",
+  "author": "M. Porcius Cato (Cato the Elder)",
+  "title": "Iurisprudentia",
+  "edition": {
+    "publishedTitle": "Iurisprudentiae Anteiustinianae Reliquiae. Vol.1",
+    "editor": "P. E. Huschke; E. Seckel; B. Kübler",
+    "publishedYear": 1908,
+    "sourceEdition": "Iurisprudentiae Anteiustinianae Reliquiae. Vol.1, ed. P. E. Huschke; E. Seckel; B. Kübler, 1908",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["1", "t"], [{"text": "COMMENTARII IVRIS CIVILIS", "scopes": [1]}, " "]],
+    [["1", "1"], "Mundo nomen inpositum ", {"0xe3": "Festus 154M", "0xfa": "1"}],
+    [["1", "2"], "est ab eo mundo, qui supra nos est; forma enim eius ", {"0xe3": "Festus 154M", "0xfa": "1"}],
+    [["1", "3"], "est, ut ex his, qui intrauere, cognoscere potui, adsimilis ", {"0xe3": "Festus 154M", "0xfa": "1"}],
+    [["1", "4"], "illae. ", {"0xe3": "Festus 154M", "0xfa": "1"}]
+  ]
+}

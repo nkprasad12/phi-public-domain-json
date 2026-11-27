@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0920.001",
+  "authorCode": "0920",
+  "workCode": "001",
+  "author": "Lucilius iunior",
+  "title": "Carmina",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["1", "1"], "Non est tuum Fortuna quod fecit tuum. ", {"0xe3": "Sen. Ep. 8.10"}],
+    [["2", "1"], "Dari bonum quod potuit auferri potest ", {"0xe3": "Sen. Ep. 8.10", "0xfa": "1"}],
+    [["3", "1"], "Mors non una venit, sed quae rapit, ultima mors est. ", {"0xe3": "Sen. Ep. 24.21", "0xfa": "2"}],
+    [["4", "1"], "Elius Siculis de fontibus exilit amnis. ", {"0xe3": "Sen. Nat. 3.1.1", "0xfa": "3"}]
+  ]
+}

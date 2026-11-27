@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1234.014",
+  "authorCode": "1234",
+  "workCode": "014",
+  "author": "Didascaliae et Argum. in Plautum",
+  "title": "Poenulus",
+  "edition": {
+    "publishedTitle": "Plauti Comoediae. Vol. 2",
+    "editor": "F. Leo",
+    "publishedYear": 1896,
+    "sourceEdition": "Plauti Comoediae. Vol. 2, ed. F. Leo, 1896",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "argument",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "POENVLVS", "scopes": [1]}, " "]],
+    [["ar", "t"], [{"text": "ARGVMENTVM", "scopes": [1]}, " "]],
+    [["ar", "1"], [{"text": "P", "fonts": [1]}, "uer séptuennis surripitur Carthagine. "]],
+    [["ar", "2"], [{"text": "O", "fonts": [1]}, "sor mulierum émptum adoptat hunc senex "]],
+    [["ar", "3"], [{"text": "E", "fonts": [1]}, "t facit heredem. ⟨deinde⟩ eius cognatae duae "]],
+    [["ar", "4"], [{"text": "N", "fonts": [1]}, "utrixque earum raptae. mercatur Lycus, "]],
+    [["ar", "5"], [{"text": "V", "fonts": [1]}, "exatque amantem. at ille cum auro vilicum "]],
+    [["ar", "6"], [{"text": "L", "fonts": [1]}, "enoni obtrudit, itaque eum furto alligat. "]],
+    [["ar", "7"], [{"text": "V", "fonts": [1]}, "enit Hanno Poenus, gnatum hunc fratris repperit "]],
+    [["ar", "8"], [{"text": "S", "fonts": [1]}, "uasque adgnoscit quas perdiderat filias. "]]
+  ]
+}

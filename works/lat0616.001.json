@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0616.001",
+  "authorCode": "0616",
+  "workCode": "001",
+  "author": "Pompilius",
+  "title": "Epigramma",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["t"], [{"text": "EPIGRAMMA", "scopes": [1]}, " "]],
+    [["1"], "Pacui discipulus dicor. Porro is fuit Enni, ", {"0xe3": "Non. 87M", "0xfa": "1"}],
+    [["2"], "Ennius Musarum. Pompilius clueor. ", {"0xe3": "Non. 87M", "0xfa": "1"}]
+  ]
+}

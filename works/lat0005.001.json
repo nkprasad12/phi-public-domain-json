@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0005.001",
+  "authorCode": "0005",
+  "workCode": "001",
+  "author": "Aquilius, comoed.",
+  "title": "Palliata, fragmenta",
+  "edition": {
+    "publishedTitle": "Scaenicae Romanorum Poesis Fragmenta. Vol. 2",
+    "editor": "O. Ribbeck",
+    "publishedYear": 1898,
+    "sourceEdition": "Scaenicae Romanorum Poesis Fragmenta. Vol. 2, ed. O. Ribbeck, 1898",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["t"], [{"text": "BOEOTIA", "scopes": [1]}, " "]],
+    [["1"], "Vt illúm di perdant, prímus qui horas répperit, ", {"0xe3": "Gel. N.A. 3.3.4", "0xfa": "1"}],
+    [["2"], "Quique ádeo primus státuit hic solárium! ", {"0xe3": "Gel. N.A. 3.3.4", "0xfa": "1"}],
+    [["3"], "Qui míhi comminuit mísero articulatím diem. ", {"0xe3": "Gel. N.A. 3.3.4", "0xfa": "1"}],
+    [["4"], "Nam ⟨unúm⟩ me puero uénter erat solárium ", {"0xe3": "Gel. N.A. 3.3.4", "0xfa": "1"}],
+    [["5"], "Multo ómnium istorum óptumum et ueríssumum: ", {"0xe3": "Gel. N.A. 3.3.4", "0xfa": "1"}],
+    [["6"], "Vbiuís monebat ésse, nisi quom níl erat. ", {"0xe3": "Gel. N.A. 3.3.4", "0xfa": "1"}],
+    [["7"], "Nunc étiam quom est, non éstur, nisi solí lubet. ", {"0xe3": "Gel. N.A. 3.3.4", "0xfa": "1"}],
+    [["8"], "Itaque ádeo iam oppletum óppidumst soláriis, ", {"0xe3": "Gel. N.A. 3.3.4", "0xfa": "1"}],
+    [["9"], "Maiór pars populi ⟨iam⟩ áridi reptánt fame. ", {"0xe3": "Gel. N.A. 3.3.4", "0xfa": "1"}],
+    [["10"], "Vbi prímum accensus clámarat merídiem ", {"0xe3": "Var. L. 6.89", "0xfa": "2"}]
+  ]
+}

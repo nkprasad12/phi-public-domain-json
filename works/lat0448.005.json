@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0448.005",
+  "authorCode": "0448",
+  "workCode": "005",
+  "author": "C. Iulius Caesar",
+  "title": "Anticato",
+  "edition": {
+    "publishedTitle": "C. Iuli Caesaris Commentarii. Vol. 3",
+    "editor": "A. Klotz",
+    "publishedYear": 1927,
+    "sourceEdition": "C. Iuli Caesaris Commentarii. Vol. 3, ed. A. Klotz, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "ANTICATONIS LIBRI II ", "scopes": [1]}]],
+    [["t", "2"], [{"text": "FRAGMENTA", "scopes": [1]}, " "]],
+    [["1", "1"], "uno enim excepto quem alius modi atque omnis natura ", {"0xe3": "Prisc. GL 2.227K", "0xfa": "1"}],
+    [["1", "2"], "finxit, suos quisque habet claros. ", {"0xe3": "Prisc. GL 2.227K", "0xfa": "1"}],
+    [["5", "1"], "unius arrogantiae superbiae dominatuque mandatus. ", {"0xe3": "Gel. N.A. 4.16.8", "0xfa": "2"}],
+    [["6", "1"], "putares non ab illis Catonem, sed illos a Catone deprehensos. ", {"0xe3": "Plin. Ep. 3.12.2", "0xfa": "3"}]
+  ]
+}

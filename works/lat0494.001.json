@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0494.001",
+  "authorCode": "0494",
+  "workCode": "001",
+  "author": "Commentarii Consulares",
+  "title": "Commentarii Consulares",
+  "edition": {
+    "publishedTitle": "M. Terenti Varronis De Linguae Latinae Quae Supersunt",
+    "editor": "G. Goetz; F. Schoell",
+    "publishedYear": 1910,
+    "sourceEdition": "M. Terenti Varronis De Linguae Latinae Quae Supersunt, ed. G. Goetz; F. Schoell, 1910",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "line"
+  ],
+  "lines": [
+    [["t"], [{"text": "Commentarii Consulares", "scopes": [1]}, " "]],
+    [["1"], "qui exercitum ", {"0xe3": "Var. L. 6.88", "0xfa": "1"}],
+    [["2"], "imperaturus erit, accenso dicit hoc: 'Calpurni, voca inlicium omnes ", {"0xe3": "Var. L. 6.88", "0xfa": "1"}],
+    [["3"], "Quirites huc ad me.' accensus dicit sic: 'omnes Quirites, inlicium ", {"0xe3": "Var. L. 6.88", "0xfa": "1"}],
+    [["4"], "visite huc ad iudices.' 'C. Calpurni', cos. dicit, 'voca ad conventionem ", {"0xe3": "Var. L. 6.88", "0xfa": "1"}],
+    [["5"], "omnes Quirites huc ad me.' accensus dicit sic: 'omnes Quirites, ite ", {"0xe3": "Var. L. 6.88", "0xfa": "1"}],
+    [["6"], "ad conventionem huc ad iudices.' dein consul eloquitur ad exercitum: ", {"0xe3": "Var. L. 6.88", "0xfa": "1"}],
+    [["7"], "'impero qua convenit ad comitia centuriata.' ", {"0xe3": "Var. L. 6.88", "0xfa": "1"}]
+  ]
+}

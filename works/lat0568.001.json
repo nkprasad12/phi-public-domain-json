@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0568.001",
+  "authorCode": "0568",
+  "workCode": "001",
+  "author": "Gnaeus Matius",
+  "title": "Carmina",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["1", "t1"], [{"text": "ILIAS", "scopes": [1]}, " "]],
+    [["1", "t2"], [{"text": "Liber I", "scopes": [1]}, " "]],
+    [["1", "1"], "Corpora Graiorum maerebat mandier igni. ", {"0xe3": "Var. L. 7.95", "0xfa": "1"}],
+    [["2", "1"], "Obsceni interpres funestique ominis auctor. ", {"0xe3": "Var. L. 7.96", "0xfa": "2"}],
+    [["3", "t"], [{"text": "Liber VII", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "2"}],
+    [["3", "1"], "Dum dat vincendi praepes Victoria palmam. ", {"0xe3": "Gel. N.A. 7.6.5", "0xfa": "3"}],
+    [["4", "t"], [{"text": "Liber XII", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "3"}],
+    [["4", "1"], "celerissimus advolat Hector ", {"0xe3": "Prisc. GL 2.334K", "0xfa": "4"}],
+    [["5", "t"], [{"text": "Liber XV", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "4"}],
+    [["5", "1"], "acrum  ", {"0xe3": "Char. GL 1.117K", "0xfa": "5"}],
+    [["6", "t"], [{"text": "Liber XX", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "5"}],
+    [["6", "1"], "Ille hietans herbam moribundo contigit ore. ", {"0xe3": "Diom. GL 1.345K", "0xfa": "6"}],
+    [["7", "t"], [{"text": "Liber XXI", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "6"}],
+    [["7", "1"], "Altera pars acii vitassent fluminis undas ", {"0xe3": "Gel. N.A. 9.14.14", "0xfa": "7"}],
+    [["8", "t"], [{"text": "Liber XXIII", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "7"}],
+    [["8", "1"], "An maneat specii simulacrum in morte silentum? ", {"0xe3": "Gel. N.A. 9.14.15", "0xfa": "8"}],
+    [["9", "t"], [{"text": "Mimiambi", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "8"}],
+    [["9", "1"], "Iamiam albicascit Phoebus et recentatur ", {"0xe3": "Gel. N.A. 15.25.1", "0xfa": "9"}],
+    [["9", "2"], "commune lumen hominibus voluptatis. ", {"0xe3": "Gel. N.A. 15.25.1", "0xfa": "9"}],
+    [["10", "1"], "Quapropter edulcare convenit vitam ", {"0xe3": "Gel. N.A. 15.25.2", "0xfa": "10"}],
+    [["10", "2"], "curasque acerbas sensibus gubernare.  ", {"0xe3": "Gel. N.A. 15.25.2", "0xfa": "10"}],
+    [["11", "1"], "Nuper die quarto, ut recordor, et certe, ", {"0xe3": "Gel. N.A. 10.24.10", "0xfa": "11"}],
+    [["11", "2"], "aquarium urceum unicum domi fregit. ", {"0xe3": "Gel. N.A. 10.24.10", "0xfa": "11"}],
+    [["12", "1"], "sinuque amicam refice frigidam caldo ", {"0xe3": "Gel. N.A. 20.9.2", "0xfa": "12"}],
+    [["12", "2"], "columbulatim labra conserens labris. ", {"0xe3": "Gel. N.A. 20.9.2", "0xfa": "12"}],
+    [["13", "1"], "Iam tonsiles tapetes ebrii fuco, ", {"0xe3": "Gel. N.A. 20.9.3", "0xfa": "13"}],
+    [["13", "2"], "quos concha purpura imbuens venenavit. ", {"0xe3": "Gel. N.A. 20.9.3", "0xfa": "13"}],
+    [["14", "1"], "In milibus tot [ficorum] non videbitis grossum. ", {"0xe3": "Macr. Sat. 3.20.5", "0xfa": "14"}],
+    [["15", "1"], "Sumas a †basilio lacte diffluos grossos. ", {"0xe3": "Macr. Sat. 3.20.5", "0xfa": "15"}],
+    [["16", "1"], "Meos hortulos plus stercoro, ⟨ut scias⟩, quam holero.  ", {"0xe3": "Prisc. GL 2.274K", "0xfa": "16"}],
+    [["17", "1"], "pressusque labris unus acinus arebat. ", {"0xe3": "Non. 193M", "0xfa": "17"}]
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat9500.025",
+  "authorCode": "9500",
+  "workCode": "025",
+  "author": "Anonymi Epici et Lyrici",
+  "title": "Versus populares in Neronem et eiusque successores",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "VERSUS POPULARES IN NERONEM EIUSQUE ", "scopes": [1]}]],
+    [["t", "2"], [{"text": "SUCCESSORES", "scopes": [1]}, " "]],
+    [["1", "1"], "Quis negat Aeneae magna de stirpe Neronem? ", {"0xe3": "Suet. Nero 39.2", "0xfa": "1"}],
+    [["1", "2"], "Sustulit hic matrem, sustulit ille patrem.  ", {"0xe3": "Suet. Nero 39.2", "0xfa": "1"}],
+    [["2", "1"], "Dum tendit citharam noster, dum cornua Parthus, ", {"0xe3": "Suet. Nero 39.2", "0xfa": "2"}],
+    [["2", "2"], "noster erit Paean, ille Hecatebeletes. ", {"0xe3": "Suet. Nero 39.2", "0xfa": "2"}],
+    [["3", "1"], "Roma domus fiet: Veios migrate, Quirites, ", {"0xe3": "Suet. Nero 39.2", "0xfa": "3"}],
+    [["3", "2"], "si non et Veios occupat ista domus. ", {"0xe3": "Suet. Nero 39.2", "0xfa": "3"}],
+    [["4", "1"], "Disce, miles militare: Galba est, non Gaetulicus. ", {"0xe3": "Suet. Gal. 6", "0xfa": "4"}],
+    [["5", "1"], "Cur Otho mentito sit, quaeritis, exul honore? ", {"0xe3": "Suet. Otho 3.2", "0xfa": "5"}],
+    [["5", "2"], "uxoris moechus coeperat esse suae. ", {"0xe3": "Suet. Otho 3.2", "0xfa": "5"}],
+    [["6", "1"], "Nuper Tarpeio quae sedit culmine cornix ", {"0xe3": "Suet. Dom. 23.2", "0xfa": "6"}],
+    [["6", "2"], "'est bene' non potuit dicere, dixit 'erit'. ", {"0xe3": "Suet. Dom. 23.2", "0xfa": "6"}],
+    [["7", "1"], "De nostris annis tibi Iuppiter augeat annos.  ", {"0xe3": "Tert. Apol. 35.7", "0xfa": "7"}]
+  ]
+}

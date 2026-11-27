@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat9500.008",
+  "authorCode": "9500",
+  "workCode": "008",
+  "author": "Anonymi Epici et Lyrici",
+  "title": "M. Aemilii cos. a. 179 tabula",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["t"], [{"text": "M. Aemilius cos. a. 179", "scopes": [1]}, " "]],
+    [["1"], "duello magno dirimendo, regibus subigendis.  ", {"0xe3": "Liv. 40.52.5", "0xfa": "1"}]
+  ]
+}

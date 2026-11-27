@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0875.001",
+  "authorCode": "0875",
+  "workCode": "001",
+  "author": "Cn. Cornel. Lentulus Gaetulicus",
+  "title": "carmen",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["1"], "Non aries illum verno ferit aere cornu, ", {"0xe3": "Prob. Verg. G. 1.227"}],
+    [["2"], "Cnosia nec geminos praecidunt cornua tauri, ", {"0xe3": "Prob. Verg. G. 1.227"}],
+    [["3"], "sicca Lycaonius resupinat plaustra Bootes.  ", {"0xe3": "Prob. Verg. G. 1.227"}]
+  ]
+}

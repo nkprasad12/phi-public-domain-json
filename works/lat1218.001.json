@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1218.001",
+  "authorCode": "1218",
+  "workCode": "001",
+  "author": "Sentius Augurinus",
+  "title": "carmen",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["1"], "Canto carmina versibus minutis, ", {"0xe3": "Plin. Ep. 4.27.3"}],
+    [["2"], "his olim quibus et meus Catullus ", {"0xe3": "Plin. Ep. 4.27.3"}],
+    [["3"], "et Calvus veteresque, sed quid ad me? ", {"0xe3": "Plin. Ep. 4.27.3"}],
+    [["4"], "Unus Plinius est mihi priores. ", {"0xe3": "Plin. Ep. 4.27.3"}],
+    [["5"], "Mavult versiculos foro relicto ", {"0xe3": "Plin. Ep. 4.27.3"}],
+    [["6"], "et quaerit quod amet putatque amari. ", {"0xe3": "Plin. Ep. 4.27.3"}],
+    [["7"], "Ille o Plinius, ille quot Catones! ", {"0xe3": "Plin. Ep. 4.27.3"}],
+    [["8"], "I nunc quisquis amas, amare noli! ", {"0xe3": "Plin. Ep. 4.27.3"}]
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0917.002",
+  "authorCode": "0917",
+  "workCode": "002",
+  "author": "Marcus Annaeus Lucanus",
+  "title": "Carmina",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["1", "t"], [{"text": "ORPHEUS", "scopes": [1]}, " "]],
+    [["1", "1"], "Nunc plenas posuere colos et stamina Parcae ", {"0xe3": "Aldhel. de metr. 159,23Ehw.", "0xfa": "1"}],
+    [["1", "2"], "multaque delatis haeserunt saecula filis. ", {"0xe3": "Aldhel. de metr. 159,23Ehw.", "0xfa": "1"}],
+    [["2", "1"], "gaudent a luce relictam ", {"0xe3": "Serv. G. 4.492", "0xfa": "2"}],
+    [["2", "2"], "Eurydicen iterum sperantes Orphea manes.  ", {"0xe3": "Serv. G. 4.492", "0xfa": "2"}],
+    [["6", "t"], [{"text": "ILIACON", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "2"}],
+    [["6", "1"], "Atque Helenae timuisse deos ", {"0xe3": "Sch. Stat. Theb. 3.641", "0xfa": "3"}],
+    [["7", "1"], "Haud aliter raptum transverso limite caeli ", {"0xe3": "Sch. Stat. Theb. 6.322", "0xfa": "4"}],
+    [["7", "2"], "flammati Phaethonta poli videre deique, ", {"0xe3": "Sch. Stat. Theb. 6.322", "0xfa": "4"}],
+    [["7", "3"], "cum vice mutata totis in montibus ardens ", {"0xe3": "Sch. Stat. Theb. 6.322", "0xfa": "4"}],
+    [["7", "4"], "terra dedit caelo lucem naturaque versa.  ", {"0xe3": "Sch. Stat. Theb. 6.322", "0xfa": "4"}],
+    [["8", "t"], [{"text": "CATACHTHONION", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "4"}],
+    [["8", "1"], "Thebais Alcmene, qua dum frueretur Olympi ", {"0xe3": "Sch. Stat. Theb. 9.424", "0xfa": "5"}],
+    [["8", "2"], "rector, Luciferum ter iusserat Hesperon esse. ", {"0xe3": "Sch. Stat. Theb. 9.424", "0xfa": "5"}],
+    [["9", "t"], [{"text": "EPIGRAMMATA", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "5"}],
+    [["9", "1"], "Nemo nimis cupide sibi rem desideret ullam, ", {"0xe3": "V. Bellov. sp. doctr. 4.157", "0xfa": "6"}],
+    [["9", "2"], "ne cum plus cupiat perdat et hoc quod habet. ", {"0xe3": "V. Bellov. sp. doctr. 4.157", "0xfa": "6"}],
+    [["10", "1"], "Si nec pedicor, Cotta, quid hic facio? ", {"0xe3": "Mart. 10.64.5", "0xfa": "7"}],
+    [["11", "t"], [{"text": "FRAGMENTA INCERTAE SEDIS", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "7"}],
+    [["11", "1"], "Saepe mora melior ", {"0xe3": "Sch. Stat. Theb. 3.719", "0xfa": "8"}],
+    [["12", "1"], "–⏔ Tarpeiam ⟨saevus⟩ cum fregerit arcem ", {"0xe3": "Matth. Paris. Chron. Mai. 59", "0xfa": "9"}],
+    [["12", "2"], "Brenn[i]us  ", {"0xe3": "Matth. Paris. Chron. Mai. 59", "0xfa": "9"}],
+    [["13", "1"], "dixisse Phoebos. ", {"0xe3": "Consent. GL 5.400K", "0xfa": "10"}]
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat2123.003",
+  "authorCode": "2123",
+  "workCode": "003",
+  "author": "Publilius Optatianus Porfyrius",
+  "title": "Epigrammata",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "EPIGRAMMATA", "scopes": [1]}, " "]],
+    [["1", "1"], "Nudus, egens, Veneris naufragus in pelago ", {"0xe3": "Fulg. Myth. 2.1 (40H)", "0xfa": "1"}],
+    [["2", "1"], "Auxilium Fortuna tibi, res perfida, Quinte, ", {"0xe3": "Fulg. Virg. cont. 101H", "0xfa": "2"}],
+    [["2", "2"], "et tulit in fronte grande supercilium. ", {"0xe3": "Fulg. Virg. cont. 101H", "0xfa": "2"}],
+    [["2", "3"], "haut aliud credam, puteum puto te quoque, Quinte: ", {"0xe3": "Fulg. Virg. cont. 101H", "0xfa": "2"}],
+    [["2", "4"], "quanto altus magis es, tam mage despiceris. ", {"0xe3": "Fulg. Virg. cont. 101H", "0xfa": "2"}]
+  ]
+}

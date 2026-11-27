@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0478.002",
+  "authorCode": "0478",
+  "workCode": "002",
+  "author": "Quintus Tullius Cicero",
+  "title": "Carmina",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["1"], "Flumina verna cient obscuro lumine Pisces ", {"0xe3": "Auson. Technop. 17"}],
+    [["2"], "curriculumque Aries aequat noctisque dieique, ", {"0xe3": "Auson. Technop. 17"}],
+    [["3"], "cornua quem condunt florum praenuntia Tauri. ", {"0xe3": "Auson. Technop. 17"}],
+    [["4"], "Aridaque aestatis Gemini praecordia pandunt ", {"0xe3": "Auson. Technop. 17"}],
+    [["5"], "longaque iam minuit praeclarus lumina Cancer ", {"0xe3": "Auson. Technop. 17"}],
+    [["6"], "languificosque Leo proflat ferus ore calores. ", {"0xe3": "Auson. Technop. 17"}],
+    [["7"], "Post modium quatiens Virgo fugat orta vaporem. ", {"0xe3": "Auson. Technop. 17"}],
+    [["8"], "Autumni reserat portas aequatque diurna ", {"0xe3": "Auson. Technop. 17"}],
+    [["9"], "tempora nocturnis dispenso sidere Libra. ", {"0xe3": "Auson. Technop. 17"}],
+    [["10"], "Ecfetos ramos denudat flamma Nepai. ", {"0xe3": "Auson. Technop. 17"}],
+    [["11"], "Pigra Sagittipotens iaculatur frigora terris. ", {"0xe3": "Auson. Technop. 17"}],
+    [["12"], "Bruma gelu glacians iubar est spirans Capricorni, ", {"0xe3": "Auson. Technop. 17"}],
+    [["13"], "quam sequitur nebulas rorans liquor altus Aquari. ", {"0xe3": "Auson. Technop. 17"}],
+    [["14"], "Tanta supra circaque vigent †umi lumina mundi. ", {"0xe3": "Auson. Technop. 17"}],
+    [["15"], "At dextra laevaque ciet rota fulgida Solis ", {"0xe3": "Auson. Technop. 17"}],
+    [["16"], "mobile curriculum et Lunae simulacra feruntur ", {"0xe3": "Auson. Technop. 17"}],
+    [["16a"], ". . . ", {"0xe3": "Auson. Technop. 17"}],
+    [["17"], "squama sub aetherio conspectu torta Draconis ", {"0xe3": "Auson. Technop. 17"}],
+    [["18"], "eminet. Hunc infra fulgentes Arcera septem ", {"0xe3": "Auson. Technop. 17"}],
+    [["19"], "magna quatit stellas, quam servans serus in alta ", {"0xe3": "Auson. Technop. 17"}],
+    [["20"], "conditur Oceani ripa cum luce Bootes.  ", {"0xe3": "Auson. Technop. 17"}]
+  ]
+}

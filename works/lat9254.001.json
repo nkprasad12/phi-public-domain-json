@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat9254.001",
+  "authorCode": "9254",
+  "workCode": "001",
+  "author": "Titius, gram.",
+  "title": "Grammatica (Titius, gram.)",
+  "edition": {
+    "publishedTitle": "Grammaticae Romanae Fragmenta",
+    "editor": "G. Funaioli",
+    "publishedYear": 1907,
+    "sourceEdition": "Grammaticae Romanae Fragmenta, ed. G. Funaioli, 1907",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["1", "t"], [{"text": "FRAGMENTA", "scopes": [1]}, " "]],
+    [["1", "1"], "offendices ", {"0xe3": "Festus 205M", "0xfa": "1"}],
+    [["2", "1"], "ricam ", {"0xe3": "Festus 289M", "0xfa": "2"}],
+    [["3", "1"], "vitulari est voce laetari. ", {"0xe3": "Macr. Sat. 3.2.11", "0xfa": "3"}]
+  ]
+}

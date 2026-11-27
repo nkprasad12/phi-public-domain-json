@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1234.009",
+  "authorCode": "1234",
+  "workCode": "009",
+  "author": "Didascaliae et Argum. in Plautum",
+  "title": "Menaechmi",
+  "edition": {
+    "publishedTitle": "Plauti Comoediae. Vol. 1",
+    "editor": "F. Leo",
+    "publishedYear": 1895,
+    "sourceEdition": "Plauti Comoediae. Vol. 1, ed. F. Leo, 1895",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "argument",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "MENAECHMI", "scopes": [1]}, " "]],
+    [["ar", "t"], [{"text": "ARGVMENTVM", "scopes": [1]}, " "]],
+    [["ar", "1"], [{"text": "M", "fonts": [1]}, "ercator Siculus, quoi erant gemini filii, "]],
+    [["ar", "2"], [{"text": "E", "fonts": [1]}, "i surrupto altero mors optigit. "]],
+    [["ar", "3"], [{"text": "N", "fonts": [1]}, "omen surrepticii illi indit qui domist "]],
+    [["ar", "4"], [{"text": "A", "fonts": [1]}, "vos paternus, fácit Menaechmum e Sosicle. "]],
+    [["ar", "5"], [{"text": "E", "fonts": [1]}, "t is germanum, postquam adolevit, quaeritat "]],
+    [["ar", "6"], [{"text": "C", "fonts": [1]}, "ircum omnis oras. post Epidamnum devenit: "]],
+    [["ar", "7"], [{"text": "H", "fonts": [1]}, "ic fuerat alitus ille surrepticius. "]],
+    [["ar", "8"], [{"text": "M", "fonts": [1]}, "enaechmum omnes civem credunt advenam "]],
+    [["ar", "9"], [{"text": "E", "fonts": [1]}, "umque appellant meretrix, uxor et socer. "]],
+    [["ar", "10"], [{"text": "I", "fonts": [1]}, " se cognoscunt fratres postremo invicem. "]]
+  ]
+}

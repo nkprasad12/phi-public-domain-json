@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1242.004",
+  "authorCode": "1242",
+  "workCode": "004",
+  "author": "Annius Florus",
+  "title": "Carmina",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["1"], "Ego nolo Caesar esse, ", {"0xe3": "Hist. Aug. Hadr. 16.3", "0xfa": "1"}],
+    [["2"], "ambulare per Britannos, ", {"0xe3": "Hist. Aug. Hadr. 16.3", "0xfa": "1"}],
+    [["3"], "latitare per . . . ", {"0xe3": "Hist. Aug. Hadr. 16.3", "0xfa": "1"}],
+    [["4"], "Scythicas pati pruinas. ", {"0xe3": "Hist. Aug. Hadr. 16.3", "0xfa": "1"}]
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0122.001",
+  "authorCode": "0122",
+  "workCode": "001",
+  "author": "Aulus Postumius Albinus",
+  "title": "Annales",
+  "edition": {
+    "publishedTitle": "Historicorum Romanorum Reliquiae. Vol. 1",
+    "editor": "H. Peter",
+    "publishedYear": 1914,
+    "sourceEdition": "Historicorum Romanorum Reliquiae. Vol. 1, ed. H. Peter, 1914",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["2", "t"], [{"text": "LATINI ANNALES", "scopes": [1]}, " "]],
+    [["2", "1"], "Ea causa sese stultum brutumque faciebat, grossulos ex melle edebat. ", {"0xe3": "Macr. Sat. 3.20.5", "0xfa": "1"}]
+  ]
+}

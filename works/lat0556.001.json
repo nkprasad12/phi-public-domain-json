@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0556.001",
+  "authorCode": "0556",
+  "workCode": "001",
+  "author": "Gaius Licinius Macer",
+  "title": "Annales",
+  "edition": {
+    "publishedTitle": "Historicorum Romanorum Reliquiae. Vol. 1",
+    "editor": "H. Peter",
+    "publishedYear": 1914,
+    "sourceEdition": "Historicorum Romanorum Reliquiae. Vol. 1, ed. H. Peter, 1914",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "ANNALES", "scopes": [1]}, " "]],
+    [["6", "t"], [{"text": "EX LIBRO I", "scopes": [1]}, " "]],
+    [["6", "1"], "Auspicia pulchra et luculenta conmemorat. ", {"0xe3": "Non. 63M", "0xfa": "1"}],
+    [["7", "1"], "Non minimo opere milites quietes uolebant esse. ", {"0xe3": "Prisc. GL 2.243K", "0xfa": "2"}],
+    [["20", "t"], [{"text": "EX LIBRO II", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "2"}],
+    [["20", "1"], "peruersum esse, alii modi postulare Pyrrum in te atque in ceteris fuisse. ", {"0xe3": "Prisc. GL 3.8K", "0xfa": "3"}],
+    [["21", "1"], "Nequaquam sui lauandi reluant arma lue. ", {"0xe3": "Non. 52M", "0xfa": "4"}],
+    [["22", "t"], [{"text": "EX LIBRO XVI", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "4"}],
+    [["22", "1"], "omnium nostrum neglegerit auctoritatem ", {"0xe3": "Prisc. GL 2.525K", "0xfa": "5"}],
+    [["24", "t"], [{"text": "INCERTAE SEDIS RELIQVIAE", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "5"}],
+    [["24", "1"], "Pars magna laeuis clipea portant. ", {"0xe3": "Non. 196M", "0xfa": "6"}],
+    [["25", "1"], "Quo die magi‐", {"0xe3": "Non. 260M", "0xfa": "7"}],
+    [["25", "2"], "stratum obiit, repente celeri gradu per forum se in Capitolium con‐", {"0xe3": "Non. 260M", "0xfa": "7"}],
+    [["25", "3"], "tendit. ", {"0xe3": "Non. 260M", "0xfa": "7"}]
+  ]
+}

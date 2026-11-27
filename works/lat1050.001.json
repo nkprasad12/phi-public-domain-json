@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1050.001",
+  "authorCode": "1050",
+  "workCode": "001",
+  "author": "Lucius Verginius Rufus",
+  "title": "Epigramma",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["1"], "Hic situs est Rufus, pulso qui Vindice quondam ", {"0xe3": "Plin. Ep. 6.10.4"}],
+    [["2"], "imperium adseruit non sibi sed patriae.  ", {"0xe3": "Plin. Ep. 6.10.4"}]
+  ]
+}

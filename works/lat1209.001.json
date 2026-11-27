@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1209.001",
+  "authorCode": "1209",
+  "workCode": "001",
+  "author": "Annianus",
+  "title": "Carmina",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["1", "t"], [{"text": "Carmina Falisca", "scopes": [1]}, " "]],
+    [["1", "1"], "Uva, uva sum et uva Falerna: ", {"0xe3": "Ter. Maur. 1818sq GL 6.379K", "0xfa": "1"}],
+    [["1", "2"], "et ter feror et quater anno. ", {"0xe3": "Ter. Maur. 1818sq GL 6.379K", "0xfa": "1"}],
+    [["2", "1"], "Undae unde colonus Eoae? ", {"0xe3": "Ter. Maur. 1821sq GL 6.379K", "0xfa": "2"}],
+    [["2", "2"], "a flumine venit Oronti. ", {"0xe3": "Ter. Maur. 1821sq GL 6.379K", "0xfa": "2"}],
+    [["3", "1"], "Quando flagella iugas, ita iuga, ", {"0xe3": "Ter. Maur. 2001sqq GL 6.385K", "0xfa": "3"}],
+    [["3", "2"], "vitis et ulmus uti simul eant: ", {"0xe3": "Ter. Maur. 2001sqq GL 6.385K", "0xfa": "3"}],
+    [["3", "3"], "nam nisi sint paribus fruticibus, ", {"0xe3": "Ter. Maur. 2001sqq GL 6.385K", "0xfa": "3"}],
+    [["3", "4"], "umbra necat teneras Amineas.  ", {"0xe3": "Ter. Maur. 2001sqq GL 6.385K", "0xfa": "3"}],
+    [["4", "t"], [{"text": "Versus Anniano attributus", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "3"}],
+    [["4", "1"], "pergat amica Venus modo iocis ", {"0xe3": "Mar. Victor. GL 6.123K", "0xfa": "4"}]
+  ]
+}

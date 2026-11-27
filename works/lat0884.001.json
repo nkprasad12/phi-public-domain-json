@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0884.001",
+  "authorCode": "0884",
+  "workCode": "001",
+  "author": "Gracchus, trag.",
+  "title": "Tragoediae (Gracchus, trag.)",
+  "edition": {
+    "publishedTitle": "Scaenicae Romanorum Poesis Fragmenta. Vol. 1",
+    "editor": "O. Ribbeck",
+    "publishedYear": 1897,
+    "sourceEdition": "Scaenicae Romanorum Poesis Fragmenta. Vol. 1, ed. O. Ribbeck, 1897",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["1t"], [{"text": "ATALANTA", "scopes": [1]}, " "]],
+    [["1"], "O gráta cardo, régium egressum índicans! ", {"0xe3": "Prisc. GL 2.206K", "0xfa": "1"}],
+    [["2t"], [{"text": "PELIADES", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "1"}],
+    [["2"], "Sonat ínpulsu regía cardo. ", {"0xe3": "Non. 202M", "0xfa": "2"}],
+    [["3t"], [{"text": "THYESTES", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "2"}],
+    [["3"], "Mersít sequentis úmidum plantás humum. ", {"0xe3": "Prisc. GL 2.269K", "0xfa": "3"}],
+    [["4t"], [{"text": "EX INCERTA FABVLA", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "3"}],
+    [["4"], "Púrpuram et diadéma  ", {"0xe3": "Gr. inc. dub. nom. GL 5.577K", "0xfa": "4"}]
+  ]
+}

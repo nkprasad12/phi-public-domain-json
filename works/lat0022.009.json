@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0022.009",
+  "authorCode": "0022",
+  "workCode": "009",
+  "author": "M. Porcius Cato (Cato the Elder)",
+  "title": "Carmen De Moribus",
+  "edition": {
+    "publishedTitle": "M. Catonis praeter Librum De Re Rustica Quae Extant",
+    "editor": "H. Jordan",
+    "publishedYear": 1860,
+    "sourceEdition": "M. Catonis praeter Librum De Re Rustica Quae Extant, ed. H. Jordan, 1860",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "CARMEN DE MORIBVS", "scopes": [1]}, " "]],
+    [["1", "1"], "Auaritiam omnia uitia habere putabant. sumptuosus cu‐", {"0xe3": "Non. 465M", "0xfa": "1"}],
+    [["1", "2"], "pidus elegans †uitiosus inritus qui habebatur, is laudabatur.  ", {"0xe3": "Non. 465M", "0xfa": "1"}],
+    [["2", "1"], "Vestiri in foro honeste mos erat, domi quod satis erat. ", {"0xe3": "Gel. N.A. 9.2.5 sqq.", "0xfa": "2"}],
+    [["2", "2"], "equos carius quam coquos emebant. poëticae artis honos non ", {"0xe3": "Gel. N.A. 9.2.5 sqq.", "0xfa": "2"}],
+    [["2", "3"], "erat. siquis in ea re studebat aut sese ad conuiuia adplicabat, ", {"0xe3": "Gel. N.A. 9.2.5 sqq.", "0xfa": "2"}],
+    [["2", "4"], "grassator uocabatur. ", {"0xe3": "Gel. N.A. 9.2.5 sqq.", "0xfa": "2"}],
+    [["3", "1"], "Nam uita humana prope uti ferrum est. si exerceas, con‐", {"0xe3": "Gel. N.A. 9.2.6 sqq.", "0xfa": "3"}],
+    [["3", "2"], "teritur; si non exerceas, tamen rubigo interficit. item homines ", {"0xe3": "Gel. N.A. 9.2.6 sqq.", "0xfa": "3"}],
+    [["3", "3"], "exercendo uidemus conteri; si nihil exerceas, inertia atque tor‐", {"0xe3": "Gel. N.A. 9.2.6 sqq.", "0xfa": "3"}],
+    [["3", "4"], "pedo plus detrimenti facit quam exercitio. ", {"0xe3": "Gel. N.A. 9.2.6 sqq.", "0xfa": "3"}]
+  ]
+}

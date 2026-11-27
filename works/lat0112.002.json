@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0112.002",
+  "authorCode": "0112",
+  "workCode": "002",
+  "author": "Gnaeus Naevius",
+  "title": "alia carmina epica",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "ALIA CARMINA EPICA ET LYRICA", "scopes": [1]}, " "]],
+    [["62", "t"], [{"text": "Satyra", "scopes": [1]}, " "]],
+    [["62", "1"], "quianam Saturnium populum pepulisti? ", {"0xe3": "Festus 257M", "0xfa": "1"}],
+    [["63", "t"], [{"text": "Ex ignoto libro", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "1"}],
+    [["63", "1"], "atque prius pariet lucusta lucam bovem ", {"0xe3": "Var. L. 7.39", "0xfa": "2"}],
+    [["64", "t"], [{"text": "Epitaphium Naevii", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "2"}],
+    [["64", "1"], "Inmortales mortales si foret fas flere, ", {"0xe3": "Gel. N.A. 1.24.2", "0xfa": "3"}],
+    [["64", "2"], "Flerent divae Camenae Naevium poetam. ", {"0xe3": "Gel. N.A. 1.24.2", "0xfa": "3"}],
+    [["64", "3"], "itaque postquam est Orchi traditus thesauro, ", {"0xe3": "Gel. N.A. 1.24.2", "0xfa": "3"}],
+    [["64", "4"], "obliti sunt Romae loquier lingua Latina. ", {"0xe3": "Gel. N.A. 1.24.2", "0xfa": "3"}]
+  ]
+}

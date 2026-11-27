@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0648.001",
+  "authorCode": "0648",
+  "workCode": "001",
+  "author": "Staberius Eros",
+  "title": "Grammatica",
+  "edition": {
+    "publishedTitle": "Grammaticae Romanae Fragmenta",
+    "editor": "G. Funaioli",
+    "publishedYear": 1907,
+    "sourceEdition": "Grammaticae Romanae Fragmenta, ed. G. Funaioli, 1907",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "line"
+  ],
+  "lines": [
+    [["t"], [{"text": "DE PROPORTIONE", "scopes": [1]}, " "]],
+    [["1"], "non esse positiones regulae, a quibus inter‐", {"0xe3": "Prisc. GL 2.385K", "0xfa": "1"}],
+    [["2"], "dum analogia calumniatur. ", {"0xe3": "Prisc. GL 2.385K", "0xfa": "1"}]
+  ]
+}

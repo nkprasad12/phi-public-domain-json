@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0402.001",
+  "authorCode": "0402",
+  "workCode": "001",
+  "author": "Valerius Aedituus",
+  "title": "Epigrammata",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "EPIGRAMMATA", "scopes": [1]}, " "]],
+    [["1", "1"], "Dicere cum conor curam tibi, Pamphila, cordis, ", {"0xe3": "Gel. N.A. 19.9.11", "0xfa": "1"}],
+    [["1", "2"], "quid mi abs te quaeram, verba labris abeunt, ", {"0xe3": "Gel. N.A. 19.9.11", "0xfa": "1"}],
+    [["1", "3"], "per pectus manat subito ⟨subido⟩ mihi sudor: ", {"0xe3": "Gel. N.A. 19.9.11", "0xfa": "1"}],
+    [["1", "4"], "sic tacitus, subidus, dum pudeo, pereo.  ", {"0xe3": "Gel. N.A. 19.9.11", "0xfa": "1"}],
+    [["2", "1"], "Quid faculam praefers, Phileros, quae nil opus nobis? ", {"0xe3": "Gel. N.A. 19.9.12", "0xfa": "2"}],
+    [["2", "2"], "ibimus sic, lucet pectore flamma satis. ", {"0xe3": "Gel. N.A. 19.9.12", "0xfa": "2"}],
+    [["2", "3"], "Istam nam potis est vis saeva extinguere venti ", {"0xe3": "Gel. N.A. 19.9.12", "0xfa": "2"}],
+    [["2", "4"], "aut imber caelo candidus praecipitans; ", {"0xe3": "Gel. N.A. 19.9.12", "0xfa": "2"}],
+    [["2", "5"], "at contra hunc ignem Veneris nisi si Venus ipsa ", {"0xe3": "Gel. N.A. 19.9.12", "0xfa": "2"}],
+    [["2", "6"], "nulla est quae possit vis alia opprimere. ", {"0xe3": "Gel. N.A. 19.9.12", "0xfa": "2"}]
+  ]
+}

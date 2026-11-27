@@ -4293,5 +4293,560 @@
         "line"
       ]
     }
-  ]
+  ],
+  "decode": {
+    "pybycusCommit": "cad1eac757badd67e9dafe43522c94998562c86f",
+    "pybycusDirty": false,
+    "workCount": 396,
+    "totalLines": 128457,
+    "spanLineCount": 36133,
+    "scopeCounts": {
+      "0": 154,
+      "1": 1978,
+      "43": 23184
+    },
+    "fontCounts": {
+      "1": 3545,
+      "3": 1,
+      "7": 21578,
+      "overline": 24
+    },
+    "ambiguousQuoteCount": 6,
+    "contextVsToggleDisagreements": 68,
+    "unbalancedQuoteSites": [
+      {
+        "workId": "phi-json-lat0097.001",
+        "count": 1,
+        "sites": [
+          {
+            "lineId": [
+              "28",
+              "770"
+            ],
+            "reason": "open_while_open"
+          }
+        ]
+      },
+      {
+        "workId": "phi-json-lat1236.001",
+        "count": 62,
+        "sites": [
+          {
+            "lineId": [
+              "154",
+              "12"
+            ],
+            "reason": "open_while_open"
+          },
+          {
+            "lineId": [
+              "154",
+              "22"
+            ],
+            "reason": "open_while_open"
+          },
+          {
+            "lineId": [
+              "154",
+              "26"
+            ],
+            "reason": "close_while_closed"
+          },
+          {
+            "lineId": [
+              "154",
+              "34"
+            ],
+            "reason": "open_while_open"
+          },
+          {
+            "lineId": [
+              "161",
+              "52"
+            ],
+            "reason": "open_while_open"
+          },
+          {
+            "lineId": [
+              "161",
+              "54"
+            ],
+            "reason": "close_while_closed"
+          },
+          {
+            "lineId": [
+              "162",
+              "15"
+            ],
+            "reason": "open_while_open"
+          },
+          {
+            "lineId": [
+              "162",
+              "33"
+            ],
+            "reason": "open_while_open"
+          },
+          {
+            "lineId": [
+              "165",
+              "57"
+            ],
+            "reason": "open_while_open"
+          },
+          {
+            "lineId": [
+              "166",
+              "35"
+            ],
+            "reason": "close_while_closed"
+          },
+          {
+            "lineId": [
+              "177",
+              "31"
+            ],
+            "reason": "open_while_open"
+          },
+          {
+            "lineId": [
+              "182",
+              "36"
+            ],
+            "reason": "open_while_open"
+          },
+          {
+            "lineId": [
+              "217",
+              "54"
+            ],
+            "reason": "close_while_closed"
+          },
+          {
+            "lineId": [
+              "229",
+              "62"
+            ],
+            "reason": "open_while_open"
+          },
+          {
+            "lineId": [
+              "229",
+              "64"
+            ],
+            "reason": "open_while_open"
+          },
+          {
+            "lineId": [
+              "230",
+              "14"
+            ],
+            "reason": "open_while_open"
+          },
+          {
+            "lineId": [
+              "242",
+              "26"
+            ],
+            "reason": "close_while_closed"
+          },
+          {
+            "lineId": [
+              "242",
+              "30"
+            ],
+            "reason": "close_while_closed"
+          },
+          {
+            "lineId": [
+              "242",
+              "34"
+            ],
+            "reason": "open_while_open"
+          },
+          {
+            "lineId": [
+              "261",
+              "7"
+            ],
+            "reason": "open_while_open"
+          },
+          {
+            "lineId": [
+              "270",
+              "38"
+            ],
+            "reason": "open_while_open"
+          },
+          {
+            "lineId": [
+              "273",
+              "63"
+            ],
+            "reason": "open_while_open"
+          },
+          {
+            "lineId": [
+              "277",
+              "52"
+            ],
+            "reason": "close_while_closed"
+          },
+          {
+            "lineId": [
+              "278",
+              "36"
+            ],
+            "reason": "open_while_open"
+          },
+          {
+            "lineId": [
+              "281",
+              "56"
+            ],
+            "reason": "open_while_open"
+          },
+          {
+            "lineId": [
+              "282",
+              "6"
+            ],
+            "reason": "open_while_open"
+          },
+          {
+            "lineId": [
+              "286",
+              "13"
+            ],
+            "reason": "close_while_closed"
+          },
+          {
+            "lineId": [
+              "286",
+              "22"
+            ],
+            "reason": "open_while_open"
+          },
+          {
+            "lineId": [
+              "286",
+              "32"
+            ],
+            "reason": "close_while_closed"
+          },
+          {
+            "lineId": [
+              "297",
+              "47"
+            ],
+            "reason": "open_while_open"
+          },
+          {
+            "lineId": [
+              "298",
+              "7"
+            ],
+            "reason": "open_while_open"
+          },
+          {
+            "lineId": [
+              "298",
+              "32"
+            ],
+            "reason": "close_while_closed"
+          },
+          {
+            "lineId": [
+              "298",
+              "35"
+            ],
+            "reason": "open_while_open"
+          },
+          {
+            "lineId": [
+              "301",
+              "43"
+            ],
+            "reason": "close_while_closed"
+          },
+          {
+            "lineId": [
+              "301",
+              "47"
+            ],
+            "reason": "close_while_closed"
+          },
+          {
+            "lineId": [
+              "301",
+              "51"
+            ],
+            "reason": "close_while_closed"
+          },
+          {
+            "lineId": [
+              "301",
+              "58"
+            ],
+            "reason": "close_while_closed"
+          },
+          {
+            "lineId": [
+              "305",
+              "64"
+            ],
+            "reason": "close_while_closed"
+          },
+          {
+            "lineId": [
+              "305",
+              "66"
+            ],
+            "reason": "open_while_open"
+          },
+          {
+            "lineId": [
+              "306",
+              "2"
+            ],
+            "reason": "close_while_closed"
+          },
+          {
+            "lineId": [
+              "313",
+              "40"
+            ],
+            "reason": "close_while_closed"
+          },
+          {
+            "lineId": [
+              "313",
+              "63"
+            ],
+            "reason": "open_while_open"
+          },
+          {
+            "lineId": [
+              "313",
+              "65"
+            ],
+            "reason": "open_while_open"
+          },
+          {
+            "lineId": [
+              "313",
+              "68"
+            ],
+            "reason": "close_while_closed"
+          },
+          {
+            "lineId": [
+              "314",
+              "18"
+            ],
+            "reason": "open_while_open"
+          },
+          {
+            "lineId": [
+              "318",
+              "12"
+            ],
+            "reason": "open_while_open"
+          },
+          {
+            "lineId": [
+              "321",
+              "28"
+            ],
+            "reason": "open_while_open"
+          },
+          {
+            "lineId": [
+              "322",
+              "18"
+            ],
+            "reason": "open_while_open"
+          },
+          {
+            "lineId": [
+              "322",
+              "26"
+            ],
+            "reason": "open_while_open"
+          },
+          {
+            "lineId": [
+              "333",
+              "42"
+            ],
+            "reason": "open_while_open"
+          },
+          {
+            "lineId": [
+              "334",
+              "56"
+            ],
+            "reason": "open_while_open"
+          },
+          {
+            "lineId": [
+              "340",
+              "17"
+            ],
+            "reason": "close_while_closed"
+          },
+          {
+            "lineId": [
+              "344",
+              "17"
+            ],
+            "reason": "close_while_closed"
+          },
+          {
+            "lineId": [
+              "344",
+              "35"
+            ],
+            "reason": "open_while_open"
+          },
+          {
+            "lineId": [
+              "351",
+              "41"
+            ],
+            "reason": "open_while_open"
+          },
+          {
+            "lineId": [
+              "352",
+              "20"
+            ],
+            "reason": "open_while_open"
+          },
+          {
+            "lineId": [
+              "352",
+              "42"
+            ],
+            "reason": "close_while_closed"
+          },
+          {
+            "lineId": [
+              "355",
+              "41"
+            ],
+            "reason": "close_while_closed"
+          },
+          {
+            "lineId": [
+              "356",
+              "5"
+            ],
+            "reason": "open_while_open"
+          },
+          {
+            "lineId": [
+              "356",
+              "12"
+            ],
+            "reason": "close_while_closed"
+          },
+          {
+            "lineId": [
+              "356",
+              "23"
+            ],
+            "reason": "open_while_open"
+          },
+          {
+            "lineId": [
+              "376",
+              "21"
+            ],
+            "reason": "close_while_closed"
+          }
+        ]
+      },
+      {
+        "workId": "phi-json-lat2349.005",
+        "count": 5,
+        "sites": [
+          {
+            "lineId": [
+              "1",
+              "330",
+              "5"
+            ],
+            "reason": "open_while_open"
+          },
+          {
+            "lineId": [
+              "1",
+              "330",
+              "5"
+            ],
+            "reason": "open_while_open"
+          },
+          {
+            "lineId": [
+              "2",
+              "54",
+              "2"
+            ],
+            "reason": "close_while_closed"
+          },
+          {
+            "lineId": [
+              "2",
+              "196",
+              "5"
+            ],
+            "reason": "open_while_open"
+          },
+          {
+            "lineId": [
+              "10",
+              "73",
+              "3"
+            ],
+            "reason": "open_while_open"
+          }
+        ]
+      }
+    ],
+    "danglingCombiningMarks": [
+      {
+        "workId": "phi-json-lat2349.005",
+        "lineId": [
+          "1",
+          "92",
+          "13"
+        ],
+        "char": "U+0313",
+        "context": "τότ*̓ Ὀδυσσῆος λ"
+      },
+      {
+        "workId": "phi-json-lat2349.005",
+        "lineId": [
+          "2",
+          "632",
+          "6"
+        ],
+        "char": "U+0313",
+        "context": ", quod ’̓Αφρόδιτον v"
+      },
+      {
+        "workId": "phi-json-lat2349.005",
+        "lineId": [
+          "4",
+          "520",
+          "5"
+        ],
+        "char": "U+0313",
+        "context": "[aut] ’̓Αντέρωτα in"
+      }
+    ],
+    "unknownEscapes": 0,
+    "unclosedScopes": 0
+  }
 }

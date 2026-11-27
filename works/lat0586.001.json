@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0586.001",
+  "authorCode": "0586",
+  "workCode": "001",
+  "author": "Mummius",
+  "title": "Atellanae",
+  "edition": {
+    "publishedTitle": "Scaenicae Romanorum Poesis Fragmenta. Vol. 2",
+    "editor": "O. Ribbeck",
+    "publishedYear": 1898,
+    "sourceEdition": "Scaenicae Romanorum Poesis Fragmenta. Vol. 2, ed. O. Ribbeck, 1898",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["t"], [{"text": "EX INCERTIS FABVLIS", "scopes": [1]}, " "]],
+    [["1"], "†riunius ", {"0xe3": "Char. GL 1.145K", "0xfa": "1"}],
+    [["2"], "Ád spectacula ést uidere, in téstu quantum sít caput.  ", {"0xe3": "Char. GL 1.145K", "0xfa": "1"}],
+    [["3"], "nóstri maiorés uelut ", {"0xe3": "Macr. Sat. 1.10.3", "0xfa": "2"}],
+    [["4"], "Bene múlta instituere, óptime hoc: a frígore ", {"0xe3": "Macr. Sat. 1.10.3", "0xfa": "2"}],
+    [["5"], "Fecére summo séptem Saturnália. ", {"0xe3": "Macr. Sat. 1.10.3", "0xfa": "2"}],
+    [["6"], ". . . . . ístaec sum multó sale ", {"0xe3": "Prisc. GL 2.546K", "0xfa": "3"}],
+    [["7"], "Salsúrus ", {"0xe3": "Prisc. GL 2.546K", "0xfa": "3"}]
+  ]
+}

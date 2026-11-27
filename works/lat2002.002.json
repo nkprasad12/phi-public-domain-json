@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat2002.002",
+  "authorCode": "2002",
+  "workCode": "002",
+  "author": "Albinus, poet.",
+  "title": "De Metris",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["t"], [{"text": "DE METRIS", "scopes": [1]}, " "]],
+    [["1"], "†vilem spondeum totum concludere versum ", {"0xe3": "Mar. Victor. GL 6.211K", "0xfa": "1"}],
+    [["2"], "posse fieri iungens sed dactylum apte. ", {"0xe3": "Mar. Victor. GL 6.211K", "0xfa": "1"}]
+  ]
+}

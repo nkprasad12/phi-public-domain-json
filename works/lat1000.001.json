@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1000.001",
+  "authorCode": "1000",
+  "workCode": "001",
+  "author": "Pupius (?)",
+  "title": "Versus Pupio attributi",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["t"], [{"text": "VERSUS PUPIO ATTRIBUTI", "scopes": [1]}, " "]],
+    [["1"], "Flebunt amici et bene noti mortem meam; ", {"0xe3": "Ps.Acro Hor. epist. 1.1.67", "0xfa": "1"}],
+    [["2"], "nam populus in me vivo lacrimavit satis. ", {"0xe3": "Ps.Acro Hor. epist. 1.1.67", "0xfa": "1"}]
+  ]
+}

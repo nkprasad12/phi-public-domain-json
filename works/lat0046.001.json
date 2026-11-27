@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0046.001",
+  "authorCode": "0046",
+  "workCode": "001",
+  "author": "Cornelius Epicadus",
+  "title": "Grammatica",
+  "edition": {
+    "publishedTitle": "Grammaticae Romanae Fragmenta",
+    "editor": "G. Funaioli",
+    "publishedYear": 1907,
+    "sourceEdition": "Grammaticae Romanae Fragmenta, ed. G. Funaioli, 1907",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["1", "t"], [{"text": "DE COGNOMINIBUS", "scopes": [1]}, " "]],
+    [["1", "1"], "Sibyllam ", {"0xe3": "Char. GL 1.110K", "0xfa": "1"}],
+    [["2", "t"], [{"text": "DE METRIS", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "1"}],
+    [["2", "1"], "hexameter versus ", {"0xe3": "Victorinus GL 6.209K", "0xfa": "2"}]
+  ]
+}

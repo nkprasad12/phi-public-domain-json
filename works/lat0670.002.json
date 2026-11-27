@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0670.002",
+  "authorCode": "0670",
+  "workCode": "002",
+  "author": "Quintus Aelius Tubero",
+  "title": "liber ad C. Oppium, fr.",
+  "edition": {
+    "publishedTitle": "Iurisprudentiae Anteiustinianae Reliquiae. Vol. 1",
+    "editor": "P. E. Huschke; E. Seckel; B. Kübler",
+    "publishedYear": 1908,
+    "sourceEdition": "Iurisprudentiae Anteiustinianae Reliquiae. Vol. 1, ed. P. E. Huschke; E. Seckel; B. Kübler, 1908",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["2", "1"], "Si generalis species occecurrerit. ", {"0xe3": "Gel. N.A. 6.9.11", "0xfa": "1"}]
+  ]
+}

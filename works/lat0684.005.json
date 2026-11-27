@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0684.005",
+  "authorCode": "0684",
+  "workCode": "005",
+  "author": "M. Terentius Varro",
+  "title": "Annales",
+  "edition": {
+    "publishedTitle": "Grammatici Latini ex Recensione Henrici Keilii. Vol. 1",
+    "editor": "H. Keil",
+    "publishedYear": 1857,
+    "sourceEdition": "Grammatici Latini ex Recensione Henrici Keilii. Vol. 1, ed. H. Keil, 1857",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "line"
+  ],
+  "lines": [
+    [["t"], [{"text": "ANNALES", "scopes": [1]}, " "]],
+    [["1"], "nummum argenteum flatum primum a Servio ", {"0xe3": "Char. GL 1.105K", "0xfa": "1"}],
+    [["2"], "Tullio dicunt. is IIII scripulis maior fuit quam nunc ⟨est⟩. ", {"0xe3": "Char. GL 1.105K", "0xfa": "1"}]
+  ]
+}

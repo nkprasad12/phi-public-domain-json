@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat9505.001",
+  "authorCode": "9505",
+  "workCode": "001",
+  "author": "Anonymi Comici et Tragici",
+  "title": "Togatae Poetarum Incertorum",
+  "edition": {
+    "publishedTitle": "Scaenicae Romanorum Poesis Fragmenta. Vol. 2",
+    "editor": "O. Ribbeck",
+    "publishedYear": 1898,
+    "sourceEdition": "Scaenicae Romanorum Poesis Fragmenta. Vol. 2, ed. O. Ribbeck, 1898",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["t"], [{"text": "INCERTI NOMINIS RELIQVIAE", "scopes": [1]}, " "]],
+    [["1"], "uictrices ", {"0xe3": "Serv. Dan. A. 11.160", "0xfa": "1"}],
+    [["2"], "Quis⟨nam⟩ íste torquens fáciem planipedís senis?  ", {"0xe3": "Quint. Inst. 5.11.24", "0xfa": "2"}]
+  ]
+}

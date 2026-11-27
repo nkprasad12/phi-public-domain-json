@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0809.001",
+  "authorCode": "0809",
+  "workCode": "001",
+  "author": "Aufidius Bassus",
+  "title": "Historiae",
+  "edition": {
+    "publishedTitle": "Historicorum Romanorum Reliquiae. Vol. 2",
+    "editor": "H. Peter",
+    "publishedYear": 1906,
+    "sourceEdition": "Historicorum Romanorum Reliquiae. Vol. 2, ed. H. Peter, 1906",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "HISTORIAE", "scopes": [1]}, " "]],
+    [["1", "1"], "Cicero paulum remoto uelo ", {"0xe3": "Sen. Suas. 6.18", "0xfa": "1"}],
+    [["1", "2"], "postquam armatos uidit, 'Ego uero consisto' ait, 'accede, ueterane, ", {"0xe3": "Sen. Suas. 6.18", "0xfa": "1"}],
+    [["1", "3"], "et, si hoc saltim potes recte facere, incide ceruicem'. trementi ", {"0xe3": "Sen. Suas. 6.18", "0xfa": "1"}],
+    [["1", "4"], "deinde dubitantique 'Quid, si ad me', inquit, 'primum uenissetis?' ", {"0xe3": "Sen. Suas. 6.18", "0xfa": "1"}],
+    [["2", "1"], "Sic M. Cicero decessit, ", {"0xe3": "Sen. Suas. 6.23", "0xfa": "2"}],
+    [["2", "2"], "uir natus ad rei publicae salutem, quae diu defensa et admini‐", {"0xe3": "Sen. Suas. 6.23", "0xfa": "2"}],
+    [["2", "3"], "strata in senectute demum e manibus eius elabitur, uno ipsius ", {"0xe3": "Sen. Suas. 6.23", "0xfa": "2"}],
+    [["2", "4"], "uitio laesa, quod nihil in salutem eius aliud illi quam si caruis‐", {"0xe3": "Sen. Suas. 6.23", "0xfa": "2"}],
+    [["2", "5"], "set Antonio, placuit. Vixit sexaginta et tres annos ita, ut semper ", {"0xe3": "Sen. Suas. 6.23", "0xfa": "2"}],
+    [["2", "6"], "aut peteret alterum aut inuicem peteretur, nullamque rem rarius ", {"0xe3": "Sen. Suas. 6.23", "0xfa": "2"}],
+    [["2", "7"], "quam diem illum quo nullius interesset ipsum mori, uidit. ", {"0xe3": "Sen. Suas. 6.23", "0xfa": "2"}]
+  ]
+}

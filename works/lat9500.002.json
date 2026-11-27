@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat9500.002",
+  "authorCode": "9500",
+  "workCode": "002",
+  "author": "Anonymi Epici et Lyrici",
+  "title": "Versus sacrorum",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "ALII VERSUS SACRORUM", "scopes": [1]}, " "]],
+    [["1", "1"], "Flamen, sume samentum ", {"0xe3": "Fro. Aur. Caes. 4.4.1", "0xfa": "1"}],
+    [["2", "1"], "Adesto Tiberine, cum tuis undis ", {"0xe3": "Serv. A. 8.72", "0xfa": "2"}]
+  ]
+}

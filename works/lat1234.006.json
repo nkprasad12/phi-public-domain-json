@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1234.006",
+  "authorCode": "1234",
+  "workCode": "006",
+  "author": "Didascaliae et Argum. in Plautum",
+  "title": "Cistellaria",
+  "edition": {
+    "publishedTitle": "Plauti Comoediae. Vol. 1",
+    "editor": "F. Leo",
+    "publishedYear": 1895,
+    "sourceEdition": "Plauti Comoediae. Vol. 1, ed. F. Leo, 1895",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "argument",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "CISTELLARIA", "scopes": [1]}, " "]],
+    [["ar", "t"], [{"text": "ARGVMENTVM", "scopes": [1]}, " "]],
+    [["ar", "1"], [{"text": "C", "fonts": [1]}, "omprimit adulescens Lemnius Sicyoniam, "]],
+    [["ar", "2"], [{"text": "I", "fonts": [1]}, "s redit in patriam, et gnatam generat nuptiis. "]],
+    [["ar", "3"], [{"text": "S", "fonts": [1]}, "icyonia aeque parit puellam. hanc servolus "]],
+    [["ar", "4"], [{"text": "T", "fonts": [1]}, "ollit átque exponit, ét ex insidiis aucupat. "]],
+    [["ar", "5"], [{"text": "E", "fonts": [1]}, "am sublatam meretrix alii detulit. "]],
+    [["ar", "6"], [{"text": "L", "fonts": [1]}, "emno post rediens ducit quam compresserat "]],
+    [["ar", "7"], [{"text": "L", "fonts": [1]}, "emnique natam spondet adulescentulo "]],
+    [["ar", "8"], [{"text": "A", "fonts": [1]}, "more capto illius proiecticiae. "]],
+    [["ar", "9"], [{"text": "R", "fonts": [1]}, "equirens servos reperit quam proiecerat. "]],
+    [["ar", "10"], [{"text": "I", "fonts": [1]}, "taque lege et rite civem cognitam "]],
+    [["ar", "11"], [{"text": "A", "fonts": [1]}, "lcesimarchus, ut erat nactus, possidet. "]]
+  ]
+}

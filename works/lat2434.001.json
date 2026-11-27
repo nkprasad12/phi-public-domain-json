@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat2434.001",
+  "authorCode": "2434",
+  "workCode": "001",
+  "author": "Hilarius Arelatensis",
+  "title": "Carmina",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["1"], "Si vere exurunt ignes, cur vivitis undae? ", {"0xe3": "Greg. Tur. stell. 412.14Kr"}],
+    [["2"], "Si vere extinguunt undae, cur vivitis, ignes? ", {"0xe3": "Greg. Tur. stell. 412.14Kr"}],
+    [["3"], "Lympharum in gremiis inimicos condidit ignes ", {"0xe3": "Greg. Tur. stell. 412.14Kr"}],
+    [["4"], "communisque ortus imperat alta manus. ", {"0xe3": "Greg. Tur. stell. 412.14Kr"}]
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0881.003",
+  "authorCode": "0881",
+  "workCode": "003",
+  "author": "Claudius Caesar Germanicus",
+  "title": "Epigrammata",
+  "edition": {
+    "publishedTitle": "Germanici Caesaris Aratea",
+    "editor": "A. Breysig",
+    "publishedYear": 1899,
+    "sourceEdition": "Germanici Caesaris Aratea, ed. A. Breysig, 1899",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "poem",
+    "verse"
+  ],
+  "lines": [
+    [["1", "t"], [{"text": "AD HECTORIS TVMVLVM", "scopes": [1]}, " "]],
+    [["1", "1"], "Martia progenies, Hector, tellure sub ima "],
+    [["1", "2"], "fas audire tamen si mea uerba tibi, "],
+    [["1", "3"], "respira, quoniam uindex tibi contigit heres, "],
+    [["1", "4"], "qui patriae famam proferat usque tuae. "],
+    [["1", "5"], "Ilios en surgit rursum inclita, gens colit illam "],
+    [["1", "6"], "te Marte inferior, Martis amica tamen. "],
+    [["1", "7"], "Myrmidonas periisse omnes dic, Hector, Achilli, "],
+    [["1", "8"], "Thessaliam et magnis esse sub Aeneadis. "],
+    [["2", "t"], [{"text": "DE PVERO GLACIE PEREMPTO", "scopes": [1]}, " "]],
+    [["2", "1"], "Thrax puer adstricto glacie cum luderet Hebro, "],
+    [["2", "2"], "frigore frenatas pondere rupit aquas "],
+    [["2", "3"], "cumque imae partes fundo raperentur ab imo, "],
+    [["2", "4"], "abscidit a iugulo lubrica testa caput. "],
+    [["2", "5"], "quod mox inuentum mater cum conderet igni, "],
+    [["2", "6"], "'hoc peperi flammis, cetera' dixit 'aquis'. "],
+    [["2", "7"], "me miseram! plus amnis habet solumque reliquit, "],
+    [["2", "8"], "quo nati mater nosceret interitum. "]
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat9505.002",
+  "authorCode": "9505",
+  "workCode": "002",
+  "author": "Anonymi Comici et Tragici",
+  "title": "Atellanae Poetarum Incertorum",
+  "edition": {
+    "publishedTitle": "Scaenicae Romanorum Poesis Fragmenta, Vol. 2",
+    "editor": "O. Ribbeck",
+    "publishedYear": 1898,
+    "sourceEdition": "Scaenicae Romanorum Poesis Fragmenta, Vol. 2, ed. O. Ribbeck, 1898",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["t"], [{"text": "INCERTI NOMINIS RELIQVIAE", "scopes": [1]}, " "]],
+    [["1"], "Hospés, resiste et sóphiam Dossenní lege. ", {"0xe3": "Sen. Ep. 89.6", "0xfa": "1"}],
+    [["2"], "Venít Dorsennus á uilla . . . . . ", {"0xe3": "Suet. Gal. 13", "0xfa": "2"}],
+    [["3"], "Hírcus uetulús capreis náturam ligúrrit.  ", {"0xe3": "Suet. Tib. 45", "0xfa": "3"}],
+    [["4"], "Ὑγίαινε πάτερ, ὑγίαινε μῆτερ . . . ", {"0xe3": "Suet. Nero 39.3", "0xfa": "4"}],
+    [["4a"], "* ", {"0xe3": "Suet. Nero 39.3", "0xfa": "4"}],
+    [["5"], "Orcús uobis dúcit pedés . . . . ", {"0xe3": "Suet. Nero 39.3", "0xfa": "4"}],
+    [["6"], "Si quíd monumenti nácta est qui eum requíreret.— ", {"0xe3": "Festus 375M", "0xfa": "5"}],
+    [["7"], "Est úngulus, quem ei ⟨uí⟩ detraxit ébrio. ", {"0xe3": "Festus 375M", "0xfa": "5"}],
+    [["8"], "casnar  ", {"0xe3": "Var. L. 7.29", "0xfa": "6"}],
+    [["9"], "Mesius ", {"0xe3": "Var. L. 7.96", "0xfa": "7"}],
+    [["10"], "pellicula  ", {"0xe3": "Var. L. 7.84", "0xfa": "8"}]
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0116.001",
+  "authorCode": "0116",
+  "workCode": "001",
+  "author": "Marcus Pacuvius",
+  "title": "Praetextae",
+  "edition": {
+    "publishedTitle": "Scaenicae Romanorum Poesis Fragmenta. Vol. 1",
+    "editor": "O. Ribbeck",
+    "publishedYear": 1897,
+    "sourceEdition": "Scaenicae Romanorum Poesis Fragmenta. Vol. 1, ed. O. Ribbeck, 1897",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["t"], [{"text": "PAVLVS", "scopes": [1]}, " "]],
+    [["1"], "Patér supreme, nóstrae progenií patris ", {"0xe3": "Gel. N.A. 9.14.3", "0xfa": "1"}],
+    [["2-3"], "Núnc te obtestor, célere sancto súbueni censório! ", {"0xe3": "Non. 510M", "0xfa": "2"}],
+    [["4"], "Niuít sagittis, plúmbo et saxis grándinat. ", {"0xe3": "Non. 507M", "0xfa": "3"}],
+    [["5"], "Qua uíx caprigeno géneri gradilis gréssio est.  ", {"0xe3": "Prisc. GL 2.196K", "0xfa": "4"}]
+  ]
+}

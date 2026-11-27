@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1023.001",
+  "authorCode": "1023",
+  "workCode": "001",
+  "author": "Sulpicia, Caleni uxor",
+  "title": "carmen",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["1"], "Si me cadurci restitutis fasciis ", {"0xe3": "Probus Vallae ad Iuv. 6.537"}],
+    [["2"], "nudam Caleno concubantem proferat. ", {"0xe3": "Probus Vallae ad Iuv. 6.537"}]
+  ]
+}

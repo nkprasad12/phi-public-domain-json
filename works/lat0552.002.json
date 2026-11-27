@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0552.002",
+  "authorCode": "0552",
+  "workCode": "002",
+  "author": "Quintus Lutatius Catulus",
+  "title": "Communes Historiae",
+  "edition": {
+    "publishedTitle": "Grammaticae Romanae Fragmenta",
+    "editor": "G. Funaioli",
+    "publishedYear": 1907,
+    "sourceEdition": "Grammaticae Romanae Fragmenta, ed. G. Funaioli, 1907",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["1", "t"], [{"text": "EX COMMUNIBUS HISTORIIS", "scopes": [1]}, " "]],
+    [["1", "1"], "qui deorum curam egerat. ", {"0xe3": "Prob. Verg. G. 3.293", "0xfa": "1"}],
+    [["5", "t"], [{"text": "INCERTAE SEDIS", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "1"}],
+    [["5", "1"], "nox ", {"0xe3": "Var. L. 6.6", "0xfa": "2"}]
+  ]
+}

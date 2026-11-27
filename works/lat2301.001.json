@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat2301.001",
+  "authorCode": "2301",
+  "workCode": "001",
+  "author": "Q. Aurelius Memmius Symmachus",
+  "title": "Carmina",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["1", "1"], "Attica palla tegit socerum, toga picta parentem: ", {"0xe3": "Symm. Ep. 1.1.2"}],
+    [["1", "2"], "praefuit iste sacris, hic dixit iura Quiritis; ", {"0xe3": "Symm. Ep. 1.1.2"}],
+    [["1", "3"], "at mihi castrensem quod mordet fibula vestem, ", {"0xe3": "Symm. Ep. 1.1.2"}],
+    [["1", "4"], "Aurorae in populis regum praetoria rexi. ", {"0xe3": "Symm. Ep. 1.1.2"}],
+    [["1", "5"], "Sed fasces pictura tacet: tu respice fastus. ", {"0xe3": "Symm. Ep. 1.1.2"}],
+    [["2", "1"], "Huc deus Alcides stabulanda armenta coegit ", {"0xe3": "Symm. Ep. 1.1.4", "0xfa": "1"}],
+    [["2", "2"], "eruta Geryonae de lare tergemini. ", {"0xe3": "Symm. Ep. 1.1.4", "0xfa": "1"}],
+    [["2", "3"], "Inde recens aetas corrupta boaulia Baulos ", {"0xe3": "Symm. Ep. 1.1.4", "0xfa": "1"}],
+    [["2", "4"], "nuncupat occulto nominis indicio. ", {"0xe3": "Symm. Ep. 1.1.4", "0xfa": "1"}],
+    [["2", "5"], "Ab divo ad proceres dominos fortuna cucurrit, ", {"0xe3": "Symm. Ep. 1.1.4", "0xfa": "1"}],
+    [["2", "6"], "fama loci obscuros ne pateretur eros. ", {"0xe3": "Symm. Ep. 1.1.4", "0xfa": "1"}],
+    [["2", "7"], "Hanc celebravit opum felix Hortensius aulam, ", {"0xe3": "Symm. Ep. 1.1.4", "0xfa": "1"}],
+    [["2", "8"], "contra Arpinatem qui stetit eloquio.  ", {"0xe3": "Symm. Ep. 1.1.4", "0xfa": "1"}],
+    [["2", "9"], "Hic consul clarum produxit Acindynus aevum ", {"0xe3": "Symm. Ep. 1.1.4", "0xfa": "1"}],
+    [["2", "10"], "quique dedit leges Orfitus Aeneadis. ", {"0xe3": "Symm. Ep. 1.1.4", "0xfa": "1"}],
+    [["2", "11"], "Hos inter iuvenile decus, sed honore senili ", {"0xe3": "Symm. Ep. 1.1.4", "0xfa": "1"}],
+    [["2", "12"], "bis seno celsus, Symmache, fasce cluis. ", {"0xe3": "Symm. Ep. 1.1.4", "0xfa": "1"}],
+    [["2", "13"], "Sed te Baulorum necdum lenta odia quaerunt; ", {"0xe3": "Symm. Ep. 1.1.4", "0xfa": "1"}],
+    [["2", "14"], "cura habeat iuvenem publica pervigilem. ", {"0xe3": "Symm. Ep. 1.1.4", "0xfa": "1"}],
+    [["3", "1"], "Ubi corniger Lyaeus ", {"0xe3": "Symm. Ep. 1.8", "0xfa": "2"}],
+    [["3", "2"], "operit superna Gauri, ", {"0xe3": "Symm. Ep. 1.8", "0xfa": "2"}],
+    [["3", "3"], "Volcanus aestuosis ", {"0xe3": "Symm. Ep. 1.8", "0xfa": "2"}],
+    [["3", "4"], "medium coquit cavernis, ", {"0xe3": "Symm. Ep. 1.8", "0xfa": "2"}],
+    [["3", "5"], "tenet ima pisce multo ", {"0xe3": "Symm. Ep. 1.8", "0xfa": "2"}],
+    [["3", "6"], "Thetis et Baiae sorores. ", {"0xe3": "Symm. Ep. 1.8", "0xfa": "2"}],
+    [["3", "7"], "Calet unda, friget aethra: ", {"0xe3": "Symm. Ep. 1.8", "0xfa": "2"}],
+    [["3", "8"], "simul innatat choreis ", {"0xe3": "Symm. Ep. 1.8", "0xfa": "2"}],
+    [["3", "9"], "Amathusium renidens ", {"0xe3": "Symm. Ep. 1.8", "0xfa": "2"}],
+    [["3", "10"], "salis arbitra et vaporis, ", {"0xe3": "Symm. Ep. 1.8", "0xfa": "2"}],
+    [["3", "11"], "flos siderum Dione. ", {"0xe3": "Symm. Ep. 1.8", "0xfa": "2"}]
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0923.001",
+  "authorCode": "0923",
+  "workCode": "001",
+  "author": "Aemilius Macer",
+  "title": "Carmina",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["1", "t1"], [{"text": "ORNITHOGONIA", "scopes": [1]}, " "]],
+    [["1", "t2"], [{"text": "Liber I", "scopes": [1]}, " "]],
+    [["1", "1"], "et nunc agrestis inter Picumnus habetur. ", {"0xe3": "Non. 518M", "0xfa": "1"}],
+    [["2", "t"], [{"text": "Liber II", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "1"}],
+    [["2", "1"], "cum laude excelleat omni ", {"0xe3": "Diom. GL 1.374K", "0xfa": "2"}],
+    [["3", "t"], [{"text": "Ex incertis libris", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "2"}],
+    [["3", "1"], "Vulcani tosta vapore ", {"0xe3": "Non. 220M", "0xfa": "3"}],
+    [["3", "2"], "cum virgis prosecta ferunt ", {"0xe3": "Non. 220M", "0xfa": "3"}],
+    [["4", "1"], "Cygnus in auspiciis semper laetissimus ales: ", {"0xe3": "Isid. Orig. 12.7.19", "0xfa": "4"}],
+    [["4", "2"], "hunc optant nautae, quia se non mergit in undas. ", {"0xe3": "Isid. Orig. 12.7.19", "0xfa": "4"}],
+    [["5", "1"], "altis ex urbibus ibes  ", {"0xe3": "Char. GL 1.133K", "0xfa": "5"}],
+    [["6", "1"], "auxilium sacrae veniunt cultoribus ibes ", {"0xe3": "Char. GL 1.133K", "0xfa": "6"}],
+    [["7", "t1"], [{"text": "THERIACA", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "6"}],
+    [["7", "t2"], [{"text": "Liber II(?)", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "6"}],
+    [["7", "1"], "longo resonantia sibila collo. ", {"0xe3": "Char. GL 1.81K", "0xfa": "7"}],
+    [["8", "t"], [{"text": "Ex libro incertum utro", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "7"}],
+    [["8", "1"], "–⏑⏑ seu terga exspirant spumantia virus ", {"0xe3": "Isid. Orig. 12.4.24", "0xfa": "8"}],
+    [["8", "2"], "seu tellus fumat qua taeter labitur anguis.  ", {"0xe3": "Isid. Orig. 12.4.24", "0xfa": "8"}],
+    [["10", "1"], "vepre occulta ruis ", {"0xe3": "Gr. inc. dub. nom. GL 5.592K", "0xfa": "9"}],
+    [["11", "t"], [{"text": "DE HERBIS", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "9"}],
+    [["11", "1"], "inter praeteritas numerabitur ocimus herbas ", {"0xe3": "Char. GL 1.72K", "0xfa": "10"}],
+    [["12", "1"], "quales aget intubus herbas ", {"0xe3": "Char. GL 1.100K", "0xfa": "11"}],
+    [["13", "1"], "pallentesque crocos ", {"0xe3": "Gr. inc. dub. nom. GL 5.576K", "0xfa": "12"}],
+    [["14", "t"], [{"text": "INCERTAE SEDIS FRAGMENTA", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "12"}],
+    [["14", "1"], "†illi multa lacus quem circum milia ", {"0xe3": "Sch. Bern. Verg. G. 2.160", "0xfa": "13"}],
+    [["15", "1"], "flumina margine summa  ", {"0xe3": "Char. GL 1.65K", "0xfa": "14"}],
+    [["16", "1"], "saucia naris ", {"0xe3": "Char. GL 1.107K", "0xfa": "15"}],
+    [["17", "1"], "maior ape, crabrone minor ", {"0xe3": "Serv. A. 1.435", "0xfa": "16"}]
+  ]
+}

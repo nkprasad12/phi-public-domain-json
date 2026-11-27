@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0987.001",
+  "authorCode": "0987",
+  "workCode": "001",
+  "author": "Publius Pomponius Secundus",
+  "title": "Tragoediae",
+  "edition": {
+    "publishedTitle": "Scaenicae Romanorum Poesis Fragmenta. Vol. 1",
+    "editor": "O. Ribbeck",
+    "publishedYear": 1897,
+    "sourceEdition": "Scaenicae Romanorum Poesis Fragmenta. Vol. 1, ed. O. Ribbeck, 1897",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["1t"], [{"text": "ATREVS", "scopes": [1]}, " "]],
+    [["1"], "nunc te óbsecro, ", {"0xe3": "Non. 144M", "0xfa": "1"}],
+    [["2"], "Stírpem ut euoluás meorum ⟨mé⟩que notificés mihi.  ", {"0xe3": "Non. 144M", "0xfa": "1"}],
+    [["5t"], [{"text": "EX INCERTIS FABVLIS", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "1"}],
+    [["5"], [{"text": "Chorvs", "scopes": [0], "fonts": [7]}, " Rhoéteis procul á terris "], {"0xe3": "Ter. Maur. 1965sq. GL 6.384K", "0xfa": "2"}],
+    [["5a"], "* ", {"0xe3": "Ter. Maur. 1965sq. GL 6.384K", "0xfa": "2"}],
+    [["6"], "Priamíque aras damnáte pias ", {"0xe3": "Ter. Maur. 1965sq. GL 6.384K", "0xfa": "2"}],
+    [["6a"], "* ", {"0xe3": "Ter. Maur. 1965sq. GL 6.384K", "0xfa": "2"}],
+    [["7"], "Óbrue nos Danaósque simul. ", {"0xe3": "Ter. Maur. 1965sq. GL 6.384K", "0xfa": "2"}],
+    [["8"], [{"text": "Chorvs", "scopes": [0], "fonts": [7]}, " Péndeat ex umerís dulcis chelys "], {"0xe3": "Ter. Maur. 2135sq. GL 6.389K", "0xfa": "3"}],
+    [["9"], "Ét numeros edát uarios, quibus ", {"0xe3": "Ter. Maur. 2135sq. GL 6.389K", "0xfa": "3"}],
+    [["10"], "Ádsonet omne uiréns late nemus, ", {"0xe3": "Ter. Maur. 2135sq. GL 6.389K", "0xfa": "3"}],
+    [["11"], "Ét tortis erráns qui flexibus  ", {"0xe3": "Ter. Maur. 2135sq. GL 6.389K", "0xfa": "3"}],
+    [["12"], "omnes ", {"0xe3": "Char. GL 1.137K", "0xfa": "4"}]
+  ]
+}

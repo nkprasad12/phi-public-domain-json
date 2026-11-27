@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0616.002",
+  "authorCode": "0616",
+  "workCode": "002",
+  "author": "Pompilius",
+  "title": "Tragoedia",
+  "edition": {
+    "publishedTitle": "Scaenicae Romanorum Poesis Fragmenta. Vol. 1",
+    "editor": "O. Ribbeck",
+    "publishedYear": 1897,
+    "sourceEdition": "Scaenicae Romanorum Poesis Fragmenta. Vol. 1, ed. O. Ribbeck, 1897",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["1"], "Heu quá me causa, Fórtuna, infesté premis? ", {"0xe3": "Var. L. 7.93", "0xfa": "1"}]
+  ]
+}

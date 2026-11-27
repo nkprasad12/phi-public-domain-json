@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0836.003",
+  "authorCode": "0836",
+  "workCode": "003",
+  "author": "Aulus Cornelius Celsus",
+  "title": "De Rhetorica",
+  "edition": {
+    "publishedTitle": "Corpus Medicorum Latinorum. Vol. 1",
+    "editor": "F. Marx",
+    "publishedYear": 1915,
+    "sourceEdition": "Corpus Medicorum Latinorum. Vol. 1, ed. F. Marx, 1915",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "RHETORICAE LIBRORVM VII ", "scopes": [1]}]],
+    [["t", "2"], [{"text": "ITEM ARTIVM LIBRORVM ", "scopes": [1]}]],
+    [["t", "3"], [{"text": "XIV—XX QVAE SVPERSVNT", "scopes": [1]}, " "]],
+    [["2", "1"], "Orator simile tantum ueri petit; . . . Non ", {"0xe3": "Quint. Inst. 2.15.32", "0xfa": "1"}],
+    [["2", "2"], "enim bona conscientia, sed uictoria litigantis est praemium. ", {"0xe3": "Quint. Inst. 2.15.32", "0xfa": "1"}]
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0409.001",
+  "authorCode": "0409",
+  "workCode": "001",
+  "author": "Quintus Cornificius",
+  "title": "Carmina, fragmenta",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["1", "t"], [{"text": "LUDICRA", "scopes": [1]}, " "]],
+    [["1", "1"], "deducta mihi voce garrienti ", {"0xe3": "Macr. Sat. 6.4.12", "0xfa": "1"}],
+    [["2", "t"], [{"text": "GLAUCUS EPYLLION", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "1"}],
+    [["2", "1"], "centauros foedare bimembres ", {"0xe3": "Macr. Sat. 6.5.13", "0xfa": "2"}],
+    [["3", "t"], [{"text": "INCERTAE SEDIS", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "2"}],
+    [["3", "1"], "ut folia, quae frugibus arboreis tegmina gignuntur. ", {"0xe3": "Serv. Dan. G. 1.55", "0xfa": "3"}]
+  ]
+}

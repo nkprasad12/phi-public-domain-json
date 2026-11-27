@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0534.001",
+  "authorCode": "0534",
+  "workCode": "001",
+  "author": "Iuventius, comoed.",
+  "title": "Palliatae (Iuventius, comoed.)",
+  "edition": {
+    "publishedTitle": "Scaenicae Romanorum Poesis Fragmenta. Vol. 2",
+    "editor": "O. Ribbeck",
+    "publishedYear": 1898,
+    "sourceEdition": "Scaenicae Romanorum Poesis Fragmenta. Vol. 2, ed. O. Ribbeck, 1898",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["1t"], [{"text": "ANAGNORIZOMENE", "scopes": [1]}, " "]],
+    [["1"], "Quód potes, sile céla occulta tége tace mussá mane.  ", {"0xe3": "Fest. 298M", "0xfa": "1"}],
+    [["2t"], [{"text": "EX INCERTIS FABVLIS", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "1"}],
+    [["2"], "gaúdia ", {"0xe3": "Var. L. 6.50", "0xfa": "2"}],
+    [["3"], "Sua si ómnes homines cónferant unum ín locum, ", {"0xe3": "Var. L. 6.50", "0xfa": "2"}],
+    [["4"], "Tamén mea exsuperét laetitia. ", {"0xe3": "Var. L. 6.50", "0xfa": "2"}],
+    [["5"], "pállium ", {"0xe3": "Gel. N.A. 18.12.2", "0xfa": "3"}],
+    [["6"], "Non fácio flocci ut spléndeat. ", {"0xe3": "Gel. N.A. 18.12.2", "0xfa": "3"}],
+    [["7"], ". . . caput ei téstatim diffrégero. ", {"0xe3": "Char. GL 1.221K", "0xfa": "4"}],
+    [["8"], "†ita tradedeq. in re neq. in ", {"0xe3": "Var. L. 7.104", "0xfa": "5"}],
+    [["9"], "Iudícium Aesopi néc theatri tríttiles  ", {"0xe3": "Var. L. 7.104", "0xfa": "5"}],
+    [["10"], "scrupipeda  ", {"0xe3": "Var. L. 7.65", "0xfa": "6"}]
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0959.011",
+  "authorCode": "0959",
+  "workCode": "011",
+  "author": "Publius Ovidius Naso",
+  "title": "Medea",
+  "edition": {
+    "publishedTitle": "Scaenicae Romanorum Poesis Fragmenta. Vol. 1",
+    "editor": "O. Ribbeck",
+    "publishedYear": 1897,
+    "sourceEdition": "Scaenicae Romanorum Poesis Fragmenta. Vol. 1, ed. O. Ribbeck, 1897",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["t"], [{"text": "MEDEA", "scopes": [1]}, " "]],
+    [["1"], [{"text": "MEDEA", "scopes": [0]}, " Seruáre potui: pérdere an possím, rogas? "], {"0xe3": "Quint. Inst. 8.5.6", "0xfa": "1"}],
+    [["2"], "Feror húc illuc, uae, pléna deo. ", {"0xe3": "Sen. Suas. 3.7", "0xfa": "2"}]
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0502.001",
+  "authorCode": "0502",
+  "workCode": "001",
+  "author": "Aulus Cremutius Cordus",
+  "title": "Annales",
+  "edition": {
+    "publishedTitle": "Historicorum Romanorum Reliquiae. Vol. 2",
+    "editor": "H. Peter",
+    "publishedYear": 1906,
+    "sourceEdition": "Historicorum Romanorum Reliquiae. Vol. 2, ed. H. Peter, 1906",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "ANNALES", "scopes": [1]}, " "]],
+    [["1", "1"], "Quibus uisis laetus Antonius, cum peractam pro‐", {"0xe3": "Sen. Suas. 6.19", "0xfa": "1"}],
+    [["1", "2"], "scriptionem suam dixisset esse, quippe non satiatus modo caeden‐", {"0xe3": "Sen. Suas. 6.19", "0xfa": "1"}],
+    [["1", "3"], "dis ciuibus, sed differtus quoque, super rostra exponit. itaque quo ", {"0xe3": "Sen. Suas. 6.19", "0xfa": "1"}],
+    [["1", "4"], "saepius ille ingenti circumfusus turba processerat, quae paulo ", {"0xe3": "Sen. Suas. 6.19", "0xfa": "1"}],
+    [["1", "5"], "ante †coluerat piis contionibus, quibus multorum capita seruauerat, ", {"0xe3": "Sen. Suas. 6.19", "0xfa": "1"}],
+    [["1", "6"], "⟨eo⟩ tum per artus sublatus aliter ac solitus erat a ciuibus suis ", {"0xe3": "Sen. Suas. 6.19", "0xfa": "1"}],
+    [["1", "7"], "conspectus est, praependenti capillo orique eius inspersa sanie, ", {"0xe3": "Sen. Suas. 6.19", "0xfa": "1"}],
+    [["1", "8"], "breui ante princeps senatus Romanique nominis titulus, tum pre‐", {"0xe3": "Sen. Suas. 6.19", "0xfa": "1"}],
+    [["1", "9"], "tium interfectoris sui. praecipue tamen soluit pectora omnium in ", {"0xe3": "Sen. Suas. 6.19", "0xfa": "1"}],
+    [["1", "10"], "lacrimas gemitusque uisa ad caput eius deligata manus dextera, ", {"0xe3": "Sen. Suas. 6.19", "0xfa": "1"}],
+    [["1", "11"], "diuinae eloquentiae ministra, ceterorumque caedes priuatos luctus ", {"0xe3": "Sen. Suas. 6.19", "0xfa": "1"}],
+    [["1", "12"], "excitauerunt, illa una communem. ", {"0xe3": "Sen. Suas. 6.19", "0xfa": "1"}],
+    [["2", "1"], "Proprias enim simultates deponendas interdum ", {"0xe3": "Sen. Suas. 6.23", "0xfa": "2"}],
+    [["2", "2"], "putabat, publicas numquam ui decernendas: ciuis non solum magni‐", {"0xe3": "Sen. Suas. 6.23", "0xfa": "2"}],
+    [["2", "3"], "tudine uirtutum sed multitudine quoque conspiciendus. ", {"0xe3": "Sen. Suas. 6.23", "0xfa": "2"}]
+  ]
+}

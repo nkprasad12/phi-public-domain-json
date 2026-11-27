@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0103.001",
+  "authorCode": "0103",
+  "workCode": "001",
+  "author": "Gnaeus Marcius vates",
+  "title": "praecepta",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "PRAECEPTA", "scopes": [1]}, " "]],
+    [["1", "1"], "postremus dicas, primus taceas. ", {"0xe3": "Isid. Orig. 6.8.12", "0xfa": "1"}],
+    [["2", "1"], "Ne ningulus mederi queat . . . ", {"0xe3": "Paul. Fest. 176M", "0xfa": "2"}],
+    [["3", "1"], "quamvis noventium duonum negumate ", {"0xe3": "Festus 165M", "0xfa": "3"}]
+  ]
+}

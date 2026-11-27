@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1234.013",
+  "authorCode": "1234",
+  "workCode": "013",
+  "author": "Didascaliae et Argum. in Plautum",
+  "title": "Persa",
+  "edition": {
+    "publishedTitle": "Plauti Comoediae. Vol. 2",
+    "editor": "F. Leo",
+    "publishedYear": 1896,
+    "sourceEdition": "Plauti Comoediae. Vol. 2, ed. F. Leo, 1896",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "argument",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "PERSA", "scopes": [1]}, " "]],
+    [["ar1", "t"], [{"text": "ARGVMENTVM", "scopes": [1]}, " "]],
+    [["ar1", "1"], [{"text": "P", "fonts": [1]}, "rofecto domino suos amores Toxilus "]],
+    [["ar1", "2"], [{"text": "E", "fonts": [1]}, "mit atque curat, leno ut emittat manu; "]],
+    [["ar1", "3"], [{"text": "R", "fonts": [1]}, "aptamque ut emeret de praedone virginem "]],
+    [["ar1", "4"], [{"text": "S", "fonts": [1]}, "ubornáta suadet sui parasiti filia, "]],
+    [["ar1", "5"], [{"text": "A", "fonts": [1]}, "tque íta intricatum ludit potans Dordalum. "]],
+    [["ar2", "1"], "tur * ṛuu "],
+    [["ar2", "2"], "umn * mm "],
+    [["ar2", "3"], "mat * ṛc̣e "],
+    [["ar2", "4"], "m * eru * ọ "],
+    [["ar2", "5"], "finc̣unṭ "],
+    [["ar2", "6"], "ant[ụ]eṛec̣ * dum "],
+    [["ar2", "7"], "* ru "],
+    [["ar2", "8"], "tạ * rsi "],
+    [["ar2", "9"], "ḍe [ụị]rgi "],
+    [["ar2", "10"], "c̣am ueṇ "],
+    [["ar2", "11"], "etiọ[ṭ]ạru "],
+    [["ar2", "12"], "ụạ[ṇ]faci "],
+    [["ar2", "13"], "ạre·pitẹ "],
+    [["ar2", "14"], "tuẹ·eno "]
+  ]
+}

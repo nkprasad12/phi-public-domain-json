@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0418.001",
+  "authorCode": "0418",
+  "workCode": "001",
+  "author": "Titus Quinctius Atta",
+  "title": "Epigramma",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["t"], [{"text": "Epigrammata", "scopes": [1]}, " "]],
+    [["1"], "praeterea fusus resoluta crine capillus. ", {"0xe3": "Non. 202M", "0xfa": "1"}]
+  ]
+}

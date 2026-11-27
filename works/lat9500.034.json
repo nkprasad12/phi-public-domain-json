@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat9500.034",
+  "authorCode": "9500",
+  "workCode": "034",
+  "author": "Anonymi Epici et Lyrici",
+  "title": "De Metris",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["t"], [{"text": "DE METRIS", "scopes": [1]}, " "]],
+    [["1"], "Acephalus primus quorum hic quem dicimus ipse est, ", {"0xe3": "Spec. Hexam. Her. GL 6.636K", "0xfa": "1"}],
+    [["2"], "nam prior est tribrachys ", {"0xe3": "Spec. Hexam. Her. GL 6.636K", "0xfa": "1"}]
+  ]
+}

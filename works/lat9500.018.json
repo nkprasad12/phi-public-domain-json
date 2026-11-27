@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat9500.018",
+  "authorCode": "9500",
+  "workCode": "018",
+  "author": "Anonymi Epici et Lyrici",
+  "title": "Epigrammata et populares versus in Augustum",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "EPIGRAMMATA ET POPULARES VERSUS IN ", "scopes": [1]}]],
+    [["t", "2"], [{"text": "AUGUSTUM", "scopes": [1]}, " "]],
+    [["1", "1"], "Cum primum istorum conduxit mensa choragum ", {"0xe3": "Suet. Aug. 70.1", "0xfa": "1"}],
+    [["1", "2"], "sexque deos vidit Mallia sexque deas, ", {"0xe3": "Suet. Aug. 70.1", "0xfa": "1"}],
+    [["1", "3"], "impia dum Phoebi Caesar mendacia ludit, ", {"0xe3": "Suet. Aug. 70.1", "0xfa": "1"}],
+    [["1", "4"], "dum nova divorum cenat adulteria: ", {"0xe3": "Suet. Aug. 70.1", "0xfa": "1"}],
+    [["1", "5"], "Omnia se a terris tunc numina declinarunt, ", {"0xe3": "Suet. Aug. 70.1", "0xfa": "1"}],
+    [["1", "6"], "fugit et auratos Iuppiter ipse thronos.  ", {"0xe3": "Suet. Aug. 70.1", "0xfa": "1"}],
+    [["2", "1"], "Pater argentarius, ego Corinthiarius ", {"0xe3": "Suet. Aug. 70.2", "0xfa": "2"}],
+    [["3", "1"], "Postquam bis classe victus naves perdidit, ", {"0xe3": "Suet. Aug. 70.2", "0xfa": "3"}],
+    [["3", "2"], "aliquando ut vincat, ludit assidue aleam. ", {"0xe3": "Suet. Aug. 70.2", "0xfa": "3"}]
+  ]
+}

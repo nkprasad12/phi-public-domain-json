@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0546.001",
+  "authorCode": "0546",
+  "workCode": "001",
+  "author": "Gaius Licinius Mucianus",
+  "title": "Historiae",
+  "edition": {
+    "publishedTitle": "Historicorum Romanorum Reliquiae. Vol. 2",
+    "editor": "H. Peter",
+    "publishedYear": 1906,
+    "sourceEdition": "Historicorum Romanorum Reliquiae. Vol. 2, ed. H. Peter, 1906",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["29", "1"], "Cyzicena maiora Lucrinis, dulciora Brittannicis, suauiora ", {"0xe3": "Plin. Nat. 32.62"}],
+    [["29", "2"], "Medullis, acriora Ephesis, pleniora Iliciensibus, sicciora Cory‐", {"0xe3": "Plin. Nat. 32.62"}],
+    [["29", "3"], "phantenis, teneriora Histricis, candidiora Cerceiensibus. sed his ", {"0xe3": "Plin. Nat. 32.62"}],
+    [["29", "4"], "neque dulciora neque teneriora ulla esse conpertum est. ", {"0xe3": "Plin. Nat. 32.62"}]
+  ]
+}

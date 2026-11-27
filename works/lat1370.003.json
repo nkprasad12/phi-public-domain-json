@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1370.003",
+  "authorCode": "1370",
+  "workCode": "003",
+  "author": "Quintus Terentius Scaurus",
+  "title": "fr. in codice Parisino 7520",
+  "edition": {
+    "publishedTitle": "Grammatici Latini ex Recensione Henrici Keilii. Vol. 7",
+    "editor": "H. Keil",
+    "publishedYear": 1880,
+    "sourceEdition": "Grammatici Latini ex Recensione Henrici Keilii. Vol. 7, ed. H. Keil, 1880",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "page",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "Fragmentum in codice Parisino 7520 servatum", "scopes": [1]}, " "]],
+    [["34", "5"], "Praepositiones locorum quattuor vulgo servantur, ex in ad ab. duae "],
+    [["34", "6"], "primae quo itur et unde exitur significant, ut in arcem ⟨et⟩ ex arce, duae "],
+    [["34", "7"], "sequentes quo aditur et unde abitur, ut ad simulacrum et ab simulacro. "],
+    [["34", "8"], "antiqui in duabus praepositionibus ex et ab sequentes demebant litteras, si "],
+    [["34", "9"], "proximum verbum semivocalem primam aut mutam habiturum erat, ut e "],
+    [["34", "10"], "Gallia, e locis, quoniam ex minus levem conpositionem facit. hoc consue‐"],
+    [["34", "11"], "tudo non servat: dicit enim ex Gallia. illud servamus, si vocales sequun‐"],
+    [["34", "12"], "tur, ut praeponamus ex, ⟨ex⟩ Eryco, ex Olympo. si sequitur i aut u, habe‐"],
+    [["34", "13"], "tur ratio duplex antiquorum. nam si vocalis aliqua iungeretur, demebant "],
+    [["34", "14"], "x, e Vaticano, e Iudaea: hoc consuetudo non servat. si per se essent "],
+    [["34", "15"], "sine aliqua vocali, x adiciebant, ut ex Illirico, ex Vmbria: item si h prae‐"],
+    [["34", "16"], "poneretur, ex Himetto. hoc servamus †et quid infra est. in quibus con‐"],
+    [["34", "17"], "sonantes primae sunt, detrahimus b, ut a Capua, a Dertona. in quibus "],
+    [["34", "18"], "vocales sequuntur, ab praeponimus, ut ab Ericinis, ab Atheniensibus. si i "],
+    [["34", "19"], "aut u sequuntur, item ut supra, duo servantur modi. si per se sunt "],
+    [["34", "20"], "* * * ut ab Illirico, ab Vrbiano; si secum alteram vocalem ⟨habent, b⟩ amittunt, "],
+    [["34", "21"], "ut a Venusia, a ianitore.  "],
+    [["35", "1"], "Est enim nunc genus dilatandi verba, quae io litteris finiuntur, de "],
+    [["35", "2"], "quo et Aufusti grammatici liber est ad Asinium Pollionem, rectius dici "],
+    [["35", "3"], "veniebam audiebam salliebam leniebam molliebam, quam venibam audibam "],
+    [["35", "4"], "sallibam lenibam mollibam, tamquam venio prima correpta veniebam, rur‐"],
+    [["35", "5"], "sus veneo prima producta venibam, non veniebam, audio audiebam, audeo "],
+    [["35", "6"], "audebam.  "]
+  ]
+}

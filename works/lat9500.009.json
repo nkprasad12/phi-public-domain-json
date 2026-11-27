@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat9500.009",
+  "authorCode": "9500",
+  "workCode": "009",
+  "author": "Anonymi Epici et Lyrici",
+  "title": "versiculi populares et pueriles",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricoru W. Morel, 1927). 1927",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricoru W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "VERSICULI POPULARES ET PUERILES", "scopes": [1]}, " "]],
+    [["1", "1"], "Nil cum fidibus graculo est, nihil cum amaracino sui. ", {"0xe3": "Gel. N.A. pr.19", "0xfa": "1"}],
+    [["2", "1"], "Ibi pastores ludos faciunt coriis Consualia. ", {"0xe3": "Var. V.P.R. 23.3 (Non. 21M)", "0xfa": "2"}],
+    [["3", "1"], "rex erit qui recte faciet; qui non faciet, non erit. ", {"0xe3": "Porph. in Hor. S. 1.1.62", "0xfa": "3"}],
+    [["4", "1"], "habeat scabiem quisquis ad me venerit novissimus. ", {"0xe3": "Porph. in Hor. Art. 417", "0xfa": "4"}],
+    [["5", "1"], "malum consilium consultori pessimum est ", {"0xe3": "Gel. N.A. 4.5.5", "0xfa": "5"}]
+  ]
+}

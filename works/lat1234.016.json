@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1234.016",
+  "authorCode": "1234",
+  "workCode": "016",
+  "author": "Didascaliae et Argum. in Plautum",
+  "title": "Rudens",
+  "edition": {
+    "publishedTitle": "Plauti Comoediae. Vol. 2",
+    "editor": "F. Leo",
+    "publishedYear": 1896,
+    "sourceEdition": "Plauti Comoediae. Vol. 2, ed. F. Leo, 1896",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "argument",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "RVDENS", "scopes": [1]}, " "]],
+    [["ar", "t"], [{"text": "ARGVMENTVM", "scopes": [1]}, " "]],
+    [["ar", "1"], [{"text": "R", "fonts": [1]}, "eti piscator de mari extráxit vidulum, "]],
+    [["ar", "2"], [{"text": "V", "fonts": [1]}, "bi erant erilis filiae crepundia, "]],
+    [["ar", "3"], [{"text": "D", "fonts": [1]}, "ominum ad lenonem quae subrepta venerat. "]],
+    [["ar", "4"], [{"text": "E", "fonts": [1]}, "a in clientelam suipte inprudens patris "]],
+    [["ar", "5"], [{"text": "N", "fonts": [1]}, "aufragio eiecta devenit: cognoscitur "]],
+    [["ar", "6"], [{"text": "S", "fonts": [1]}, "uoque amico Plesidippo iungitur. "]]
+  ]
+}

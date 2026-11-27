@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1234.008",
+  "authorCode": "1234",
+  "workCode": "008",
+  "author": "Didascaliae et Argum. in Plautum",
+  "title": "Epidicus",
+  "edition": {
+    "publishedTitle": "Plauti Comoediae. Vol. 1",
+    "editor": "F. Leo",
+    "publishedYear": 1895,
+    "sourceEdition": "Plauti Comoediae. Vol. 1, ed. F. Leo, 1895",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "argument",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "EPIDICVS", "scopes": [1]}, " "]],
+    [["ar", "t"], [{"text": "ARGVMENTVM", "scopes": [1]}, " "]],
+    [["ar", "1"], [{"text": "E", "fonts": [1]}, "mit fidicinam, filiam credens, senex "]],
+    [["ar", "2"], [{"text": "P", "fonts": [1]}, "ersuasu servi, atque conductam† "]],
+    [["ar", "3"], [{"text": "I", "fonts": [1]}, "terum pro amica ei subiecit filii. "]],
+    [["ar", "4"], [{"text": "D", "fonts": [1]}, "at erili argentum. eo sororem destinat "]],
+    [["ar", "5"], [{"text": "I", "fonts": [1]}, "mprudens iuvenis. compressae ac militis "]],
+    [["ar", "6"], [{"text": "C", "fonts": [1]}, "ognoscit opera sibi senex os sublitum "]],
+    [["ar", "7"], ["(", {"text": "V", "fonts": [1]}, "t ille amicam, haéc quaerebat filiam), "]],
+    [["ar", "8"], [{"text": "S", "fonts": [1]}, "ed invénta gnata servolum emittit manu. "]]
+  ]
+}

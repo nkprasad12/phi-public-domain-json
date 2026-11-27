@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0628.001",
+  "authorCode": "0628",
+  "workCode": "001",
+  "author": "Publius Rutilius Rufus",
+  "title": "De Vita Sua",
+  "edition": {
+    "publishedTitle": "Historicorum Romanorum Reliquiae. Vol. 1",
+    "editor": "H. Peter",
+    "publishedYear": 1914,
+    "sourceEdition": "Historicorum Romanorum Reliquiae. Vol. 1, ed. H. Peter, 1914",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "DE VITA SVA", "scopes": [1]}, " "]],
+    [["7", "t"], [{"text": "EX LIBRO I", "scopes": [1]}, " "]],
+    [["7", "1"], "Pompeius elaborauit, uti populum Romanum nosset eumque artifi‐", {"0xe3": "Char. GL 1.195K", "0xfa": "1"}],
+    [["7", "2"], "ciose salutaret. ", {"0xe3": "Char. GL 1.195K", "0xfa": "1"}],
+    [["8", "t"], [{"text": "EX LIBRO II", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "1"}],
+    [["8", "1"], "animo . . . constante ", {"0xe3": "Char. GL 1.125K", "0xfa": "2"}],
+    [["9", "t"], [{"text": "EX LIBRO III", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "2"}],
+    [["9", "1"], "Pro Lucio familiare ueniebam. ", {"0xe3": "Char. GL 1.130K", "0xfa": "3"}],
+    [["10", "t"], [{"text": "EX LIBRO IV", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "3"}],
+    [["10", "1"], "uectigalium ", {"0xe3": "Char. GL 1.146K", "0xfa": "4"}],
+    [["11", "t"], [{"text": "EX LIBRO V", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "4"}],
+    [["11", "1"], "ex orbi terrarum ", {"0xe3": "Char. GL 1.139K", "0xfa": "5"}],
+    [["12", "1"], ". . . ⟨aedile⟩ . . . ", {"0xe3": "Char. GL 1.120K", "0xfa": "6"}],
+    [["13", "t"], [{"text": "INCERTAE SEDIS RELIQVIAE", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "6"}],
+    [["13", "1"], "Primum . . . contra consuetudinem ", {"0xe3": "Isid. Orig. 20.11.4", "0xfa": "7"}],
+    [["13", "2"], "imperatorum ipse pro lectis lecticis utebatur. ", {"0xe3": "Isid. Orig. 20.11.4", "0xfa": "7"}],
+    [["14", "1"], "quod si me inuitum abire siuissent . . . ", {"0xe3": "Diom. GL 1.374K", "0xfa": "8"}],
+    [["15", "1"], "uni una ostentata est. ", {"0xe3": "Diom. GL 1.376K", "0xfa": "9"}]
+  ]
+}

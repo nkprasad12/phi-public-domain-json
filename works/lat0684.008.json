@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0684.008",
+  "authorCode": "0684",
+  "workCode": "008",
+  "author": "M. Terentius Varro",
+  "title": "Res Urbanae",
+  "edition": {
+    "publishedTitle": "Historicorum Romanorum Reliquiae. Vol. 2",
+    "editor": "H. Peter",
+    "publishedYear": 1906,
+    "sourceEdition": "Historicorum Romanorum Reliquiae. Vol. 2, ed. H. Peter, 1906",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "line"
+  ],
+  "lines": [
+    [["t"], [{"text": "RES VRBANAE", "scopes": [1]}, " "]],
+    [["1"], "Spartaco innocente coniecto ad gl⟨adiatori⟩um. ", {"0xe3": "Char. GL 1.133K", "0xfa": "1"}]
+  ]
+}

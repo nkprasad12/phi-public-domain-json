@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0496.001",
+  "authorCode": "0496",
+  "workCode": "001",
+  "author": "Commentarius Anquisit. Sergii",
+  "title": "Comment. Anquisit. Sergii",
+  "edition": {
+    "publishedTitle": "M. Terenti Varronis De Linguae Latinae Quae Supersunt",
+    "editor": "G. Goetz; F. Schoell",
+    "publishedYear": 1910,
+    "sourceEdition": "M. Terenti Varronis De Linguae Latinae Quae Supersunt, ed. G. Goetz; F. Schoell, 1910",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "Commentarius Anquisitionis M'. Sergii M'. f. Quaestoris", "scopes": [1]}, " "]],
+    [["1", "1"], "auspicio †orande sed in templo auspiciis. ", {"0xe3": "Var. L. 6.91", "0xfa": "1"}],
+    [["1", "2"], "dum aut ad praetorem aut ad consulem mittas auspicium petitum, ", {"0xe3": "Var. L. 6.91", "0xfa": "1"}],
+    [["1", "3"], "†commeatum praetores vocet ad te, et eum de muris vocet praeco; ", {"0xe3": "Var. L. 6.91", "0xfa": "1"}],
+    [["1", "4"], "id imperare ⟨o⟩portet. cornic⟨in⟩em ad privati ianuam et in arcem ", {"0xe3": "Var. L. 6.91", "0xfa": "1"}],
+    [["1", "5"], "mittas, ubi can[n]at. collegam roges ut comitia edicat de rostris et ", {"0xe3": "Var. L. 6.91", "0xfa": "1"}],
+    [["1", "6"], "argentarii tabe⟨r⟩nas occludant. patres censeant exqu⟨a⟩eras et adesse ", {"0xe3": "Var. L. 6.91", "0xfa": "1"}],
+    [["1", "7"], "iubeas; magistratus censea⟨n⟩t ex⟨qua⟩era⟨s⟩, consules praetores tri‐", {"0xe3": "Var. L. 6.91", "0xfa": "1"}],
+    [["1", "8"], "bunosque plebis collegasque ⟨t⟩uos [et] in templo adesse iubeas ", {"0xe3": "Var. L. 6.91", "0xfa": "1"}],
+    [["1", "9"], "[h]om[i]nes; ac cum mittas, contionem a⟨d⟩voces. ", {"0xe3": "Var. L. 6.91", "0xfa": "1"}],
+    [["2", "1"], "item quod attingat qui de censoribus classicum ad ", {"0xe3": "Var. L. 6.92", "0xfa": "2"}],
+    [["2", "2"], "comitia centuriata redemptum habent, uti curent eo die quo die co‐", {"0xe3": "Var. L. 6.92", "0xfa": "2"}],
+    [["2", "3"], "mitia erunt, in arce classicus ca[n]nat[um] circumque muros et ante ", {"0xe3": "Var. L. 6.92", "0xfa": "2"}],
+    [["2", "4"], "privati huiusce T. Quinti Trogi scelerosi [h]ostium canat, et ut in ", {"0xe3": "Var. L. 6.92", "0xfa": "2"}],
+    [["2", "5"], "campo cum primo luci adsi[t]et. ", {"0xe3": "Var. L. 6.92", "0xfa": "2"}]
+  ]
+}

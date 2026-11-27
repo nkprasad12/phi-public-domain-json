@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1234.017",
+  "authorCode": "1234",
+  "workCode": "017",
+  "author": "Didascaliae et Argum. in Plautum",
+  "title": "Stichus",
+  "edition": {
+    "publishedTitle": "Plauti Comoediae. Vol. 2",
+    "editor": "F. Leo",
+    "publishedYear": 1896,
+    "sourceEdition": "Plauti Comoediae. Vol. 2, ed. F. Leo, 1896",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "argument",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "STICHVS", "scopes": [1]}, " "]],
+    [["di", "1"], "* * * "],
+    [["di", "2"], "GRAECA ADELPHOE MENANDRV "],
+    [["di", "3"], "ACTA LVDIS PLEBEIS "],
+    [["di", "4"], "CN. BAEBIO C. TERENTIO AED. PL. "],
+    [["di", "5"], "* * * "],
+    [["di", "6"], "T. PVBLILIVS PELLIO "],
+    [["di", "7"], "* * * "],
+    [["di", "8"], "MARCIPOR OPPII "],
+    [["di", "9"], "TIBIIS SARRANIS TOTAM "],
+    [["di", "10"], "* * * "],
+    [["di", "11"], "C. SVLPICIO C. AVRELIO COS. "],
+    [["ar1", "t"], [{"text": "ARGVMENTVM I", "scopes": [1]}, " "]],
+    [["ar1", "1"], "DVAS SORORES ⟨simul in matrimonium⟩ "],
+    [["ar1", "2"], "DVO F⟨ratres ducunt. post re confracta duo⟩ "],
+    [["ar1", "3"], "REM QṾẠẸR⟨unt peregre, qui paupertatem levent.⟩ "],
+    [["ar1", "4"], "⟨ibi ab⟩Ṣ⟨unt peregrinantes per triennium.⟩ "],
+    [["ar1", "5"], "SOROR⟨es nolunt prodere absentes viros.⟩ "],
+    [["ar1", "6"], "P̣A⟨ter castigat propter eam rem filias;⟩ "],
+    [["ar1", "7"], "⟨sed ei persuadent, aliis ne se conlocet.⟩ "],
+    [["ar1", "8"], "R⟨eveniunt opibus aucti ad uxores viri;⟩ "],
+    [["ar1", "9"], "F̣AC⟨ete reduces ludunt. potant servuli.⟩ "],
+    [["ar2", "t"], [{"text": "ARGVMENTVM II", "scopes": [1]}, " "]],
+    [["ar2", "1"], [{"text": "S", "fonts": [1]}, "enex castigat filias, quod eae viros "]],
+    [["ar2", "2"], [{"text": "T", "fonts": [1]}, "am perseverent peregrinantis pauperes "]],
+    [["ar2", "3"], [{"text": "I", "fonts": [1]}, "ta sustinere fratres neque relinquere; "]],
+    [["ar2", "4"], [{"text": "C", "fonts": [1]}, "ontraque verbis delenitur commodis, "]],
+    [["ar2", "5"], [{"text": "H", "fonts": [1]}, "abere ut sineret quos semel nactae forent. "]],
+    [["ar2", "6"], [{"text": "V", "fonts": [1]}, "iri reveniunt opibus aucti trans mare; "]],
+    [["ar2", "7"], [{"text": "S", "fonts": [1]}, "uam quísque retinet, ac Sticho ludus datur. "]]
+  ]
+}

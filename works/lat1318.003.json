@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1318.003",
+  "authorCode": "1318",
+  "workCode": "003",
+  "author": "C. Plinius Caecilius Secundus (Pliny the Younger)",
+  "title": "Versus",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["1", "1"], "Cum libros Galli legerem, quibus ille parenti ", {"0xe3": "Plin. Ep. 7.4.6", "0xfa": "1"}],
+    [["1", "2"], "ausus de Cicerone dare est palmamque decusque, ", {"0xe3": "Plin. Ep. 7.4.6", "0xfa": "1"}],
+    [["1", "3"], "lascivum inveni lusum Ciceronis et illo ", {"0xe3": "Plin. Ep. 7.4.6", "0xfa": "1"}],
+    [["1", "4"], "spectandum ingenio quo seria condidit et quo ", {"0xe3": "Plin. Ep. 7.4.6", "0xfa": "1"}],
+    [["1", "5"], "humanis salibus multo varioque lepore ", {"0xe3": "Plin. Ep. 7.4.6", "0xfa": "1"}],
+    [["1", "6"], "magnorum ostendit mentes gaudere virorum. ", {"0xe3": "Plin. Ep. 7.4.6", "0xfa": "1"}],
+    [["1", "7"], "Nam queritur quod fraude mala frustratus amantem ", {"0xe3": "Plin. Ep. 7.4.6", "0xfa": "1"}],
+    [["1", "8"], "paucula cenato sibi debita savia Tiro ", {"0xe3": "Plin. Ep. 7.4.6", "0xfa": "1"}],
+    [["1", "9"], "tempore nocturno subtraxerit. His ego lectis ", {"0xe3": "Plin. Ep. 7.4.6", "0xfa": "1"}],
+    [["1", "10"], "'Cur post haec', inquam, 'nostros celamus amores ", {"0xe3": "Plin. Ep. 7.4.6", "0xfa": "1"}],
+    [["1", "11"], "nullumque in medium timidi damus atque fatemur ", {"0xe3": "Plin. Ep. 7.4.6", "0xfa": "1"}],
+    [["1", "12"], "Tironisque dolos, Tironis nosse fugaces ", {"0xe3": "Plin. Ep. 7.4.6", "0xfa": "1"}],
+    [["1", "13"], "blanditias et furta novas addentia flammas?'  ", {"0xe3": "Plin. Ep. 7.4.6", "0xfa": "1"}],
+    [["2", "1"], "Ut laus est cerae, mollis cedensque sequatur ", {"0xe3": "Plin. Ep. 7.9.11", "0xfa": "2"}],
+    [["2", "2"], "si doctos digitos iussaque fiat opus ", {"0xe3": "Plin. Ep. 7.9.11", "0xfa": "2"}],
+    [["2", "3"], "et nunc informet Martem castamque Minervam, ", {"0xe3": "Plin. Ep. 7.9.11", "0xfa": "2"}],
+    [["2", "4"], "nunc Venerem effingat, nunc Veneris puerum, ", {"0xe3": "Plin. Ep. 7.9.11", "0xfa": "2"}],
+    [["2", "5"], "utque sacri fontes non sola incendia sistunt, ", {"0xe3": "Plin. Ep. 7.9.11", "0xfa": "2"}],
+    [["2", "6"], "saepe etiam flores vernaque prata iuvant: ", {"0xe3": "Plin. Ep. 7.9.11", "0xfa": "2"}],
+    [["2", "7"], "sic hominum ingenium flecti ducique per artes ", {"0xe3": "Plin. Ep. 7.9.11", "0xfa": "2"}],
+    [["2", "8"], "non rigidas docta mobilitate decet. ", {"0xe3": "Plin. Ep. 7.9.11", "0xfa": "2"}]
+  ]
+}

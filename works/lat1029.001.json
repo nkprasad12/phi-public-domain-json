@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1029.001",
+  "authorCode": "1029",
+  "workCode": "001",
+  "author": "Turnus",
+  "title": "satura",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["1"], "Ex quo Caesareas suboles Lucusta cecidit, ", {"0xe3": "Sch. Iuvenal. ad Sat. 1.71"}],
+    [["2"], "horrida cura sui †verna nota Neronis. ", {"0xe3": "Sch. Iuvenal. ad Sat. 1.71"}]
+  ]
+}

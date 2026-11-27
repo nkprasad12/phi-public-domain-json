@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat2456.001",
+  "authorCode": "2456",
+  "workCode": "001",
+  "author": "Parthenius Presbyter",
+  "title": "Carmina",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["1", "1"], "Tempore quo medio peragunt sum sidera cursum ", {"0xe3": "Anecd. Casin. ed. Reiff. 3"}],
+    [["1", "2"], "noctis et obscuris densantur cuncta tenebris, ", {"0xe3": "Anecd. Casin. ed. Reiff. 3"}],
+    [["1", "3"], "cum refugit somnus fallaxque recedit imago ", {"0xe3": "Anecd. Casin. ed. Reiff. 3"}],
+    [["1", "4"], "teque tenax nostris totum memoria reddit ", {"0xe3": "Anecd. Casin. ed. Reiff. 3"}],
+    [["1", "5"], "sensibus, intuimur corde amplexuque tenemus ", {"0xe3": "Anecd. Casin. ed. Reiff. 3"}],
+    [["1", "6"], "et fruimur mutuis tacito sic ore loquellis. ", {"0xe3": "Anecd. Casin. ed. Reiff. 3"}],
+    [["1", "7"], "Ast ego cernere sic te absentem gratulor absens: ", {"0xe3": "Anecd. Casin. ed. Reiff. 3"}],
+    [["1", "8"], "credo equidem quod docta parem nec Graecia misit ", {"0xe3": "Anecd. Casin. ed. Reiff. 3"}],
+    [["1", "9"], "nec Larissa potens similem procreavit Achillem, ", {"0xe3": "Anecd. Casin. ed. Reiff. 3"}],
+    [["1", "10"], "te qualem armipotens, te fertilis Africa frugum ", {"0xe3": "Anecd. Casin. ed. Reiff. 3"}],
+    [["1", "11"], "vexit ad astra virum. Quem claro lumine fulgens ", {"0xe3": "Anecd. Casin. ed. Reiff. 3"}],
+    [["1", "12"], "sol fecit placido nostro de pectore tolli.  ", {"0xe3": "Anecd. Casin. ed. Reiff. 3"}],
+    [["2", "1"], "Te clipeo, galea et lorica caelitus armet ", {"0xe3": "Anecd. Casin. ed. Reiff. 3", "0xfa": "1"}],
+    [["2", "2"], "omnipotens et sit vita beata tibi. ", {"0xe3": "Anecd. Casin. ed. Reiff. 3", "0xfa": "1"}]
+  ]
+}

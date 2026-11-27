@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0815.001",
+  "authorCode": "0815",
+  "workCode": "001",
+  "author": "Bruttedius Niger",
+  "title": "Historiae",
+  "edition": {
+    "publishedTitle": "Historicorum Romanorum Reliquiae. Vol. 2",
+    "editor": "H. Peter",
+    "publishedYear": 1906,
+    "sourceEdition": "Historicorum Romanorum Reliquiae. Vol. 2, ed. H. Peter, 1906",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "HISTORIAE", "scopes": [1]}, " "]],
+    [["1", "1"], "Elapsus interim altera ", {"0xe3": "Sen. Suas. 6.20", "0xfa": "1"}],
+    [["1", "2"], "parte uillae Cicero lectica per agros ferebatur; sed ut uidit ad‐", {"0xe3": "Sen. Suas. 6.20", "0xfa": "1"}],
+    [["1", "3"], "propinquare notum sibi militem, Popillium nomine, memor defen‐", {"0xe3": "Sen. Suas. 6.20", "0xfa": "1"}],
+    [["1", "4"], "sum a se laetiore uultu aspexit. at ille uictoribus id ipsum im‐", {"0xe3": "Sen. Suas. 6.20", "0xfa": "1"}],
+    [["1", "5"], "putaturus occupat facinus caputque decisum nihil in ultimo fine ", {"0xe3": "Sen. Suas. 6.20", "0xfa": "1"}],
+    [["1", "6"], "uitae facientis, quod alterutram in partem posset notari, Antonio ", {"0xe3": "Sen. Suas. 6.20", "0xfa": "1"}],
+    [["1", "7"], "portat oblitus se paulo ante defensum ab illo. ", {"0xe3": "Sen. Suas. 6.20", "0xfa": "1"}],
+    [["2", "1"], "Vt uero iussu Antonii ", {"0xe3": "Sen. Suas. 6.21", "0xfa": "2"}],
+    [["2", "2"], "inter duas manus positum in rostris caput conspectum est, quo ", {"0xe3": "Sen. Suas. 6.21", "0xfa": "2"}],
+    [["2", "3"], "totiens auditum erat loco, datae gemitu et fletu maximae uiro ", {"0xe3": "Sen. Suas. 6.21", "0xfa": "2"}],
+    [["2", "4"], "inferiae, nec ut solet uitam depositi in rostris corporis contio ", {"0xe3": "Sen. Suas. 6.21", "0xfa": "2"}],
+    [["2", "5"], "audiuit sed ipsa narrauit. nulla non pars fori aliquo actionis in‐", {"0xe3": "Sen. Suas. 6.21", "0xfa": "2"}],
+    [["2", "6"], "clutae signata uestigio erat, nemo non aliquod eius in se meritum ", {"0xe3": "Sen. Suas. 6.21", "0xfa": "2"}],
+    [["2", "7"], "fatebatur: hoc certe publicum beneficium palam erat, illam miser‐", {"0xe3": "Sen. Suas. 6.21", "0xfa": "2"}],
+    [["2", "8"], "rimi temporis seruitutem a Catilina dilatam in Antonium. ", {"0xe3": "Sen. Suas. 6.21", "0xfa": "2"}]
+  ]
+}

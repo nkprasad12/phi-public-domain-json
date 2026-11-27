@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat9500.004",
+  "authorCode": "9500",
+  "workCode": "004",
+  "author": "Anonymi Epici et Lyrici",
+  "title": "A. Atilii Calatini elogium",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["t"], [{"text": "A. ATILII CALATINI ELOGIUM", "scopes": [1]}, " "]],
+    [["1"], "hunc unum plurimae consentiunt gentes ", {"0xe3": "Cic. Sen. 61", "0xfa": "1"}],
+    [["2"], "populi primarium fuisse virum. ", {"0xe3": "Cic. Sen. 61", "0xfa": "1"}]
+  ]
+}

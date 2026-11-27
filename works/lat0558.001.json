@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0558.001",
+  "authorCode": "0558",
+  "workCode": "001",
+  "author": "Gaius Cilnius Maecenas",
+  "title": "Carmina",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["1", "t"], [{"text": "E LIBRO DECIMO", "scopes": [1]}, " "]],
+    [["1", "1"], "Ingeritur fumans calido cum farre catinus. ", {"0xe3": "Char. GL 1.79K", "0xfa": "1"}],
+    [["2", "t"], [{"text": "EX INCERTIS LIBRIS", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "1"}],
+    [["2", "1"], "Lucentes, mea vita, nec smaragdos ", {"0xe3": "Isid. Orig. 19.32.6", "0xfa": "2"}],
+    [["2", "2"], "beryllos neque, Flacce mi, nitentes ", {"0xe3": "Isid. Orig. 19.32.6", "0xfa": "2"}],
+    [["2", "3"], "⟨nec⟩ percandida margarita quaero ", {"0xe3": "Isid. Orig. 19.32.6", "0xfa": "2"}],
+    [["2", "4"], "nec quos Tunnica lima perpolivit ", {"0xe3": "Isid. Orig. 19.32.6", "0xfa": "2"}],
+    [["2", "5"], "anellos nec iaspios lapillos.  ", {"0xe3": "Isid. Orig. 19.32.6", "0xfa": "2"}],
+    [["3", "1"], "Ni te visceribus meis, Horati, ", {"0xe3": "Suet. Poet. 40", "0xfa": "3"}],
+    [["3", "2"], "plus iam diligo, tu tu⟨u⟩m sodalem ", {"0xe3": "Suet. Poet. 40", "0xfa": "3"}],
+    [["3", "3"], "†nimio videas strigosiorem. ", {"0xe3": "Suet. Poet. 40", "0xfa": "3"}],
+    [["4", "1"], "Debilem facito manu, debilem pede coxo, ", {"0xe3": "Sen. Ep. 101.10", "0xfa": "4"}],
+    [["4", "2"], "tuber adstrue gibberum, lubricos quate dentes: ", {"0xe3": "Sen. Ep. 101.10", "0xfa": "4"}],
+    [["4", "3"], "vita dum superest, bene est! hanc mihi vel acuta ", {"0xe3": "Sen. Ep. 101.10", "0xfa": "4"}],
+    [["4", "4"], "si sedeam cruce sustine –⏑–⏑⏑–– ", {"0xe3": "Sen. Ep. 101.10", "0xfa": "4"}],
+    [["5", "1"], "Ades, inquit o Cybebe, fera montium dea, ", {"0xe3": "Ps.Bas. de metr. GL 6.262K", "0xfa": "5"}],
+    [["5", "2"], "ades et sonante typano quate flexibile caput. ", {"0xe3": "Ps.Bas. de metr. GL 6.262K", "0xfa": "5"}],
+    [["6", "1"], "Latus horreat flagello, comitum chorus ululet. ", {"0xe3": "Ps.Bas. de metr. GL 6.262K", "0xfa": "6"}],
+    [["7", "1"], "Hic nympha cingit omnis Acheloum senem. ", {"0xe3": "Ps.Bas. de metr. GL 6.262K", "0xfa": "7"}],
+    [["8", "1"], "Nec tumulum curo: sepelit natura relictos.  ", {"0xe3": "Sen. Ep. 92.35", "0xfa": "8"}],
+    [["9", "1"], "†cardine torno ", {"0xe3": "Gr. inc. dub. nom. GL 5.591K", "0xfa": "9"}],
+    [["10", "1"], "Quiritem ", {"0xe3": "Gr. inc. dub. nom. GL 5.588K", "0xfa": "10"}]
+  ]
+}

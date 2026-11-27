@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1370.004",
+  "authorCode": "1370",
+  "workCode": "004",
+  "author": "Quintus Terentius Scaurus",
+  "title": "De ordinatione partium orationis (dub.)",
+  "edition": {
+    "publishedTitle": "Grammatici Latini ex Recensione Henrici Keilii. Vol. 7",
+    "editor": "H. Keil",
+    "publishedYear": 1880,
+    "sourceEdition": "Grammatici Latini ex Recensione Henrici Keilii. Vol. 7, ed. H. Keil, 1880",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "page",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "Fragmentum de ordinatione partium orationis", "scopes": [1]}, " "]],
+    [["33", "14"], "Terentius Scaurus de ordinatione partium orationis. In contextu "],
+    [["33", "15"], "historiae vel latinitatis, de quo nobis maxima cura est, primum indicativi  "],
+    [["34", "1"], "modi verbum ponimus, deinde adverbium, postea infinitivum, deinde rectum "],
+    [["34", "2"], "casum, id est nominativum, deinde pronomen, postea participium et postea "],
+    [["34", "3"], "obliquos casus. siquis recte historiam legat, secundum hunc ordinem omnes "],
+    [["34", "4"], "partes orationis examinabit. "]
+  ]
+}

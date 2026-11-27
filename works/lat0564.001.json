@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0564.001",
+  "authorCode": "0564",
+  "workCode": "001",
+  "author": "Manius Manilius",
+  "title": "Iurisprudentia",
+  "edition": {
+    "publishedTitle": "Iurisprudentiae Anteiustinianae Reliquiae. Vol. 1",
+    "editor": "P. E. Huschke; E. Seckel; B. Kübler",
+    "publishedYear": 1908,
+    "sourceEdition": "Iurisprudentiae Anteiustinianae Reliquiae. Vol. 1, ed. P. E. Huschke; E. Seckel; B. Kübler, 1908",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["1", "t"], [{"text": "ACTIONVM", "scopes": [1]}, " "]],
+    [["1", "1"], [{"text": "illas capras hodie ", "fonts": [7]}], {"0xe3": "Var. R. 2.3.5", "0xfa": "1"}],
+    [["1", "2"], [{"text": "recte esse et bibere posse habereqve licere, ", "fonts": [7]}], {"0xe3": "Var. R. 2.3.5", "0xfa": "1"}],
+    [["1", "3"], [{"text": "haec spondesne", "fonts": [7]}, "? "], {"0xe3": "Var. R. 2.3.5", "0xfa": "1"}],
+    [["2", "1"], [{"text": "illasce sves sanas esse ", "fonts": [7]}], {"0xe3": "Var. R. 2.4.5", "0xfa": "2"}],
+    [["2", "2"], [{"text": "habereqve recte licere noxisqve praestari ne‐", "fonts": [7]}], {"0xe3": "Var. R. 2.4.5", "0xfa": "2"}],
+    [["2", "3"], [{"text": "qve de pecore morboso esse spondesne?", "fonts": [7]}, " "], {"0xe3": "Var. R. 2.4.5", "0xfa": "2"}],
+    [["2", "4"], "* ", {"0xe3": "Var. R. 2.4.5", "0xfa": "2"}],
+    [["2", "5"], [{"text": "perfvnctas esse a febri et a foria.", "fonts": [7]}, " "], {"0xe3": "Var. R. 2.4.5", "0xfa": "2"}],
+    [["3", "1"], [{"text": "illosce boves sanos esse noxisqve praestari", "fonts": [7]}, " "], {"0xe3": "Var. R. 2.5.11", "0xfa": "3"}],
+    [["3", "2"], "* ", {"0xe3": "Var. R. 2.5.11", "0xfa": "3"}],
+    [["3", "3"], [{"text": "illosce ivvencos sanos recte ", "fonts": [7]}], {"0xe3": "Var. R. 2.5.11", "0xfa": "3"}],
+    [["3", "4"], [{"text": "deqve pecore sano esse noxisqve praestari spon‐", "fonts": [7]}], {"0xe3": "Var. R. 2.5.11", "0xfa": "3"}],
+    [["3", "5"], [{"text": "desne?", "fonts": [7]}, " "], {"0xe3": "Var. R. 2.5.11", "0xfa": "3"}],
+    [["5", "1"], "nexum ", {"0xe3": "Var. L. 7.105", "0xfa": "4"}],
+    [["10", "t"], [{"text": "MONVMENTA", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "4"}],
+    [["10", "1"], "Sexagenarios ⟨de ponte⟩ ", {"0xe3": "Festus 334M", "0xfa": "5"}],
+    [["11", "1"], "Nouensiles ", {"0xe3": "Arnob. 3.38", "0xfa": "6"}]
+  ]
+}

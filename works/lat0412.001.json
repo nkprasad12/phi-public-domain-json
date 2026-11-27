@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0412.001",
+  "authorCode": "0412",
+  "workCode": "001",
+  "author": "Gaius Aquilius Gallus",
+  "title": "Iurisprudentia, fragmenta",
+  "edition": {
+    "publishedTitle": "Iurisprudentiae Anteiustinianae Reliquiae. Vol. 1",
+    "editor": "P. E. Huschke; E. Seckel; B. Kübler",
+    "publishedYear": 1908,
+    "sourceEdition": "Iurisprudentiae Anteiustinianae Reliquiae. Vol. 1, ed. P. E. Huschke; E. Seckel; B. Kübler, 1908",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["1", "1"], "dolus malus ", {"0xe3": "Cic. Off. 3.60"}],
+    [["2", "1"], "qua fluctus eluderet. ", {"0xe3": "Cic. Top. 32", "0xfa": "1"}]
+  ]
+}

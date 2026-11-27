@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat9500.032",
+  "authorCode": "9500",
+  "workCode": "032",
+  "author": "Anonymi Epici et Lyrici",
+  "title": "Tarentinus senarius",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["t"], [{"text": "TARENTINUS SENARIUS", "scopes": [1]}, " "]],
+    [["1"], "Taurus draconem genuit et taurum draco.  ", {"0xe3": "Arnob. 5.21", "0xfa": "1"}]
+  ]
+}

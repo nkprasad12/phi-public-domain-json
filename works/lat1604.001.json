@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1604.001",
+  "authorCode": "1604",
+  "workCode": "001",
+  "author": "Iulius Atherianus",
+  "title": "Historiae",
+  "edition": {
+    "publishedTitle": "Historicorum Romanorum Reliquiae. Vol. 2",
+    "editor": "H. Peter",
+    "publishedYear": 1906,
+    "sourceEdition": "Historicorum Romanorum Reliquiae. Vol. 2, ed. H. Peter, 1906",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["1", "1"], "Victorino, qui Gallias post Iulium Posthumum rexit, neminem ", {"0xe3": "Hist. Aug. Tyr. Trig. 6.6"}],
+    [["1", "2"], "aestimo praeferendum, non in uirtute Traianum, non Antoninum ", {"0xe3": "Hist. Aug. Tyr. Trig. 6.6"}],
+    [["1", "3"], "in clementia, non ⟨in⟩ grauitate Neruam, non in gubernando aerario ", {"0xe3": "Hist. Aug. Tyr. Trig. 6.6"}],
+    [["1", "4"], "Vespasianum, non in censura totius uitae ac seueritate militari ", {"0xe3": "Hist. Aug. Tyr. Trig. 6.6"}],
+    [["1", "5"], "Pertinacem uel Seuerum. sed omnia haec libido et cupiditas ", {"0xe3": "Hist. Aug. Tyr. Trig. 6.6"}],
+    [["1", "6"], "mulierariae uoluptatis sic perdidit, ut nemo audeat uirtutes eius ", {"0xe3": "Hist. Aug. Tyr. Trig. 6.6"}],
+    [["1", "7"], "in litteras mittere, quem constat omnium iudicio meruisse puniri. ", {"0xe3": "Hist. Aug. Tyr. Trig. 6.6"}]
+  ]
+}

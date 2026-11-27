@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0727.001",
+  "authorCode": "0727",
+  "workCode": "001",
+  "author": "Cornificius Longus",
+  "title": "Grammatica, fragmenta",
+  "edition": {
+    "publishedTitle": "Grammaticae Romanae Fragmenta",
+    "editor": "G. Funaioli",
+    "publishedYear": 1907,
+    "sourceEdition": "Grammaticae Romanae Fragmenta, ed. G. Funaioli, 1907",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["1", "t1"], [{"text": "FRAGMENTA", "scopes": [1]}, " "]],
+    [["1", "t2"], [{"text": "DE ETYMIS DEORUM", "scopes": [1]}, " "]],
+    [["1", "1"], "ipsis vero ad Cereris memoriae novandae ", {"0xe3": "Prisc. GL 2.257K", "0xfa": "1"}],
+    [["1", "2"], "gratia lectus sternuntur. ", {"0xe3": "Prisc. GL 2.257K", "0xfa": "1"}],
+    [["2", "1"], "Cicero non Ianum sed Eanum nominat ab eundo. ", {"0xe3": "Macr. Sat. 1.9.11", "0xfa": "2"}],
+    [["3", "1"], "Apollinem ", {"0xe3": "Macr. Sat. 1.17.9", "0xfa": "3"}],
+    [["4", "1"], "Iapydem . . . Icadium ", {"0xe3": "Serv. Dan. A. 3.332", "0xfa": "4"}],
+    [["5", "1"], "Φοῖβος ", {"0xe3": "Macr. Sat. 1.17.33", "0xfa": "5"}],
+    [["7", "1"], "Minerva ", {"0xe3": "Paul. Fest. 123M", "0xfa": "6"}],
+    [["8", "1"], "novensiles ", {"0xe3": "Arnob. 3.38", "0xfa": "7"}],
+    [["10", "1"], "⟨Rediculi fanum⟩ ", {"0xe3": "Festus 282M", "0xfa": "8"}],
+    [["11", "t"], [{"text": "INCERTAE SEDIS", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "8"}],
+    [["11", "1"], "nare ", {"0xe3": "Festus 166M", "0xfa": "9"}],
+    [["12", "1"], "nuptias ", {"0xe3": "Festus 170M", "0xfa": "10"}],
+    [["14", "1"], "oscillantes ", {"0xe3": "Festus 194M", "0xfa": "11"}],
+    [["15", "1"], "⟨putum⟩ ", {"0xe3": "Festus 217M", "0xfa": "12"}],
+    [["16", "1"], "tallam . . . Talassus ", {"0xe3": "Festus 359M", "0xfa": "13"}]
+  ]
+}

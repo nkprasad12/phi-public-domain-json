@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat9500.037",
+  "authorCode": "9500",
+  "workCode": "037",
+  "author": "Anonymi Epici et Lyrici",
+  "title": "Versus aevi Catulliani",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "Versus aevi Catulliani", "scopes": [1]}, " "]],
+    [["8", "1"], "Iam puerile iugum tenera cervice gerebat ", {"0xe3": "Isid. Orig. 11.2.11", "0xfa": "1"}],
+    [["9", "1"], "Tuque Lycaonio mutata e semine nympha, ", {"0xe3": "Hyg. Fab. 177.2", "0xfa": "2"}],
+    [["9", "2"], "quam gelido raptam de vertice Nonacrinae ", {"0xe3": "Hyg. Fab. 177.2", "0xfa": "2"}],
+    [["9", "3"], "oceano prohibet semper se tingere Tethys, ", {"0xe3": "Hyg. Fab. 177.2", "0xfa": "2"}],
+    [["9", "4"], "ausa suae quia sit quondam succumbere alumnae.  ", {"0xe3": "Hyg. Fab. 177.2", "0xfa": "2"}],
+    [["10", "1"], "sed lucet in astris ", {"0xe3": "Ps.Lact. Plac. fab. Ov. 2.6", "0xfa": "3"}],
+    [["10", "2"], "Callisto renovatque suos sine fluctibus ignes. ", {"0xe3": "Ps.Lact. Plac. fab. Ov. 2.6", "0xfa": "3"}],
+    [["11", "1"], "Luna, deum quae sola vides periuria volgi, ", {"0xe3": "Char. GL 1.287K", "0xfa": "4"}],
+    [["11", "2"], "seu Cretaea magis seu tu Dictynna vocaris. ", {"0xe3": "Char. GL 1.287K", "0xfa": "4"}],
+    [["12", "1"], "Fortia neglecti velabant colla capilli, ", {"0xe3": "Sch. Pers. 1.86", "0xfa": "5"}],
+    [["12", "2"], "et per neglectos candebant colla capillos. ", {"0xe3": "Sch. Pers. 1.86", "0xfa": "5"}],
+    [["13", "1"], "A, quotiens umbra porrexi bracchia mota; ", {"0xe3": "Sch. Pers. 1.86", "0xfa": "6"}],
+    [["13", "2"], "a, quotiens umbra reduxi brachia mota. ", {"0xe3": "Sch. Pers. 1.86", "0xfa": "6"}],
+    [["14", "1"], "⟨salsus ", {"0xe3": "Sch. Veron. Verg. A. 2.173", "0xfa": "7"}],
+    [["14", "2"], "nam⟩que laborando manat de corpore sudor.  ", {"0xe3": "Sch. Veron. Verg. A. 2.173", "0xfa": "7"}],
+    [["15", "1"], "quem ", {"0xe3": "Plot. Sac. A. Gr. GL 6.461K", "0xfa": "8"}],
+    [["15", "2"], "non pudet et rubet, est non homo sed ropio. ", {"0xe3": "Plot. Sac. A. Gr. GL 6.461K", "0xfa": "8"}],
+    [["16", "1"], "et verba antiqui multum furate Catonis ", {"0xe3": "Quint. Inst. 8.3.29", "0xfa": "9"}],
+    [["16", "2"], "Crispe Iugurthinae conditor historiae. ", {"0xe3": "Quint. Inst. 8.3.29", "0xfa": "9"}],
+    [["17", "1"], "Extractam puteo situlam qui ponit in horto ", {"0xe3": "Char. GL 1.275K", "0xfa": "10"}],
+    [["17", "2"], "ulterius standi non habet ipse locum. ", {"0xe3": "Char. GL 1.275K", "0xfa": "10"}],
+    [["18", "1"], "Non Bibulo quiddam nuper sed Caesare factum est: ", {"0xe3": "Suet. Iul. 20", "0xfa": "11"}],
+    [["18", "2"], "nam Bibulo fieri consule nil memini. ", {"0xe3": "Suet. Iul. 20", "0xfa": "11"}],
+    [["19", "1"], "O qui chelyn canoram plectro regis Italo  ", {"0xe3": "Ps.Bas. de metr. GL 6.262K", "0xfa": "12"}],
+    [["20", "1"], "Rutilos recide crines habitumque cape viri ", {"0xe3": "Diom. GL 1.514K", "0xfa": "13"}],
+    [["21", "1"], "Ciconiarum Rufus iste conditor, ", {"0xe3": "Porph. in Hor. S. 2.2.50", "0xfa": "14"}],
+    [["21", "2"], "hic e duobus elegantior Plancis ", {"0xe3": "Porph. in Hor. S. 2.2.50", "0xfa": "14"}],
+    [["21", "3"], "suffragiorum puncta non tulit septem: ", {"0xe3": "Porph. in Hor. S. 2.2.50", "0xfa": "14"}],
+    [["21", "4"], "ciconiarum populus ultus est mortem. ", {"0xe3": "Porph. in Hor. S. 2.2.50", "0xfa": "14"}],
+    [["22", "1"], "Vivis, ludis, habes, amas amaris ", {"0xe3": "Ps.Bas. de metr. GL 6.263K", "0xfa": "15"}]
+  ]
+}

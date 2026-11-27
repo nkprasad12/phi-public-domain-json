@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat9500.041",
+  "authorCode": "9500",
+  "workCode": "041",
+  "author": "Anonymi Epici et Lyrici",
+  "title": "Versus reciproci",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["88", "t"], [{"text": "Versus reciproci", "scopes": [1]}, " "]],
+    [["88", "1"], "versu volo, Liber, tua praedicentur acta, ", {"0xe3": "Diom. GL 1.516K", "0xfa": "1"}],
+    [["88", "2"], "acta praedicentur tua, Liber, volo versu. ", {"0xe3": "Diom. GL 1.516K", "0xfa": "1"}],
+    [["89", "1"], "esse bonus si vis, cole divos, optime Pansa, ", {"0xe3": "Mar. Victor. GL 6.113K", "0xfa": "2"}],
+    [["89", "2"], "omine felici, Pansa, precare deos. ", {"0xe3": "Mar. Victor. GL 6.113K", "0xfa": "2"}],
+    [["89", "3"], "Pansa optime, divos cole, si vis bonus esse, ", {"0xe3": "Mar. Victor. GL 6.113K", "0xfa": "2"}],
+    [["89", "4"], "deos precare, Pansa, felici omine.  ", {"0xe3": "Mar. Victor. GL 6.113K", "0xfa": "2"}],
+    [["90", "1"], "pio precare ture caelestum omina; ", {"0xe3": "Diom. GL 1.517K", "0xfa": "3"}],
+    [["90", "2"], "omina caelestum ture precare pio. ", {"0xe3": "Diom. GL 1.517K", "0xfa": "3"}],
+    [["91", "1"], "Ecce tumet vitis tua gemmis, optime Bacche. ", {"0xe3": "Mar. Victor. GL 6.113K", "0xfa": "4"}],
+    [["91", "2"], "Bacche optime, gemmis tua vitis tumet ecce. ", {"0xe3": "Mar. Victor. GL 6.113K", "0xfa": "4"}],
+    [["92", "1"], "Roma, tibi subito motibus ibit amor ", {"0xe3": "Sidon. Ep. 9.14.4", "0xfa": "5"}],
+    [["93", "1"], "Sole, medere pede, ede perede melos  ", {"0xe3": "Sidon. Ep. 9.14.4", "0xfa": "6"}]
+  ]
+}

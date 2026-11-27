@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0812.006",
+  "authorCode": "0812",
+  "workCode": "006",
+  "author": "Gaius Caesius Bassus",
+  "title": "Genera versuum (dub.)",
+  "edition": {
+    "publishedTitle": "Grammatici Latini ex Recensione Henrici Keilii. Vol. 6",
+    "editor": "H. Keil",
+    "publishedYear": 1874,
+    "sourceEdition": "Grammatici Latini ex Recensione Henrici Keilii. Vol. 6, ed. H. Keil, 1874",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "page",
+    "line"
+  ],
+  "lines": [
+    [["312", "t"], [{"text": "GENERA VERSVVM", "scopes": [1]}, " "]],
+    [["312", "4"], "Epos, quod dactylicum dicitur, iambicum, trochaicum, anapaesticum, "],
+    [["312", "5"], "antispasticum, choriambicum, ionicum ἀπὸ μείζονος, ionicum ἀπὸ ἐλάσ‐"],
+    [["312", "6"], "σονος, quod ad rhythmum tibicinum convenit. nonum paeonicum dicitur. "]
+  ]
+}

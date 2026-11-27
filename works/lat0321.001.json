@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0321.001",
+  "authorCode": "0321",
+  "workCode": "001",
+  "author": "Porcius Licinus",
+  "title": "Carmina",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["1", "1"], "Poenico bello secundo Musa pinnato gradu ", {"0xe3": "Gel. N.A. 17.21.45"}],
+    [["1", "2"], "intulit se bellicosam in Romuli gentem feram.  ", {"0xe3": "Gel. N.A. 17.21.45"}],
+    [["3", "1"], "Dum lasciviam nobilium et laudes fucosas petit, ", {"0xe3": "Suet. Poet. 11", "0xfa": "1"}],
+    [["3", "2"], "dum Africani vocem divinam inhiat avidis auribus, ", {"0xe3": "Suet. Poet. 11", "0xfa": "1"}],
+    [["3", "3"], "dum ad Philum se cenitare et Laelium pulchrum putat, ", {"0xe3": "Suet. Poet. 11", "0xfa": "1"}],
+    [["3", "4"], "dum se ab his amari credit ⟨propter indolem ingeni⟩, ", {"0xe3": "Suet. Poet. 11", "0xfa": "1"}],
+    [["3", "5"], "crebro in Albanum ⟨Afer⟩ rapitur ob florem aetatis suae: ", {"0xe3": "Suet. Poet. 11", "0xfa": "1"}],
+    [["3", "6"], "Post sublatis rebus ad summam inopiam redactus est. ", {"0xe3": "Suet. Poet. 11", "0xfa": "1"}],
+    [["3", "7"], "Itaque ex conspectu omnium abiit Graeciam in terram ultimam, ", {"0xe3": "Suet. Poet. 11", "0xfa": "1"}],
+    [["3", "8"], "mortuust Stymphali, Arcadiae oppido. Nil P⟨ublius⟩ ", {"0xe3": "Suet. Poet. 11", "0xfa": "1"}],
+    [["3", "9"], "Scipio profuit, nil illi Laelius, nil Furius, ", {"0xe3": "Suet. Poet. 11", "0xfa": "1"}],
+    [["3", "10"], "tres per idem tempus qui agitabant nobiles facillime: ", {"0xe3": "Suet. Poet. 11", "0xfa": "1"}],
+    [["3", "11"], "eorum ille opera ne domum quidem habuit conducticiam, ", {"0xe3": "Suet. Poet. 11", "0xfa": "1"}],
+    [["3", "12"], "saltem ut esset quo referret obitum domini servulus. ", {"0xe3": "Suet. Poet. 11", "0xfa": "1"}],
+    [["4", "1"], "ferreum scriptorem  ", {"0xe3": "Cic. Fin. 1.5", "0xfa": "2"}],
+    [["5", "1"], "salsi fretus ", {"0xe3": "Char. GL 1.129K", "0xfa": "3"}],
+    [["6", "t"], [{"text": "Epigrammata", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "3"}],
+    [["6", "1"], "Custodes ovium tenerae propaginis, agnum. ", {"0xe3": "Gel. N.A. 19.9.13", "0xfa": "4"}],
+    [["6", "2"], "quaeritis ignem? Ite huc; quaeritis? ignis homost. ", {"0xe3": "Gel. N.A. 19.9.13", "0xfa": "4"}],
+    [["6", "3"], "Si digito attigero, incendam silvam simul omnem, ", {"0xe3": "Gel. N.A. 19.9.13", "0xfa": "4"}],
+    [["6", "4"], "omne pecus flammast, omnia quae video. ", {"0xe3": "Gel. N.A. 19.9.13", "0xfa": "4"}],
+    [["7", "1"], "volitare ululantis ", {"0xe3": "Var. L. 7.104", "0xfa": "5"}]
+  ]
+}

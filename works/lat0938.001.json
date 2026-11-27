@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0938.001",
+  "authorCode": "0938",
+  "workCode": "001",
+  "author": "Iulius Montanus",
+  "title": "Carmina",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["1", "1"], "Incipit ardentes Phoebus producere flammas ", {"0xe3": "Sen. Ep. 122.11"}],
+    [["1", "2"], "spargier et rubicunda dies; iam tristis hirundo ", {"0xe3": "Sen. Ep. 122.11"}],
+    [["1", "3"], "argutis reditura cibos inmittere nidis ", {"0xe3": "Sen. Ep. 122.11"}],
+    [["1", "4"], "incipit et molli partitos ore ministrat. ", {"0xe3": "Sen. Ep. 122.11"}],
+    [["2", "1"], "Iam sua pastores stabulis armenta locarunt, ", {"0xe3": "Sen. Ep. 122.11", "0xfa": "1"}],
+    [["2", "2"], "iam dare sopitis nox pigra silentia terris ", {"0xe3": "Sen. Ep. 122.11", "0xfa": "1"}],
+    [["2", "3"], "incipit. ", {"0xe3": "Sen. Ep. 122.11", "0xfa": "1"}]
+  ]
+}

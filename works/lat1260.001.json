@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1260.001",
+  "authorCode": "1260",
+  "workCode": "001",
+  "author": "Hadrianus",
+  "title": "Carmina",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["1", "1"], "Ego nolo Florus esse, ", {"0xe3": "Hist. Aug. Hadr. 16.4"}],
+    [["1", "2"], "ambulare per tabernas, ", {"0xe3": "Hist. Aug. Hadr. 16.4"}],
+    [["1", "3"], "latitare per popinas, ", {"0xe3": "Hist. Aug. Hadr. 16.4"}],
+    [["1", "4"], "culices pati rutundos. ", {"0xe3": "Hist. Aug. Hadr. 16.4"}],
+    [["2", "1"], "Lascivus versu, mente pudicus eras.  ", {"0xe3": "Apul. Apol. 11", "0xfa": "1"}],
+    [["3", "1"], "Animula vagula blandula, ", {"0xe3": "Hist. Aug. Hadr. 25.9", "0xfa": "2"}],
+    [["3", "2"], "hospes comesque corporis, ", {"0xe3": "Hist. Aug. Hadr. 25.9", "0xfa": "2"}],
+    [["3", "3"], "quae nunc abibis in loca ", {"0xe3": "Hist. Aug. Hadr. 25.9", "0xfa": "2"}],
+    [["3", "4"], "pallidula rigida nudula ", {"0xe3": "Hist. Aug. Hadr. 25.9", "0xfa": "2"}],
+    [["3", "5"], "nec ut soles dabis iocos. ", {"0xe3": "Hist. Aug. Hadr. 25.9", "0xfa": "2"}]
+  ]
+}

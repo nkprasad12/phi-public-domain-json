@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0022.005",
+  "authorCode": "0022",
+  "workCode": "005",
+  "author": "M. Porcius Cato (Cato the Elder)",
+  "title": "De Medicina",
+  "edition": {
+    "publishedTitle": "M. Catonis praeter Librum De Re Rustica Quae Extant",
+    "editor": "H. Jordan",
+    "publishedYear": 1860,
+    "sourceEdition": "M. Catonis praeter Librum De Re Rustica Quae Extant, ed. H. Jordan, 1860",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "⟨DE MEDICINA⟩", "scopes": [1]}, " "]],
+    [["1", "1"], "Dicam de istis Graecis suo loco, Marce fili, quid Athenis ", {"0xe3": "Plin. Nat. 29.14", "0xfa": "1"}],
+    [["1", "2"], "exquisitum habeam, et quod bonum sit illorum litteras inspicere, ", {"0xe3": "Plin. Nat. 29.14", "0xfa": "1"}],
+    [["1", "3"], "non perdiscere. uincam nequissimum et indocile esse genus il‐", {"0xe3": "Plin. Nat. 29.14", "0xfa": "1"}],
+    [["1", "4"], "lorum. et hoc puta uatem dixisse, quandoque ista gens suas ", {"0xe3": "Plin. Nat. 29.14", "0xfa": "1"}],
+    [["1", "5"], "litteras dabit, omnia conrumpet, tum etiam magis, si medicos ", {"0xe3": "Plin. Nat. 29.14", "0xfa": "1"}],
+    [["1", "6"], "suos huc mittet. iurarunt inter se barbaros necare omnis medi‐", {"0xe3": "Plin. Nat. 29.14", "0xfa": "1"}],
+    [["1", "7"], "cina, sed hoc ipsum mercede facient, ut fides iis sit et facile ", {"0xe3": "Plin. Nat. 29.14", "0xfa": "1"}],
+    [["1", "8"], "disperdant. nos quoque dictitant barbaros et spurcius nos quam ", {"0xe3": "Plin. Nat. 29.14", "0xfa": "1"}],
+    [["1", "9"], "alios Opicon appellatione foedant. interdixi tibi de medicis.  ", {"0xe3": "Plin. Nat. 29.14", "0xfa": "1"}],
+    [["3", "1"], "Lepus multum somni adfert qui illum edit. ", {"0xe3": "Diom. GL 1.362K", "0xfa": "2"}],
+    [["4", "1"], "Ex dolore, ex febri, ex siti, ex medicamentis bibendis, ", {"0xe3": "Prisc. GL 2.268K", "0xfa": "3"}],
+    [["4", "2"], "ex cataplasmatis, ex aluo lauando. ", {"0xe3": "Prisc. GL 2.268K", "0xfa": "3"}]
+  ]
+}

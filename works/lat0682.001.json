@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0682.001",
+  "authorCode": "0682",
+  "workCode": "001",
+  "author": "Lucius Varius Rufus",
+  "title": "Carmina",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["1", "t"], [{"text": "DE MORTE", "scopes": [1]}, " "]],
+    [["1", "1"], "Vendidit hic Latium populis agrosque Quiritum ", {"0xe3": "Macr. Sat. 6.1.39", "0xfa": "1"}],
+    [["1", "2"], "eripuit, fixit leges pretio atque refixit. ", {"0xe3": "Macr. Sat. 6.1.39", "0xfa": "1"}],
+    [["2", "1"], "Incubet ut Tyriis atque ex solido bibat auro ", {"0xe3": "Macr. Sat. 6.1.40", "0xfa": "2"}],
+    [["3", "1"], "Quem non ille sinit lentae moderator habenae ", {"0xe3": "Macr. Sat. 6.2.19", "0xfa": "3"}],
+    [["3", "2"], "qua velit ire, sed angusto prius ore coercens ", {"0xe3": "Macr. Sat. 6.2.19", "0xfa": "3"}],
+    [["3", "3"], "insultare docet campis fingitque morando. ", {"0xe3": "Macr. Sat. 6.2.19", "0xfa": "3"}],
+    [["4", "1"], "Ceu canis umbrosam lustrans Gortynia vallem ", {"0xe3": "Macr. Sat. 6.2.20", "0xfa": "4"}],
+    [["4", "2"], "si veteris potuit cervae comprendere lustra, ", {"0xe3": "Macr. Sat. 6.2.20", "0xfa": "4"}],
+    [["4", "3"], "saevit in absentem et circum vestigia latrans ", {"0xe3": "Macr. Sat. 6.2.20", "0xfa": "4"}],
+    [["4", "4"], "aethera per nitidum tenues sectatur odores— ", {"0xe3": "Macr. Sat. 6.2.20", "0xfa": "4"}],
+    [["4", "5"], "non amnes illam medii, non ardua tardant, ", {"0xe3": "Macr. Sat. 6.2.20", "0xfa": "4"}],
+    [["4", "6"], "perdita nec serae meminit decedere nocti.  ", {"0xe3": "Macr. Sat. 6.2.20", "0xfa": "4"}],
+    [["5", "t"], [{"text": "PANEGYRICUS AUGUSTI", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "4"}],
+    [["5", "1"], "Tene magis salvum populus velit an populum tu, ", {"0xe3": "Hor. Ep. 1.16.27sqq.", "0xfa": "5"}],
+    [["5", "2"], "servet in ambiguo qui consulit et tibi et urbi ", {"0xe3": "Hor. Ep. 1.16.27sqq.", "0xfa": "5"}],
+    [["5", "3"], "Iuppiter ", {"0xe3": "Hor. Ep. 1.16.27sqq.", "0xfa": "5"}]
+  ]
+}

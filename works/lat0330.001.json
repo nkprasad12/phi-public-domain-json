@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0330.001",
+  "authorCode": "0330",
+  "workCode": "001",
+  "author": "Volcacius Sedigitus",
+  "title": "Carmina",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["1", "t"], [{"text": "Liber de poetis", "scopes": [1]}, " "]],
+    [["1", "1"], "Multos incertos certare hanc rem vidimus, ", {"0xe3": "Gel. N.A. 15.24", "0xfa": "1"}],
+    [["1", "2"], "palmam poetae comico cui deferant. ", {"0xe3": "Gel. N.A. 15.24", "0xfa": "1"}],
+    [["1", "3"], "Cum meo iudicio errorem dissolvam tibi, ", {"0xe3": "Gel. N.A. 15.24", "0xfa": "1"}],
+    [["1", "4"], "ut, contra si quis sentiat, nihil sentiat. ", {"0xe3": "Gel. N.A. 15.24", "0xfa": "1"}],
+    [["1", "5"], "Caecilio palmam Statio do mimico. ", {"0xe3": "Gel. N.A. 15.24", "0xfa": "1"}],
+    [["1", "6"], "Plautus secundus facile exuperat ceteros. ", {"0xe3": "Gel. N.A. 15.24", "0xfa": "1"}],
+    [["1", "7"], "Dein Naevius, qui fervet, pretio in tertiost. ", {"0xe3": "Gel. N.A. 15.24", "0xfa": "1"}],
+    [["1", "8"], "Si erit, quod quarto detur, dabitur Licinio. ", {"0xe3": "Gel. N.A. 15.24", "0xfa": "1"}],
+    [["1", "9"], "Post insequi Licinium facio Atilium. ", {"0xe3": "Gel. N.A. 15.24", "0xfa": "1"}],
+    [["1", "10"], "In sexto consequetur hos Terentius,  ", {"0xe3": "Gel. N.A. 15.24", "0xfa": "1"}],
+    [["1", "11"], "Turpilius septimum, Trabea octavum optinet, ", {"0xe3": "Gel. N.A. 15.24", "0xfa": "1"}],
+    [["1", "12"], "nono loco esse facile facio Luscium. ", {"0xe3": "Gel. N.A. 15.24", "0xfa": "1"}],
+    [["1", "13"], "Decimum addo causa antiquitatis Ennium. ", {"0xe3": "Gel. N.A. 15.24", "0xfa": "1"}],
+    [["2", "1"], "Sed ut Afer populo sex dedit comoedias, ", {"0xe3": "Suet. Poet. 11", "0xfa": "2"}],
+    [["2", "2"], "iter hinc in Asiam fecit ⟨et⟩ navem ut semel ", {"0xe3": "Suet. Poet. 11", "0xfa": "2"}],
+    [["2", "3"], "conscendit, visus nusquam est: sic vita vacat. ", {"0xe3": "Suet. Poet. 11", "0xfa": "2"}],
+    [["3", "1"], "Hae quae vocantur fabulae ⟨Terenti opus⟩, ", {"0xe3": "Suet. Poet. 11", "0xfa": "3"}],
+    [["3", "2"], "cuiae sunt? non has iura qui populis [retentibus] dabat ", {"0xe3": "Suet. Poet. 11", "0xfa": "3"}],
+    [["3", "3"], "honore summo affectus fecit fabulas? ", {"0xe3": "Suet. Poet. 11", "0xfa": "3"}],
+    [["4", "1"], "Sumetur Hecyra sexta exilis fabula.  ", {"0xe3": "Suet. Poet. 11", "0xfa": "4"}]
+  ]
+}

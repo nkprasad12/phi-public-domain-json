@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat9500.006",
+  "authorCode": "9500",
+  "workCode": "006",
+  "author": "Anonymi Epici et Lyrici",
+  "title": "saturnius(?)",
+  "edition": {
+    "publishedTitle": "?) Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["t"], [{"text": "Saturnius(?)", "scopes": [1]}, " "]],
+    [["1"], "occursatrix artificum, perdita spinturnix ", {"0xe3": "Festus 333M", "0xfa": "1"}]
+  ]
+}

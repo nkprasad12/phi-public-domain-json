@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1348.003",
+  "authorCode": "1348",
+  "workCode": "003",
+  "author": "Gaius Suetonius Tranquillus",
+  "title": "De Historicis",
+  "edition": {
+    "publishedTitle": "C. Suetoni Tranquilli praeter Caesarum Libros Reliquiae",
+    "editor": "A. Reifferscheid",
+    "publishedYear": 1860,
+    "sourceEdition": "C. Suetoni Tranquilli praeter Caesarum Libros Reliquiae, ed. A. Reifferscheid, 1860",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["80", "1"], [{"text": "plinivs secvndvs", "fonts": [7]}, " Nouocomensis equestribus militiis in‐"], {"0xe3": "Codd.Nat.Hist.Plinii 11‐15", "0xfa": "1"}],
+    [["80", "2"], "dustrie functus, procurationes quoque splendidissimas et con‐", {"0xe3": "Codd.Nat.Hist.Plinii 11‐15", "0xfa": "1"}],
+    [["80", "3"], "tinuas summa integritate administrauit; et tamen liberalibus ", {"0xe3": "Codd.Nat.Hist.Plinii 11‐15", "0xfa": "1"}],
+    [["80", "4"], "studiis tantam operam dedit, ut non temere quis plura in ", {"0xe3": "Codd.Nat.Hist.Plinii 11‐15", "0xfa": "1"}],
+    [["80", "5"], "ocio scripserit. itaque bella omnia, quae umquam cum Ger‐", {"0xe3": "Codd.Nat.Hist.Plinii 11‐15", "0xfa": "1"}],
+    [["80", "6"], "manis gesta sunt XX uoluminibus comprehendit; item na‐", {"0xe3": "Codd.Nat.Hist.Plinii 11‐15", "0xfa": "1"}],
+    [["80", "7"], "turalis historiae XXXVII libros absoluit. periit clade Cam‐", {"0xe3": "Codd.Nat.Hist.Plinii 11‐15", "0xfa": "1"}],
+    [["80", "8"], "paniae; cum enim Misenensi classi praeesset et flagrante ", {"0xe3": "Codd.Nat.Hist.Plinii 11‐15", "0xfa": "1"}],
+    [["80", "9"], "Vesuuio ad explorandas propius causas liburnica pertendisset, ", {"0xe3": "Codd.Nat.Hist.Plinii 11‐15", "0xfa": "1"}],
+    [["80", "10"], "nec aduersantibus uentis remeare posset, ui pulueris ac fauillae ", {"0xe3": "Codd.Nat.Hist.Plinii 11‐15", "0xfa": "1"}],
+    [["80", "11"], "oppressus est, uel ut quidam existimant a seruo suo occisus, ", {"0xe3": "Codd.Nat.Hist.Plinii 11‐15", "0xfa": "1"}],
+    [["80", "12"], "quem aestu deficiens, ut necem sibi maturaret, orauerit. ", {"0xe3": "Codd.Nat.Hist.Plinii 11‐15", "0xfa": "1"}]
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0576.001",
+  "authorCode": "0576",
+  "workCode": "001",
+  "author": "M. Valerius Messalla Rufus",
+  "title": "De Familiis Romanis",
+  "edition": {
+    "publishedTitle": "Historicorum Romanorum Reliquiae. Vol. 2",
+    "editor": "H. Peter",
+    "publishedYear": 1906,
+    "sourceEdition": "Historicorum Romanorum Reliquiae. Vol. 2, ed. H. Peter, 1906",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "DE FAMILIIS ROMANIS", "scopes": [1]}, " "]],
+    [["2", "1"], "Seruiliorum familia habet trientem sacrum, cui ", {"0xe3": "Plin. Nat. 34.137", "0xfa": "1"}],
+    [["2", "2"], "summa cum cura magnificentiaque sacra quotannis faciunt, quem ", {"0xe3": "Plin. Nat. 34.137", "0xfa": "1"}],
+    [["2", "3"], "ferunt alias creuisse alias decreuisse uideri et ex eo aut hono‐", {"0xe3": "Plin. Nat. 34.137", "0xfa": "1"}],
+    [["2", "4"], "rem aut deminutionem familiae significari. ", {"0xe3": "Plin. Nat. 34.137", "0xfa": "1"}]
+  ]
+}

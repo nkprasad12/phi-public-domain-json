@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0061.002",
+  "authorCode": "0061",
+  "workCode": "002",
+  "author": "Fabius Pictor",
+  "title": "Iuris Pontificis Libri",
+  "edition": {
+    "publishedTitle": "Iurisprudentiae Anteiustinianae Reliquiae. Vol. 1",
+    "editor": "P. E. Huschke; E. Seckel; B. Kübler",
+    "publishedYear": 1908,
+    "sourceEdition": "Iurisprudentiae Anteiustinianae Reliquiae. Vol. 1, ed. P. E. Huschke; E. Seckel; B. Kübler, 1908",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["1", "t"], [{"text": "IVRIS PONTIFICII", "scopes": [1]}, " "]],
+    [["1", "1"], "uitulari ", {"0xe3": "Macr. Sat. 3.2.11", "0xfa": "1"}],
+    [["2", "1"], "Extra porriciunto, dis danto in altaria aramue focumue eoue, ", {"0xe3": "Macr. Sat. 3.2.3", "0xfa": "2"}],
+    [["2", "2"], "quo exta dari debebunt. ", {"0xe3": "Macr. Sat. 3.2.3", "0xfa": "2"}],
+    [["3", "1"], "classem procinctam . . . flaminia ", {"0xe3": "Gel. N.A. 10.15.3sqq.", "0xfa": "3"}],
+    [["4", "1"], "'Sacerdotem Vesta‐", {"0xe3": "Gel. N.A. 1.12.14", "0xfa": "4"}],
+    [["4", "2"], "lem, quae sacra faciat, quae ius siet sacerdotem Vesta‐", {"0xe3": "Gel. N.A. 1.12.14", "0xfa": "4"}],
+    [["4", "3"], "lem facere pro populo Romano Quiritibus, uti quae ", {"0xe3": "Gel. N.A. 1.12.14", "0xfa": "4"}],
+    [["4", "4"], "optima lege fuit, ita te, Amata, capio'. ", {"0xe3": "Gel. N.A. 1.12.14", "0xfa": "4"}],
+    [["5", "1"], "Pilumno et Picumno. ", {"0xe3": "Non. 518M", "0xfa": "5"}],
+    [["6", "1"], "Veruactorem, Reparatorem, Inporcitorem, Insitorem, Ob‐", {"0xe3": "Serv. G. 1.21", "0xfa": "6"}],
+    [["6", "2"], "aratorem, Occatorem, Sarritorem, Subruncinatorem, ", {"0xe3": "Serv. G. 1.21", "0xfa": "6"}],
+    [["6", "3"], "Messorem, Conuectorem, Conditorem, Promitorem. ", {"0xe3": "Serv. G. 1.21", "0xfa": "6"}],
+    [["7", "1"], "Aquam manibus pedi‐", {"0xe3": "Non. 544M", "0xfa": "7"}],
+    [["7", "2"], "busque dato, polubrum sinistra manu teneto, dextera ", {"0xe3": "Non. 544M", "0xfa": "7"}],
+    [["7", "3"], "uasum cum aqua. ", {"0xe3": "Non. 544M", "0xfa": "7"}],
+    [["8", "1"], "Muries fit ex sale, quod sale sordidum si pistum et ", {"0xe3": "Non. 223M", "0xfa": "8"}],
+    [["8", "2"], "⟨in⟩ ollam rudem fictilem ⟨coniectum et in forn⟩aci coctum ", {"0xe3": "Non. 223M", "0xfa": "8"}],
+    [["8", "3"], "est, postea id sal uirgines Vestales serra ferrea secant. ", {"0xe3": "Non. 223M", "0xfa": "8"}],
+    [["9", "1"], "Puilia ", {"0xe3": "Festus 250M", "0xfa": "9"}]
+  ]
+}

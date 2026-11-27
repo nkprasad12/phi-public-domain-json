@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0661.001",
+  "authorCode": "0661",
+  "workCode": "001",
+  "author": "Ticidas",
+  "title": "Carmina",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["1", "t"], [{"text": "HYMENAEUS", "scopes": [1]}, " "]],
+    [["1", "1"], "Felix lectule talibus ", {"0xe3": "Prisc. GL 2.189K", "0xfa": "1"}],
+    [["1", "2"], "sole amoribus ", {"0xe3": "Prisc. GL 2.189K", "0xfa": "1"}],
+    [["2", "t"], [{"text": "EPIGRAMMATA", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "1"}],
+    [["2", "1"], "Lydia doctorum maxima cura liber  ", {"0xe3": "Suet. Gram. et Rhet. 11.3", "0xfa": "2"}]
+  ]
+}

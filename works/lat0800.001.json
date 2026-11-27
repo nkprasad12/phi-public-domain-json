@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0800.001",
+  "authorCode": "0800",
+  "workCode": "001",
+  "author": "Albinovanus Pedo",
+  "title": "Carmina",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["1"], "Iam pridem post terga diem solemque relictum ", {"0xe3": "Sen. Suas. 1.15"}],
+    [["2"], "iamque vident, notis extorres finibus orbis ", {"0xe3": "Sen. Suas. 1.15"}],
+    [["3"], "per non concessas audaces ire tenebras ", {"0xe3": "Sen. Suas. 1.15"}],
+    [["4"], "ad rerum metas extremaque litora mundi, ", {"0xe3": "Sen. Suas. 1.15"}],
+    [["5"], "nunc illum, pigris immania monstra sub undis ", {"0xe3": "Sen. Suas. 1.15"}],
+    [["6"], "qui ferat Oceanum, qui saevas undique pristis ", {"0xe3": "Sen. Suas. 1.15"}],
+    [["7"], "aequoreosque canes ratibus consurgere prensis. ", {"0xe3": "Sen. Suas. 1.15"}],
+    [["8"], "Accumulat fragor ipse metus. Iam sidere limo ", {"0xe3": "Sen. Suas. 1.15"}],
+    [["9"], "navigia et rapido desertam flamine classem ", {"0xe3": "Sen. Suas. 1.15"}],
+    [["10"], "seque feris credunt per inertia fata marinis ", {"0xe3": "Sen. Suas. 1.15"}],
+    [["11"], "iam non felici laniandos sorte relinqui. ", {"0xe3": "Sen. Suas. 1.15"}],
+    [["12"], "Atque aliquis prora caecum sublimis ab alta ", {"0xe3": "Sen. Suas. 1.15"}],
+    [["13"], "aera pugnaci luctatus rumpere visu, ", {"0xe3": "Sen. Suas. 1.15"}],
+    [["14"], "ut nihil erepto valuit dinoscere mundo ", {"0xe3": "Sen. Suas. 1.15"}],
+    [["15"], "obstructa in talis effundit pectora voces:  ", {"0xe3": "Sen. Suas. 1.15"}],
+    [["16"], "Quo ferimur? fugit ipse dies orbemque relictum ", {"0xe3": "Sen. Suas. 1.15"}],
+    [["17"], "ultima perpetuis claudit natura tenebris. ", {"0xe3": "Sen. Suas. 1.15"}],
+    [["18"], "Anne alio positas ultra sub cardine gentes ", {"0xe3": "Sen. Suas. 1.15"}],
+    [["19"], "atque alium †liberis intactum quaerimus orbem? ", {"0xe3": "Sen. Suas. 1.15"}],
+    [["20"], "Di revocant rerumque vetant cognoscere finem ", {"0xe3": "Sen. Suas. 1.15"}],
+    [["21"], "mortales oculos. Aliena quid aequora remis ", {"0xe3": "Sen. Suas. 1.15"}],
+    [["22"], "et sacras violamus aquas divumque quietas ", {"0xe3": "Sen. Suas. 1.15"}],
+    [["23"], "turbamus sedes? ", {"0xe3": "Sen. Suas. 1.15"}]
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0414.001",
+  "authorCode": "0414",
+  "workCode": "001",
+  "author": "Lucius Arruntius",
+  "title": "Historiae Belli Punici",
+  "edition": {
+    "publishedTitle": "Historicorum Romanorum Reliquiae. Vol. 2",
+    "editor": "H. Peter",
+    "publishedYear": 1906,
+    "sourceEdition": "Historicorum Romanorum Reliquiae. Vol. 2, ed. H. Peter, 1906",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "HISTORIAE BELLI PVNICI", "scopes": [1]}, " "]],
+    [["1", "1"], "Fugam nostris fecere. ", {"0xe3": "Sen. Ep. 114.17", "0xfa": "1"}],
+    [["2", "1"], "Hiero, rex Syracusanorum, bellum fecit. ", {"0xe3": "Sen. Ep. 114.17", "0xfa": "2"}],
+    [["3", "1"], "Quae audita Panhormitanos dedere Romanis fecere. ", {"0xe3": "Sen. Ep. 114.17", "0xfa": "3"}],
+    [["4", "1"], "Repente hiemauit tempestas. ", {"0xe3": "Sen. Ep. 114.19", "0xfa": "4"}],
+    [["5", "1"], "Totus hiemauit annus. ", {"0xe3": "Sen. Ep. 114.19", "0xfa": "5"}],
+    [["6", "1"], "Inde sexaginta onera‐", {"0xe3": "Sen. Ep. 114.19", "0xfa": "6"}],
+    [["6", "2"], "rias leues praeter militem et necessarios nautarum hiemante ", {"0xe3": "Sen. Ep. 114.19", "0xfa": "6"}],
+    [["6", "3"], "aquilone misit. ", {"0xe3": "Sen. Ep. 114.19", "0xfa": "6"}],
+    [["7", "1"], "Ingentes esse famas de Regulo. ", {"0xe3": "Sen. Ep. 114.19", "0xfa": "7"}]
+  ]
+}

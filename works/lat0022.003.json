@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0022.003",
+  "authorCode": "0022",
+  "workCode": "003",
+  "author": "M. Porcius Cato (Cato the Elder)",
+  "title": "Dicta Memorabilia",
+  "edition": {
+    "publishedTitle": "M. Catonis praeter Librum De Re Rustica Quae Extant",
+    "editor": "H. Jordan",
+    "publishedYear": 1860,
+    "sourceEdition": "M. Catonis praeter Librum De Re Rustica Quae Extant, ed. H. Jordan, 1860",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "dictum",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "DICTA MEMORABILIA", "scopes": [1]}, " "]],
+    [["63", "1"], "bene pascere . . . ", {"0xe3": "Cic. Off. 2.89", "0xfa": "1"}],
+    [["63", "2"], "satis bene pascere . . . bene arare . . . ", {"0xe3": "Cic. Off. 2.89", "0xfa": "1"}],
+    [["63", "3"], "quid hominem . . . occidere?  ", {"0xe3": "Cic. Off. 2.89", "0xfa": "1"}],
+    [["66", "1"], "eamus deambulatum . . . ", {"0xe3": "Cic. de Orat. 2.256", "0xfa": "2"}],
+    [["66", "2"], "immo uero . . . quid opus fuit te? ", {"0xe3": "Cic. de Orat. 2.256", "0xfa": "2"}],
+    [["67", "1"], "Si tu et aduersus et auersus inpudicus es. ", {"0xe3": "Cic. de Orat. 2.256", "0xfa": "3"}],
+    [["70", "1"], "dissuendae magis quam ", {"0xe3": "Cic. Amic. 90", "0xfa": "4"}],
+    [["70", "2"], "discindendae.  ", {"0xe3": "Cic. Amic. 90", "0xfa": "4"}],
+    [["74", "1"], "bellum . . . se ipsum ", {"0xe3": "Liv. 34.9.12", "0xfa": "5"}],
+    [["74", "2"], "alet. ", {"0xe3": "Liv. 34.9.12", "0xfa": "5"}],
+    [["76", "1"], "nec orientem umquam solem uiderunt ", {"0xe3": "Sen. Ep. 122.2", "0xfa": "6"}],
+    [["76", "2"], "nec occidentem. ", {"0xe3": "Sen. Ep. 122.2", "0xfa": "6"}],
+    [["78", "1"], "magna . . . ", {"0xe3": "Amm. Marc. 16.5", "0xfa": "7"}],
+    [["78", "2"], "cura cibi, magna uirtutis incuria. ", {"0xe3": "Amm. Marc. 16.5", "0xfa": "7"}],
+    [["80", "1"], "sat cito, si sat bene.  ", {"0xe3": "Hieron. Ep. 66.9", "0xfa": "8"}],
+    [["82", "1"], "si absque femina esset mundus, ", {"0xe3": "August. serm. 194.6", "0xfa": "9"}],
+    [["82", "2"], "conuersatio nostra absque diis non esset.  ", {"0xe3": "August. serm. 194.6", "0xfa": "9"}]
+  ]
+}

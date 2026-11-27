@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0486.001",
+  "authorCode": "0486",
+  "workCode": "001",
+  "author": "Gaius Helvius Cinna",
+  "title": "Carmina",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["1", "t"], [{"text": "PROPEMPTICON POLLIONIS", "scopes": [1]}, " "]],
+    [["1", "1"], "Nec tam donorum ingenteis mirabere acervos ", {"0xe3": "Char. GL 1.124K", "0xfa": "1"}],
+    [["1", "2"], "innumerabilibus congestos undique saeclis, ", {"0xe3": "Char. GL 1.124K", "0xfa": "1"}],
+    [["1", "3"], "iam inde a Belidis natalique urbis ab anno ", {"0xe3": "Char. GL 1.124K", "0xfa": "1"}],
+    [["1", "4"], "Cecropis atque alta Tyriorum ab origine Cadmi, ", {"0xe3": "Char. GL 1.124K", "0xfa": "1"}],
+    [["2", "1"], "lucida cum fulgent summi carchesia mali  ", {"0xe3": "Isid. Orig. 19.2.9", "0xfa": "2"}],
+    [["3", "1"], "atque anquina regat stabilem fortissima cursum. ", {"0xe3": "Isid. Orig. 19.4.7", "0xfa": "3"}],
+    [["4", "1"], "atque imitata nives lucens legitur crystallus ", {"0xe3": "Sch. Iuvenal. Sat. 6.155", "0xfa": "4"}],
+    [["6", "t"], [{"text": "ZMYRNA", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "4"}],
+    [["6", "1"], "Te matutinus flentem conspexit Eous ", {"0xe3": "Serv. Dan. G. 1.288", "0xfa": "5"}],
+    [["6", "2"], "et flentem paulo vidit post Hesperus idem. ", {"0xe3": "Serv. Dan. G. 1.288", "0xfa": "5"}],
+    [["7", "1"], "At scelus incesto Smyrnae crescebat in alvo.  ", {"0xe3": "Prisc. GL 2.268K", "0xfa": "6"}],
+    [["8", "1"], "tabis ", {"0xe3": "Char. GL 1.93K", "0xfa": "7"}],
+    [["9", "t"], [{"text": "LUDICRA ET EPIGRAMMATA", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "7"}],
+    [["9", "1"], "At nunc me Genumana per salicta ", {"0xe3": "Gel. N.A. 19.3.5", "0xfa": "8"}],
+    [["9", "2"], "bigis raeda rapit citata nanis. ", {"0xe3": "Gel. N.A. 19.3.5", "0xfa": "8"}],
+    [["10", "1"], "somniculosam ut Poenus aspidem Psyllus ", {"0xe3": "Gel. N.A. 9.12.12", "0xfa": "9"}],
+    [["11", "1"], "Haec tibi Arateis multum invigilata lucernis ", {"0xe3": "Isid. Orig. 6.12.2", "0xfa": "10"}],
+    [["11", "2"], "carmina, quis ignis novimus aetherios, ", {"0xe3": "Isid. Orig. 6.12.2", "0xfa": "10"}],
+    [["11", "3"], "levis in aridulo malvae descripta libello ", {"0xe3": "Isid. Orig. 6.12.2", "0xfa": "10"}],
+    [["11", "4"], "Prusiaca vexi munera navicula. ", {"0xe3": "Isid. Orig. 6.12.2", "0xfa": "10"}],
+    [["12", "1"], "miseras audet galeare puellas  ", {"0xe3": "Non. 87M", "0xfa": "11"}],
+    [["13", "1"], "Alpinaque cummis ", {"0xe3": "Non. 202M", "0xfa": "12"}],
+    [["14", "1"], "Saecula permaneat nostri Dictynna Catonis. ", {"0xe3": "Suet. Gram. et Rhet. 11.3", "0xfa": "13"}]
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0456.001",
+  "authorCode": "0456",
+  "workCode": "001",
+  "author": "Gaius Licinius Macer Calvus",
+  "title": "Carmina",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["1", "t"], [{"text": "LUDICRA", "scopes": [1]}, " "]],
+    [["1", "1"], "et talos Curius pereruditus ", {"0xe3": "Asc. Tog. 84", "0xfa": "1"}],
+    [["2", "1"], "durum rus fugit et laboriosum ", {"0xe3": "Gel. N.A. 9.12.10", "0xfa": "2"}],
+    [["3", "1"], "Sardi Tigelli putidum caput venit. ", {"0xe3": "Porph. in Hor. S. 1.3.1", "0xfa": "3"}],
+    [["4", "t"], [{"text": "EPITHALAMIA", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "3"}],
+    [["4", "1"], "–⏑– vaga candido ", {"0xe3": "Char. GL 1.147K", "0xfa": "4"}],
+    [["4", "2"], "nympha quod secet ungui ", {"0xe3": "Char. GL 1.147K", "0xfa": "4"}],
+    [["5", "1"], "Hesperium ante iubar quatiens  ", {"0xe3": "Prisc. GL 2.170K", "0xfa": "5"}],
+    [["6", "1"], "Et leges sanctas docuit et cara iugavit ", {"0xe3": "Sch. Veron. Verg. A. 4.58", "0xfa": "6"}],
+    [["6", "2"], "corpora conubiis et magnas condidit urbes. ", {"0xe3": "Sch. Veron. Verg. A. 4.58", "0xfa": "6"}],
+    [["7", "1"], "pollentemque deum Venerem ", {"0xe3": "Serv. A. 2.632", "0xfa": "7"}],
+    [["8", "1"], "hunc tanto munere digna ", {"0xe3": "Serv. Dan. A. 11.169", "0xfa": "8"}],
+    [["9", "t"], [{"text": "IO", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "8"}],
+    [["9", "1"], "A virgo infelix, herbis pasceris amaris. ", {"0xe3": "Serv. Dan. Ecl. 6.47", "0xfa": "9"}],
+    [["10", "1"], "Mens mea dira sibi praedicens omnia, vaecors ", {"0xe3": "[Prob.] ult. syll. GL 4.234K", "0xfa": "10"}],
+    [["11", "1"], "cum gravis ingenti conivere pupula somno  ", {"0xe3": "Prisc. GL 2.479K", "0xfa": "11"}],
+    [["12", "1"], "Frigida iam celeris †vergatar vistinis ora ", {"0xe3": "[Prob.] ult. syll. GL 4.226K", "0xfa": "12"}],
+    [["13", "1"], "Sol quoque perpetuos meminit requiescere cursus ", {"0xe3": "Serv. Dan. Ecl. 8.4", "0xfa": "13"}],
+    [["14", "1"], "–⏑⏑– partus gravido portabat in alvo ", {"0xe3": "Char. GL 1.80K", "0xfa": "14"}],
+    [["15", "t"], [{"text": "EPIGRAMMATA", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "14"}],
+    [["15", "1"], "Cum iam fulva cinis fuero ⏔–⏑⏑–⏑ ", {"0xe3": "Char. GL 1.101K", "0xfa": "15"}],
+    [["16", "1"], "Forsitan hoc etiam gaudeat ipsa cinis ", {"0xe3": "Char. GL 1.101K", "0xfa": "16"}],
+    [["17", "1"], "Bithynia quicquid ", {"0xe3": "Suet. Iul. 49", "0xfa": "17"}],
+    [["17", "2"], "et pedicator Caesaris umquam habuit ", {"0xe3": "Suet. Iul. 49", "0xfa": "17"}],
+    [["18", "1"], "Magnus, quem metuunt omnes, digito caput uno ", {"0xe3": "Sch. Luc. 7.726", "0xfa": "18"}],
+    [["18", "2"], "scalpit: quid credas hunc sibi velle? virum.  ", {"0xe3": "Sch. Luc. 7.726", "0xfa": "18"}],
+    [["19", "1"], "ne triclinarius ", {"0xe3": "Char. GL 1.77K", "0xfa": "19"}],
+    [["21", "t"], [{"text": "INCERTAE SEDIS FRAGMENTA", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "19"}],
+    [["21", "1"], "lingua vino temptantur et pedes. ", {"0xe3": "Sch. Bern. Verg. G. 2.94", "0xfa": "20"}]
+  ]
+}

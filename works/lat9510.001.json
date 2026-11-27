@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat9510.001",
+  "authorCode": "9510",
+  "workCode": "001",
+  "author": "Anonymi Grammatici",
+  "title": "Grammatica",
+  "edition": {
+    "publishedTitle": "Grammaticae Romanae Fragmenta",
+    "editor": "G. Funaioli",
+    "publishedYear": 1907,
+    "sourceEdition": "Grammaticae Romanae Fragmenta, ed. G. Funaioli, 1907",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["11", "t"], [{"text": "EX INCERTIS INCERTORUM LIBRIS", "scopes": [1]}, " "]],
+    [["11", "1"], "cum Pacuvius . . . grandi iam ", {"0xe3": "Gel. N.A. 13.2.2", "0xfa": "1"}],
+    [["11", "2"], "aetate et morbo corporis diutino adfectus Taren‐", {"0xe3": "Gel. N.A. 13.2.2", "0xfa": "1"}],
+    [["11", "3"], "tum ex urbe Roma concessisset, Accius tunc haut ", {"0xe3": "Gel. N.A. 13.2.2", "0xfa": "1"}],
+    [["11", "4"], "parvo iunior proficiscens in Asiam, cum in oppi‐", {"0xe3": "Gel. N.A. 13.2.2", "0xfa": "1"}],
+    [["11", "5"], "dum venisset, devertit ad Pacuvium comiterque ", {"0xe3": "Gel. N.A. 13.2.2", "0xfa": "1"}],
+    [["11", "6"], "invitatus plusculisque ab eo diebus retentus tra‐", {"0xe3": "Gel. N.A. 13.2.2", "0xfa": "1"}],
+    [["11", "7"], "goediam suam, cui Atreus nomen est, desideranti ", {"0xe3": "Gel. N.A. 13.2.2", "0xfa": "1"}],
+    [["11", "8"], "legit. ", {"0xe3": "Gel. N.A. 13.2.2", "0xfa": "1"}],
+    [["11", "9"], "* ", {"0xe3": "Gel. N.A. 13.2.2", "0xfa": "1"}],
+    [["11", "10"], "'ita est . . . uti ", {"0xe3": "Gel. N.A. 13.2.2", "0xfa": "1"}],
+    [["11", "11"], "dicis, neque id me sane paenitet; meliora enim ", {"0xe3": "Gel. N.A. 13.2.2", "0xfa": "1"}],
+    [["11", "12"], "fore spero, quae deinceps scribam. nam quod in ", {"0xe3": "Gel. N.A. 13.2.2", "0xfa": "1"}],
+    [["11", "13"], "pomis, itidem . . . esse aiunt in ingeniis; quae ", {"0xe3": "Gel. N.A. 13.2.2", "0xfa": "1"}],
+    [["11", "14"], "dura et acerba nascuntur, post fiunt mitia et iu‐", {"0xe3": "Gel. N.A. 13.2.2", "0xfa": "1"}],
+    [["11", "15"], "cunda, sed quae gignuntur statim vieta et mollia ", {"0xe3": "Gel. N.A. 13.2.2", "0xfa": "1"}],
+    [["11", "16"], "atque in principio sunt uvida, non matura mox ", {"0xe3": "Gel. N.A. 13.2.2", "0xfa": "1"}],
+    [["11", "17"], "fiunt sed putria. relinquendum igitur visum est ", {"0xe3": "Gel. N.A. 13.2.2", "0xfa": "1"}],
+    [["11", "18"], "in ingenio, quod dies atque aetas mitificet.' ", {"0xe3": "Gel. N.A. 13.2.2", "0xfa": "1"}]
+  ]
+}

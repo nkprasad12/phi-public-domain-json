@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0022.008",
+  "authorCode": "0022",
+  "workCode": "008",
+  "author": "M. Porcius Cato (Cato the Elder)",
+  "title": "De Re Militari",
+  "edition": {
+    "publishedTitle": "M. Catonis praeter Librum De Re Rustica Quae Extant",
+    "editor": "H. Jordan",
+    "publishedYear": 1860,
+    "sourceEdition": "M. Catonis praeter Librum De Re Rustica Quae Extant, ed. H. Jordan, 1860",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "DE RE MILITARI ", "scopes": [1]}]],
+    [["t", "2"], [{"text": "LIBER", "scopes": [1]}, " "]],
+    [["1", "1"], "Scio ego quae scripta sunt si palam proferantur, multos ", {"0xe3": "Plin. Nat. pr.30", "0xfa": "1"}],
+    [["1", "2"], "fore qui uitilitigent, sed ii potissimum qui uerae laudis expertes ", {"0xe3": "Plin. Nat. pr.30", "0xfa": "1"}],
+    [["1", "3"], "sunt. eorum ego orationes siui praeterfluere. ", {"0xe3": "Plin. Nat. pr.30", "0xfa": "1"}],
+    [["2", "1"], "Vt populus sua opera potius ob rem bene gestam coro‐", {"0xe3": "Festus 306M", "0xfa": "2"}],
+    [["2", "2"], "natus supplicatum eat, quam re male gesta coronatus ueneat.  ", {"0xe3": "Festus 306M", "0xfa": "2"}],
+    [["4", "1"], "Magistratus nihil audent imperare, ne quid consul auspici ", {"0xe3": "Festus 214M", "0xfa": "3"}],
+    [["4", "2"], "peremat. ", {"0xe3": "Festus 214M", "0xfa": "3"}],
+    [["6", "1"], "Inde partem equitatus atque ferentarios praedatum misit. ", {"0xe3": "Non. 554M", "0xfa": "4"}],
+    [["9", "1"], "Pedites quattuor agminibus, equites duobus antibus ducas. ", {"0xe3": "Philarg. Verg. G. 2.417", "0xfa": "5"}],
+    [["10", "1"], "Vna depugnatio est fronte longo, quadrato exercitu.  ", {"0xe3": "Veg. mil. 3.20", "0xfa": "6"}],
+    [["11", "1"], "Siue forte opus sit cuneo aut globo aut forcipe aut tur‐", {"0xe3": "Festus 344M", "0xfa": "7"}],
+    [["11", "2"], "ribus aut serra, uti adoriare. ", {"0xe3": "Festus 344M", "0xfa": "7"}],
+    [["12", "1"], "Tertia e castris eductio celeris properaque est. ", {"0xe3": "Festus 253M", "0xfa": "8"}],
+    [["13", "1"], "Satis celeris sis in tempore. ", {"0xe3": "Prisc. GL 2.334K", "0xfa": "9"}],
+    [["14", "1"], "Quam gladiator disciplinosus. ", {"0xe3": "Non. 463M", "0xfa": "10"}]
+  ]
+}

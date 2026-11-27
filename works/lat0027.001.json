@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0027.001",
+  "authorCode": "0027",
+  "workCode": "001",
+  "author": "Lucius Cincius Alimentus",
+  "title": "Grammatica",
+  "edition": {
+    "publishedTitle": "Grammaticae Romanae Fragmenta",
+    "editor": "G. Funaioli",
+    "publishedYear": 1907,
+    "sourceEdition": "Grammaticae Romanae Fragmenta, ed. G. Funaioli, 1907",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "EX HISTORIIS", "scopes": [1]}, " "]],
+    [["1", "1"], "paucis . . . commutatis, ut ad linguam ", {"0xe3": "Mar. Victor. GL 6.23K", "0xfa": "1"}],
+    [["1", "2"], "nostram pervenirent. ", {"0xe3": "Mar. Victor. GL 6.23K", "0xfa": "1"}]
+  ]
+}

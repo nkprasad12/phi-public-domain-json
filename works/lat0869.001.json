@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0869.001",
+  "authorCode": "0869",
+  "workCode": "001",
+  "author": "Marcus Verrius Flaccus",
+  "title": "Etruscarum Rerum Libri",
+  "edition": {
+    "publishedTitle": "Historicorum Romanorum Reliquiae. Vol. 2",
+    "editor": "H. Peter",
+    "publishedYear": 1906,
+    "sourceEdition": "Historicorum Romanorum Reliquiae. Vol. 2, ed. H. Peter, 1906",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "ETRVSCARVM RERVM LIBRI", "scopes": [1]}, " "]],
+    [["1", "1"], "Agylla . . . ab Etruscis ⟨conditoribus scili⟩‐", {"0xe3": "Sch. Veron. Verg. A. 10.183", "0xfa": "1"}],
+    [["1", "2"], "cet nominata est Cisra, quod esset Tiberis Etruscis primus agris ", {"0xe3": "Sch. Veron. Verg. A. 10.183", "0xfa": "1"}],
+    [["1", "3"], "subiectus. omnem enim po . . . lexa Ardea oppidum est Caere ", {"0xe3": "Sch. Veron. Verg. A. 10.183", "0xfa": "1"}],
+    [["1", "4"], "uocitatum. ", {"0xe3": "Sch. Veron. Verg. A. 10.183", "0xfa": "1"}],
+    [["2", "1"], "In Appenninum . . . transgressus Archon Mantuam condidit. ", {"0xe3": "Sch. Veron. Verg. A. 10.200", "0xfa": "2"}]
+  ]
+}

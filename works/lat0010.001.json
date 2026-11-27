@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0010.001",
+  "authorCode": "0010",
+  "workCode": "001",
+  "author": "Marcus Iunius Brutus [iur.]",
+  "title": "Iurisprudentia",
+  "edition": {
+    "publishedTitle": "Iurisprudentiae Anteiustinianae Reliquiae. Vol. 1",
+    "editor": "P. E. Huschke; E. Seckel; B. Kübler",
+    "publishedYear": 1908,
+    "sourceEdition": "Iurisprudentiae Anteiustinianae Reliquiae. Vol. 1, ed. P. E. Huschke; E. Seckel; B. Kübler, 1908",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["1", "t"], [{"text": "DE IVRE CIVILI LIBRI TRES", "scopes": [1]}, " "]],
+    [["1", "1"], "Forte euenit, ut in Priuernati ", {"0xe3": "Cic. de Orat. 2.224", "0xfa": "1"}],
+    [["1", "2"], "essemus ego et Marcus filius. ", {"0xe3": "Cic. de Orat. 2.224", "0xfa": "1"}],
+    [["2", "1"], "In Albano eramus ego et Marcus filius. ", {"0xe3": "Cic. de Orat. 2.224", "0xfa": "2"}],
+    [["3", "1"], "In Tiburti forte assedimus ego et Marcus filius. ", {"0xe3": "Cic. de Orat. 2.224", "0xfa": "3"}]
+  ]
+}

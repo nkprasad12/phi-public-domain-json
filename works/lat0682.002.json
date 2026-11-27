@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0682.002",
+  "authorCode": "0682",
+  "workCode": "002",
+  "author": "Lucius Varius Rufus",
+  "title": "Tragoediae",
+  "edition": {
+    "publishedTitle": "Scaenicae Romanorum Poesis Fragmenta. Vol. 1",
+    "editor": "O. Ribbeck",
+    "publishedYear": 1897,
+    "sourceEdition": "Scaenicae Romanorum Poesis Fragmenta. Vol. 1, ed. O. Ribbeck, 1897",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["1t"], [{"text": "THVESTA", "scopes": [1]}, " "]],
+    [["1"], [{"text": "Atrevs", "scopes": [0], "fonts": [7]}, " iám fero infandíssima, "], {"0xe3": "Quint. Inst. 3.8.45", "0xfa": "1"}],
+    [["2"], "Iam fácere cogor. ", {"0xe3": "Quint. Inst. 3.8.45", "0xfa": "1"}],
+    [["3t"], [{"text": "EX INCERTIS FABVLIS", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "1"}],
+    [["3"], "primum huic ", {"0xe3": "Mar. Victor. GL 6.60K", "0xfa": "2"}],
+    [["4"], "Neruís septem est inténta fides ", {"0xe3": "Mar. Victor. GL 6.60K", "0xfa": "2"}],
+    [["5"], "Variíque apti uocúm moduli ", {"0xe3": "Mar. Victor. GL 6.60K", "0xfa": "2"}],
+    [["5a"], "* ", {"0xe3": "Mar. Victor. GL 6.60K", "0xfa": "2"}],
+    [["6"], "Ad quós mundi resonát canor in ", {"0xe3": "Mar. Victor. GL 6.60K", "0xfa": "2"}],
+    [["7"], "Vestígia se sua uóluentis.  ", {"0xe3": "Mar. Victor. GL 6.60K", "0xfa": "2"}],
+    [["8"], "et fróndosam ", {"0xe3": "Philarg. Verg. Ecl. 2.70", "0xfa": "3"}],
+    [["9"], "Semíputatam queritúr uitem. ", {"0xe3": "Philarg. Verg. Ecl. 2.70", "0xfa": "3"}]
+  ]
+}

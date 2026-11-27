@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1234.007",
+  "authorCode": "1234",
+  "workCode": "007",
+  "author": "Didascaliae et Argum. in Plautum",
+  "title": "Curculio",
+  "edition": {
+    "publishedTitle": "Plauti Comoediae. Vol. 1",
+    "editor": "F. Leo",
+    "publishedYear": 1895,
+    "sourceEdition": "Plauti Comoediae. Vol. 1, ed. F. Leo, 1895",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "argument",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "CVRCVLIO", "scopes": [1]}, " "]],
+    [["ar", "t"], [{"text": "ARGVMENTVM", "scopes": [1]}, " "]],
+    [["ar", "1"], [{"text": "C", "fonts": [1]}, "urculio missu Phaedromi it Cariam, "]],
+    [["ar", "2"], [{"text": "V", "fonts": [1]}, "t petat argentum. ibi eludit anulo "]],
+    [["ar", "3"], [{"text": "R", "fonts": [1]}, "ivalem. scribit atque obsignat litteras. "]],
+    [["ar", "4"], [{"text": "C", "fonts": [1]}, "ognoscit signum Lyco, ubi vidit, militis: "]],
+    [["ar", "5"], [{"text": "V", "fonts": [1]}, "t amicam mittat, pretium lenoni dedit. "]],
+    [["ar", "6"], [{"text": "L", "fonts": [1]}, "yconem miles ac lenonem in ius rapit. "]],
+    [["ar", "7"], [{"text": "I", "fonts": [1]}, "psus sororem, quam peribat, repperit, "]],
+    [["ar", "8"], [{"text": "O", "fonts": [1]}, "ratu cuius Phaedromo nuptum locat. "]]
+  ]
+}

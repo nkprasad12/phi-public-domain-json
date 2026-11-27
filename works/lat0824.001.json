@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0824.001",
+  "authorCode": "0824",
+  "workCode": "001",
+  "author": "Cn. Arulenus Caelius Sabinus",
+  "title": "Iurisprudentia, fragmenta",
+  "edition": {
+    "publishedTitle": "Iurisprudentiae Anteiustinianae Reliquiae. Vol. 1",
+    "editor": "P. E. Huschke; E. Seckel; B. Kübler",
+    "publishedYear": 1908,
+    "sourceEdition": "Iurisprudentiae Anteiustinianae Reliquiae. Vol. 1, ed. P. E. Huschke; E. Seckel; B. Kübler, 1908",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["1", "t"], [{"text": "AD EDICTVM AEDILIVM CVRVLIVM", "scopes": [1]}, " "]],
+    [["1", "1"], "'Morbus est habitus ", {"0xe3": "Gel. N.A. 4.2.3sqq.", "0xfa": "1"}],
+    [["1", "2"], "cuiusque corporis contra naturam, qui usum eius facit ", {"0xe3": "Gel. N.A. 4.2.3sqq.", "0xfa": "1"}],
+    [["1", "3"], "deteriorem'. ", {"0xe3": "Gel. N.A. 4.2.3sqq.", "0xfa": "1"}],
+    [["1", "4"], "* ", {"0xe3": "Gel. N.A. 4.2.3sqq.", "0xfa": "1"}],
+    [["1", "5"], "Balbus autem . . . et atypus uitiosi magis, quam mor‐", {"0xe3": "Gel. N.A. 4.2.3sqq.", "0xfa": "1"}],
+    [["1", "6"], "bosi sunt, et equus mordax aut calcitro uitiosus, non ", {"0xe3": "Gel. N.A. 4.2.3sqq.", "0xfa": "1"}],
+    [["1", "7"], "morbosus est. sed cui morbus est, idem etiam uitiosus ", {"0xe3": "Gel. N.A. 4.2.3sqq.", "0xfa": "1"}],
+    [["1", "8"], "est. neque id tamen contra fit; potest enim, qui ui‐", {"0xe3": "Gel. N.A. 4.2.3sqq.", "0xfa": "1"}],
+    [["1", "9"], "tiosus est, non morbosus esse. quam ob rem cum de ", {"0xe3": "Gel. N.A. 4.2.3sqq.", "0xfa": "1"}],
+    [["1", "10"], "homine morboso agetur, aeque . . . ita dicetur: ", {"0xe3": "Gel. N.A. 4.2.3sqq.", "0xfa": "1"}],
+    [["1", "11"], ["'", {"text": "qvanto ob id vitivm minoris erit", "fonts": [7]}, ".' "], {"0xe3": "Gel. N.A. 4.2.3sqq.", "0xfa": "1"}],
+    [["2", "1"], "sicuti . . . antiquitus mancipia iure belli ", {"0xe3": "Gel. N.A. 6.4.3", "0xfa": "2"}],
+    [["2", "2"], "capta coronis induta ueniebant et idcirco dicebantur ", {"0xe3": "Gel. N.A. 6.4.3", "0xfa": "2"}],
+    [["2", "3"], "sub corona uenire. namque ut ea corona signum erat ", {"0xe3": "Gel. N.A. 6.4.3", "0xfa": "2"}],
+    [["2", "4"], "captiuorum uenalium, ita pilleus impositus demonstra‐", {"0xe3": "Gel. N.A. 6.4.3", "0xfa": "2"}],
+    [["2", "5"], "bat eiusmodi seruos uenumdari, quorum nomine emptori ", {"0xe3": "Gel. N.A. 6.4.3", "0xfa": "2"}],
+    [["2", "6"], "uenditor nihil praestaret. ", {"0xe3": "Gel. N.A. 6.4.3", "0xfa": "2"}]
+  ]
+}

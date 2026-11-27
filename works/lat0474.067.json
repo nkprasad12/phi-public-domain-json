@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0474.067",
+  "authorCode": "0474",
+  "workCode": "067",
+  "author": "M. Tullius Cicero",
+  "title": "De Iure Civ. in Artem Redig.",
+  "edition": {
+    "publishedTitle": "Iurisprudentiae Anteiustinianae Reliquiae. Vol. 1",
+    "editor": "P. E. Huschke; E. Seckel; B. Kübler",
+    "publishedYear": 1908,
+    "sourceEdition": "Iurisprudentiae Anteiustinianae Reliquiae. Vol. 1, ed. P. E. Huschke; E. Seckel; B. Kübler, 1908",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["1", "t"], [{"text": "DE IVRE CIVILI IN ARTEM REDIGENDO", "scopes": [1]}, " "]],
+    [["1", "1"], "Nec uero scientia iuris maioribus suis Q. Aelius Tubero ", {"0xe3": "Gel. N.A. 1.22.7", "0xfa": "1"}],
+    [["1", "2"], "defuit, doctrina etiam superfuit. ", {"0xe3": "Gel. N.A. 1.22.7", "0xfa": "1"}],
+    [["2", "1"], "Aliquo excellente ac nobile uiro. ", {"0xe3": "Char. GL 1.138K", "0xfa": "2"}]
+  ]
+}

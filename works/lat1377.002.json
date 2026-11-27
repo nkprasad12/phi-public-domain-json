@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1377.002",
+  "authorCode": "1377",
+  "workCode": "002",
+  "author": "Fragmenta Bobiensia",
+  "title": "De Accentibus",
+  "edition": {
+    "publishedTitle": "Grammatici Latini ex Recensione Henrici Keilii. Vol. 7",
+    "editor": "H. Keil",
+    "publishedYear": 1880,
+    "sourceEdition": "Grammatici Latini ex Recensione Henrici Keilii. Vol. 7, ed. H. Keil, 1880",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "page",
+    "line"
+  ],
+  "lines": [
+    [["539", "t"], [{"text": "DE ACCENTIBVS", "scopes": [1]}, " "]],
+    [["539", "17"], "Accentus Graeci prosodian appellant. triplex autem est: aut enim "],
+    [["539", "18"], "acutus est, quem oxian dicunt, aut gravis, quem barian, aut circumflexus, "],
+    [["539", "19"], "quem perispomenon. omnia igitur nomina sive verba sive quae alia pars "],
+    [["539", "20"], "orationis fuerit, hanc rationem enuntiationis recipient. monosyllaba aliquid "],
+    [["539", "21"], "significantia, si fuerint natura longa, id est produci potuerint, circumflexa "],
+    [["539", "22"], "voce efferuntur, ut spês flôs môs rôs; si positione longa fuerint aut certe "],
+    [["539", "23"], "brevia, acuta voce pronuntiabuntur, ut [non] néc quís quíd híc núx. in "],
+    [["539", "24"], "disyllabis autem, si prima [loco] producta fuerit syllaba, habebit in se "],
+    [["539", "25"], "circumflexum accentum, ⟨ut⟩ Rôma rhêtor brûma vîta prîma. si vero prima "],
+    [["539", "26"], "syllaba positione longa fuerit aut brevis, acutum tonum in prima reperies, "],
+    [["539", "27"], "ut cánto cóndo cúrro sálto pínna sécta. sed ne opponi nobis a nimium  "],
+    [["540", "1"], "diligentioribus illa possint, quae acuta syllaba novissima efferuntur, ut "],
+    [["540", "2"], "cochlís Dryás Thyás, illud est respondendum, omnia verba peregrina "],
+    [["540", "3"], "secundum suam positionem, quomodo lecta sunt, ita enuntiari debere. "],
+    [["540", "4"], "nam cum in nostram consuetudinem transeunt, rationi nostrae quoque * * * "],
+    [["540", "5"], "ceterum nullum est verbum sive disyllabum sive trium pluriumve sylla‐"],
+    [["540", "6"], "barum quod novissima syllaba acute enuntietur. super istud de trisyllabis "],
+    [["540", "7"], "dicamus, in quibus haec erit observatio: si media syllaba positione longa "],
+    [["540", "8"], "fuerit, acuto tono enuntiabitur, ut Metéllus cancélli lanístae fenéstrae. "],
+    [["540", "9"], "explicit de accentibus. "]
+  ]
+}

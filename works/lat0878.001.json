@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0878.001",
+  "authorCode": "0878",
+  "workCode": "001",
+  "author": "Gaius Asinius Gallus",
+  "title": "carmen",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["1"], "Qui 'caput ad laevam' didicit, glossemata nobis ", {"0xe3": "Suet. Gram. et Rhet. 22.3"}],
+    [["2"], "praecipit: os nullum vel potius pugilis. ", {"0xe3": "Suet. Gram. et Rhet. 22.3"}]
+  ]
+}

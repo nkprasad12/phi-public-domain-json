@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0703.001",
+  "authorCode": "0703",
+  "workCode": "001",
+  "author": "Arbonius Silo",
+  "title": "carmen",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "verse"
+  ],
+  "lines": [
+    [["1"], "Ite agite, ⟨o⟩ Danai, magnum paeana canentes, ", {"0xe3": "Sen. Suas. 2.19"}],
+    [["2"], "ite triumphantes: belli mora concidit Hector. ", {"0xe3": "Sen. Suas. 2.19"}]
+  ]
+}

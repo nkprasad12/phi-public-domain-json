@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat1234.019",
+  "authorCode": "1234",
+  "workCode": "019",
+  "author": "Didascaliae et Argum. in Plautum",
+  "title": "Truculentus",
+  "edition": {
+    "publishedTitle": "Plauti Comoediae. Vol. 2",
+    "editor": "F. Leo",
+    "publishedYear": 1896,
+    "sourceEdition": "Plauti Comoediae. Vol. 2, ed. F. Leo, 1896",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "argument",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "TRVCVLENTVS", "scopes": [1]}, " "]],
+    [["ar", "t"], [{"text": "ARGVMENTVM", "scopes": [1]}, " "]],
+    [["ar", "1"], [{"text": "T", "fonts": [1]}, "res unam pereunt adulescentes mulierem, "]],
+    [["ar", "2"], [{"text": "R", "fonts": [1]}, "ure unus, alter urbe, peregre tertius; "]],
+    [["ar", "3"], [{"text": "V", "fonts": [1]}, "tque ista ingenti militem tangat bolo, "]],
+    [["ar", "4"], [{"text": "C", "fonts": [1]}, "lam sibi supposuit clandestino éditum. "]],
+    [["ar", "5"], [{"text": "V", "fonts": [1]}, "i magna servos est ac trucibus moribus, "]],
+    [["ar", "6"], [{"text": "L", "fonts": [1]}, "upae ni rapiant domini parsimoniam; "]],
+    [["ar", "7"], [{"text": "E", "fonts": [1]}, "t is tamen mollitur. miles advenit "]],
+    [["ar", "8"], [{"text": "N", "fonts": [1]}, "atique causa dat propensa munera. "]],
+    [["ar", "9"], [{"text": "T", "fonts": [1]}, "andem compressae pater cognoscit omnia, "]],
+    [["ar", "10"], [{"text": "V", "fonts": [1]}, "tque illam ducat qui vitiarat convenit, "]],
+    [["ar", "11"], [{"text": "S", "fonts": [1]}, "uomque is repetit a meretrice subditum. "]]
+  ]
+}

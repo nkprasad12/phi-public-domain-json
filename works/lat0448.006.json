@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0448.006",
+  "authorCode": "0448",
+  "workCode": "006",
+  "author": "C. Iulius Caesar",
+  "title": "Carmina",
+  "edition": {
+    "publishedTitle": "C. Iuli Caesaris Commentarii. Vol. 3",
+    "editor": "A. Klotz",
+    "publishedYear": 1927,
+    "sourceEdition": "C. Iuli Caesaris Commentarii. Vol. 3, ed. A. Klotz, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "CARMINA ET PROLUSIONES ", "scopes": [1]}]],
+    [["t", "2"], [{"text": "FRAGMENTA", "scopes": [1]}, " "]],
+    [["1", "1"], "tu quoque, tu in summis, o dimidiate Menander, ", {"0xe3": "Suet. Poet. 11", "0xfa": "1"}],
+    [["1", "2"], "poneris, et merito, puri sermonis amator. ", {"0xe3": "Suet. Poet. 11", "0xfa": "1"}],
+    [["1", "3"], "lenibus atque utinam scriptis adiuncta foret vis, ", {"0xe3": "Suet. Poet. 11", "0xfa": "1"}],
+    [["1", "4"], "comica ut aequato virtus polleret honore ", {"0xe3": "Suet. Poet. 11", "0xfa": "1"}],
+    [["1", "5"], "cum Graecis neve hac despectus parte iaceres! ", {"0xe3": "Suet. Poet. 11", "0xfa": "1"}],
+    [["1", "6"], "unum hoc maceror ac doleo tibi deesse, Terenti. ", {"0xe3": "Suet. Poet. 11", "0xfa": "1"}],
+    [["2", "1"], "corpusque suavi telino unguimus. ", {"0xe3": "Isid., Orig. 4.12.7", "0xfa": "2"}],
+    [["3", "1"], "luta ", {"0xe3": "Caper GL 7.101K", "0xfa": "3"}],
+    [["4", "1"], "cinis ", {"0xe3": "Non. 198M", "0xfa": "4"}]
+  ]
+}

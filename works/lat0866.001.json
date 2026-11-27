@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0866.001",
+  "authorCode": "0866",
+  "workCode": "001",
+  "author": "Fenestella",
+  "title": "Annales",
+  "edition": {
+    "publishedTitle": "Historicorum Romanorum Reliquiae. Vol. 2",
+    "editor": "H. Peter",
+    "publishedYear": 1906,
+    "sourceEdition": "Historicorum Romanorum Reliquiae. Vol. 2, ed. H. Peter, 1906",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["1", "t"], [{"text": "ANNALES", "scopes": [1]}, " "]],
+    [["1", "1"], "Et quaedam extra praesente †exuis, quaedam absente proiecissem. ", {"0xe3": "Non. 154M", "0xfa": "1"}],
+    [["2", "1"], "Fascem pectoralis reticulus . . . ", {"0xe3": "Non. 221M", "0xfa": "2"}],
+    [["11", "1"], "Sequebantur eum diem Saturnalia. ", {"0xe3": "Macr. Sat. 1.10.5", "0xfa": "3"}],
+    [["11", "2"], "* ", {"0xe3": "Macr. Sat. 1.10.5", "0xfa": "3"}],
+    [["11", "3"], "Postero autem die, qui fuit tertius decimus kalendarum Ianuariarum, Liciniam ", {"0xe3": "Macr. Sat. 1.10.5", "0xfa": "3"}],
+    [["11", "4"], "uirginem, ut causam diceret, iussam. ", {"0xe3": "Macr. Sat. 1.10.5", "0xfa": "3"}],
+    [["21", "1"], "Itaque ut magistratum tribuni inierunt, C. Cato, turbulentus adu‐", {"0xe3": "Non. 385M", "0xfa": "4"}],
+    [["21", "2"], "lescens et audax nec imparatus ad dicendum, contionibus assiduis ", {"0xe3": "Non. 385M", "0xfa": "4"}],
+    [["21", "3"], "inuidiam et Ptolomaeo simul, qui iam profectus ex urbe erat, et ", {"0xe3": "Non. 385M", "0xfa": "4"}],
+    [["21", "4"], "Publio Lentulo consuli, paranti iam iter, cogitare secundo quidem ", {"0xe3": "Non. 385M", "0xfa": "4"}],
+    [["21", "5"], "populi rumore coepit. ", {"0xe3": "Non. 385M", "0xfa": "4"}],
+    [["27", "1"], "tripatinium . . . appella‐", {"0xe3": "Plin. Nat. 35.162", "0xfa": "5"}],
+    [["27", "2"], "batur summa cenarum lautitia: una erat murenarum, altera lupo‐", {"0xe3": "Plin. Nat. 35.162", "0xfa": "5"}],
+    [["27", "3"], "rum, tertia mixti piscis, inclinatis iam scilicet moribus, ut tamen ", {"0xe3": "Plin. Nat. 35.162", "0xfa": "5"}],
+    [["27", "4"], "eos praeferre Graeciae etiam philosophis possimus, si quidem in ", {"0xe3": "Plin. Nat. 35.162", "0xfa": "5"}],
+    [["27", "5"], "Aristotelis heredum auctione septuaginta patinas uenisse traditur. ", {"0xe3": "Plin. Nat. 35.162", "0xfa": "5"}],
+    [["29", "1"], "Frustratus igitur a spe, deuictus in castra se recepit. ", {"0xe3": "Prisc. GL 2.386K", "0xfa": "6"}],
+    [["30", "t"], [{"text": "EPITOMAE", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "6"}],
+    [["30", "1"], "Quem ad modum Caesar ", {"0xe3": "Diom. GL 1.365K", "0xfa": "7"}],
+    [["30", "2"], "a piratis captus sit utque eos ipse postea ceperit et decollauerit. ", {"0xe3": "Diom. GL 1.365K", "0xfa": "7"}]
+  ]
+}

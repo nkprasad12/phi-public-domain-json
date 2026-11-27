@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0528.001",
+  "authorCode": "0528",
+  "workCode": "001",
+  "author": "Granius Flaccus",
+  "title": "Iurisprudentia",
+  "edition": {
+    "publishedTitle": "Iurisprudentiae Anteiustinianae Reliquiae. Vol. 1",
+    "editor": "P. E. Huschke; E. Seckel; B. Kübler",
+    "publishedYear": 1908,
+    "sourceEdition": "Iurisprudentiae Anteiustinianae Reliquiae. Vol. 1, ed. P. E. Huschke; E. Seckel; B. Kübler, 1908",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["1", "t"], [{"text": "DE INDIGITAMENTIS", "scopes": [1]}, " "]],
+    [["1", "1"], "Genium . . . Larem ", {"0xe3": "Censorinus D.N. 3.2", "0xfa": "1"}],
+    [["4", "1"], "Nouensiles ", {"0xe3": "Arnob. 3.38", "0xfa": "2"}],
+    [["5", "1"], "Conserentis ", {"0xe3": "Arnob. 5.18", "0xfa": "3"}],
+    [["6", "1"], "ricae . . . riculae ", {"0xe3": "Fest. 277M", "0xfa": "4"}],
+    [["8", "t"], [{"text": "DE IVRE PAPIRIANO", "scopes": [1]}, " "], {"0xe3": "", "0xfa": "4"}],
+    [["8", "1"], "Ut in templo . . . Iunonis Populoniae augusta mensa ", {"0xe3": "Macr. Sat. 3.11.5", "0xfa": "5"}],
+    [["8", "2"], "est. namque in fanis alia uasorum sunt et sacrae ", {"0xe3": "Macr. Sat. 3.11.5", "0xfa": "5"}],
+    [["8", "3"], "supellectilis, alia ornamentorum. quae uasorum sunt, ", {"0xe3": "Macr. Sat. 3.11.5", "0xfa": "5"}],
+    [["8", "4"], "instrumenti instar habent, quibus semper sacrificia ", {"0xe3": "Macr. Sat. 3.11.5", "0xfa": "5"}],
+    [["8", "5"], "conficiuntur. quarum rerum principem locum obtinet ", {"0xe3": "Macr. Sat. 3.11.5", "0xfa": "5"}],
+    [["8", "6"], "mensa, in qua epulae libationesque et stipes reponun‐", {"0xe3": "Macr. Sat. 3.11.5", "0xfa": "5"}],
+    [["8", "7"], "tur. ornamenta uero sunt clipei, coronae et huiusce‐", {"0xe3": "Macr. Sat. 3.11.5", "0xfa": "5"}],
+    [["8", "8"], "modi donaria. neque enim donaria dedicantur eo tem‐", {"0xe3": "Macr. Sat. 3.11.5", "0xfa": "5"}],
+    [["8", "9"], "pore, quo delubra sacrantur; at uero mensa arulaeque ", {"0xe3": "Macr. Sat. 3.11.5", "0xfa": "5"}],
+    [["8", "10"], "eodem die, quo aedes ipsae, dedicari solent. unde ", {"0xe3": "Macr. Sat. 3.11.5", "0xfa": "5"}],
+    [["8", "11"], "mensa hoc ritu dedicata in templo arae usum et reli‐", {"0xe3": "Macr. Sat. 3.11.5", "0xfa": "5"}],
+    [["8", "12"], "gionem obtinet puluinaris. ", {"0xe3": "Macr. Sat. 3.11.5", "0xfa": "5"}]
+  ]
+}

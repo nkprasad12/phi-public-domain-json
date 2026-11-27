@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat9500.022",
+  "authorCode": "9500",
+  "workCode": "022",
+  "author": "Anonymi Epici et Lyrici",
+  "title": "Versus populares in Tiberium et Germanicum",
+  "edition": {
+    "publishedTitle": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium",
+    "editor": "W. Morel",
+    "publishedYear": 1927,
+    "sourceEdition": "Fragmenta Poetarum Latinorum Epicorum et Lyricorum praeter Ennium et Lucilium, ed. W. Morel, 1927",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "verse"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "VERSUS POPULARES IN TIBERIUM ET ", "scopes": [1]}]],
+    [["t", "2"], [{"text": "GERMANICUM", "scopes": [1]}, " "]],
+    [["1", "1"], "Asper et inmitis, breviter vis omnia dicam? ", {"0xe3": "Suet. Tib. 59", "0xfa": "1"}],
+    [["1", "2"], "Dispeream si te mater amare potest. ", {"0xe3": "Suet. Tib. 59", "0xfa": "1"}],
+    [["2", "1"], "Non es eques—Quare?—Non sunt tibi milia centum— ", {"0xe3": "Suet. Tib. 59", "0xfa": "2"}],
+    [["2", "2"], "Omnia si quaeras, et Rhodus exilium est. ", {"0xe3": "Suet. Tib. 59", "0xfa": "2"}],
+    [["3", "1"], "Aurea mutasti Saturni saecula, Caesar, ", {"0xe3": "Suet. Tib. 59", "0xfa": "3"}],
+    [["3", "2"], "incolumi nam te ferrea semper erunt. ", {"0xe3": "Suet. Tib. 59", "0xfa": "3"}],
+    [["4", "1"], "Fastidit vinum quia iam sitit iste cruorem: ", {"0xe3": "Suet. Tib. 59", "0xfa": "4"}],
+    [["4", "2"], "tam bibit hunc avide quam bibit ante merum. ", {"0xe3": "Suet. Tib. 59", "0xfa": "4"}],
+    [["5", "1"], "Aspice felicem sibi, non tibi, Romule, Sullam ", {"0xe3": "Suet. Tib. 59", "0xfa": "5"}],
+    [["5", "2"], "et Marium, si vis, aspice, sed reducem, ", {"0xe3": "Suet. Tib. 59", "0xfa": "5"}],
+    [["5", "3"], "nec non Antoni civilia bella moventis ", {"0xe3": "Suet. Tib. 59", "0xfa": "5"}],
+    [["5", "4"], "non semel infectas aspice caede manus ", {"0xe3": "Suet. Tib. 59", "0xfa": "5"}],
+    [["5", "5"], "et dic: Roma perit! regnavit sanguine multo ", {"0xe3": "Suet. Tib. 59", "0xfa": "5"}],
+    [["5", "6"], "ad regnum quisquis venit ab exilio. ", {"0xe3": "Suet. Tib. 59", "0xfa": "5"}],
+    [["6", "1"], "Salva Roma, salva patria: salvus est Germanicus.  ", {"0xe3": "Suet. Cal. 6", "0xfa": "6"}]
+  ]
+}

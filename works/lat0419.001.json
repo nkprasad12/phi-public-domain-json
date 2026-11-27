@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0419.001",
+  "authorCode": "0419",
+  "workCode": "001",
+  "author": "Lucius Orbilius Pupillus",
+  "title": "Grammatica",
+  "edition": {
+    "publishedTitle": "Grammaticae Romanae Fragmenta",
+    "editor": "G. Funaioli",
+    "publishedYear": 1907,
+    "sourceEdition": "Grammaticae Romanae Fragmenta, ed. G. Funaioli, 1907",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["1", "t"], [{"text": "INCERTAE SEDIS FRAGMENTA", "scopes": [1]}, " "]],
+    [["1", "1"], "criminatorem . . . criminantem ", {"0xe3": "Isid. Diff. 1.86", "0xfa": "1"}],
+    [["2", "1"], "litteratum . . . litteratorem ", {"0xe3": "Suet. Gram. et Rhet. 4.5", "0xfa": "2"}],
+    [["3", "1"], "quae vix ab hominibus consequi possunt ", {"0xe3": "Prisc. GL 2.381K", "0xfa": "3"}]
+  ]
+}

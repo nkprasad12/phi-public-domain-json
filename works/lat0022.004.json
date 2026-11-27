@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 2,
+  "layer": "work",
+  "workId": "phi-json-lat0022.004",
+  "authorCode": "0022",
+  "workCode": "004",
+  "author": "M. Porcius Cato (Cato the Elder)",
+  "title": "Epistulae",
+  "edition": {
+    "publishedTitle": "M. Catonis praeter Librum De Re Rustica Quae Extant",
+    "editor": "H. Jordan",
+    "publishedYear": 1860,
+    "sourceEdition": "M. Catonis praeter Librum De Re Rustica Quae Extant, ed. H. Jordan, 1860",
+    "pdStatus": "PD_STRICT"
+  },
+  "idtLevels": [
+    "fragment",
+    "line"
+  ],
+  "lines": [
+    [["t", "1"], [{"text": "EPISTVLAE", "scopes": [1]}, " "]],
+    [["1", "1"], "Quia saepe utiles uidentur praedonuli.  ", {"0xe3": "Festus 242M", "0xfa": "1"}],
+    [["2", "1"], ". . . . . . mansues ad . . . ", {"0xe3": "Festus 154M", "0xfa": "2"}],
+    [["5", "1"], "†Interempto praestari. ", {"0xe3": "Diom. GL 1.366K", "0xfa": "3"}]
+  ]
+}
