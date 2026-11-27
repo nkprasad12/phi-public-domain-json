@@ -514,7 +514,7 @@ class TestExtractRaw(unittest.TestCase):
                 _id_inc(0x8),
                 b" ",
                 _id_inc(0x8),
-                b"&1L. Accius&. praetextae (ed. Ribbeck, 1897). {10400.002}1 ",
+                b"&1L. Accius&. praetextae (ed. Ribbeck, 1897). {1 0400.002}1 ",
                 b"\xf0\xfe\x00",
             ]
         )
