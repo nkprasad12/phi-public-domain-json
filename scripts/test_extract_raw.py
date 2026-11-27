@@ -498,6 +498,34 @@ class TestExtractRaw(unittest.TestCase):
         with self.assertRaises(ValueError):
             extract_raw.load_raw_bibliography(cd2, {"0684.001"}, pb_txt)
 
+    def test_raw_bib_handles_beta_code_escapes_around_work_id(self):
+        import pybycus.txt as pb_txt
+
+        # Real LAT9999.TXT wraps author/work/ID fields with Beta Code font escapes
+        # like &1Ablabius&. and trailing & / {1} escapes around the work ID.
+        bib = b"".join(
+            [
+                _id_escape_cstring(0x80, "9999"),
+                _id_escape_cstring(0x81, "001"),
+                _id_literal(0x8, 1),
+                b"&1Ablabius&. &3epigramma& (Morel, 1927). ",
+                _id_inc(0x8),
+                b"& 2000.001& ",
+                _id_inc(0x8),
+                b" ",
+                _id_inc(0x8),
+                b"&1L. Accius&. praetextae (ed. Ribbeck, 1897). {10400.002}1 ",
+                b"\xf0\xfe\x00",
+            ]
+        )
+        self._write_cd_file("LAT9999.TXT", bib)
+        cd = extract_raw.CdDirectory(self.cd_dir)
+        out = extract_raw.load_raw_bibliography(cd, {"2000.001"}, pb_txt)
+        self.assertEqual(
+            out,
+            {"2000.001": "&1Ablabius&. &3epigramma& (Morel, 1927). & 2000.001&"},
+        )
+
 
 class TestRealAllowlistIntegrity(unittest.TestCase):
     def test_real_allowlist_counts_and_invariants(self):

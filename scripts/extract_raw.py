@@ -53,11 +53,12 @@ def _import_pybycus(pybycus_dir=None):
         resolved = str(Path(pybycus_dir).resolve())
         if resolved not in sys.path:
             sys.path.insert(0, resolved)
+    import pybycus.beta as pb_beta
     import pybycus.file as pb_file
     import pybycus.idt as pb_idt
     import pybycus.txt as pb_txt
 
-    return pb_file, pb_idt, pb_txt
+    return pb_file, pb_idt, pb_txt, pb_beta
 
 
 def _detect_pybycus_commit(pybycus_dir=None, pb_file=None):
@@ -209,12 +210,16 @@ class CdDirectory:
             return None
 
 
-def load_raw_bibliography(cd, allowed_work_keys, pb_txt, *, allow_missing_bib=False):
+def load_raw_bibliography(
+    cd, allowed_work_keys, pb_txt, pb_beta=None, *, allow_missing_bib=False
+):
     """Read LAT9999.TXT in raw mode (decode=False) and return ONLY allowlisted rawBib entries.
 
-    Closes each block on a line ending with a work ID (AAAA.WWW), asserts
-    exactly one work ID per block and zero duplicate IDs across the file, and
-    joins raw lines without collapsing whitespace.
+    Uses pybycus.beta.convert() solely to detect blank separator lines and
+    closing work IDs (handling Beta Code font/scope escapes like `&1...&` that
+    wrap or abut bibliography fields), while storing the untouched raw Beta
+    Code lines verbatim as `rawBib`. Asserts exactly one work ID per block and
+    zero duplicate IDs across the file.
     """
     if allow_missing_bib:
         bib_path = cd.resolve_optional("LAT9999.TXT")
@@ -223,30 +228,37 @@ def load_raw_bibliography(cd, allowed_work_keys, pb_txt, *, allow_missing_bib=Fa
     else:
         bib_path = cd.resolve("LAT9999.TXT")
 
+    if pb_beta is None:
+        import pybycus.beta as pb_beta
+
     records = pb_txt.content(str(bib_path), decode=False)
-    cur_block = []
+    cur_raw = []
+    cur_decoded = []
     seen_all_ids = set()
     raw_bib_by_key = {}
 
     for _rec_id, raw_line in records:
-        stripped_fmt = re.sub(r"@\d*", "", raw_line)
-        if not stripped_fmt.strip():
-            if cur_block:
+        decoded_line = pb_beta.convert(raw_line)
+        if not decoded_line.strip():
+            if cur_raw:
                 raise ValueError(
                     f"Malformed LAT9999.TXT: blank/separator line before closing ID "
-                    f"in block {cur_block!r}"
+                    f"in block {cur_raw!r}"
                 )
             continue
 
-        cur_block.append(raw_line)
-        if _BIB_ID_END_RE.search(stripped_fmt):
-            blk = "".join(cur_block).rstrip()
-            cur_block = []
-            ids = _WORK_ID_RE.findall(blk)
+        cur_raw.append(raw_line)
+        cur_decoded.append(decoded_line)
+        if _BIB_ID_END_RE.search(decoded_line):
+            raw_blk = "".join(cur_raw).rstrip()
+            decoded_blk = "".join(cur_decoded).rstrip()
+            cur_raw = []
+            cur_decoded = []
+            ids = _WORK_ID_RE.findall(decoded_blk)
             if len(ids) != 1:
                 raise ValueError(
                     f"Malformed LAT9999.TXT: expected exactly 1 work ID in block, "
-                    f"found {ids}: {blk!r}"
+                    f"found {ids}: {raw_blk!r}"
                 )
             pid = ids[0]
             if pid in seen_all_ids:
@@ -255,11 +267,11 @@ def load_raw_bibliography(cd, allowed_work_keys, pb_txt, *, allow_missing_bib=Fa
                 )
             seen_all_ids.add(pid)
             if pid in allowed_work_keys:
-                raw_bib_by_key[pid] = blk
+                raw_bib_by_key[pid] = raw_blk
 
-    if cur_block:
+    if cur_raw:
         raise ValueError(
-            f"Malformed LAT9999.TXT: trailing unclosed bibliography block {cur_block!r}"
+            f"Malformed LAT9999.TXT: trailing unclosed bibliography block {cur_raw!r}"
         )
 
     return raw_bib_by_key
@@ -454,7 +466,7 @@ def run_extraction(
             "manifest.json; pass an explicit --manifest path"
         )
 
-    pb_file, pb_idt, pb_txt = _import_pybycus(pybycus_dir)
+    pb_file, pb_idt, pb_txt, pb_beta = _import_pybycus(pybycus_dir)
     pybycus_commit = _detect_pybycus_commit(pybycus_dir, pb_file)
 
     with open(allowlist_path, encoding="utf-8") as f:
@@ -473,6 +485,7 @@ def run_extraction(
         cd,
         allowed_work_keys,
         pb_txt,
+        pb_beta,
         allow_missing_bib=allow_missing_bib,
     )
 
