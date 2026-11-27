@@ -1,0 +1,4297 @@
+{
+  "schemaVersion": 2,
+  "extractedAt": "2026-11-27T22:58:28Z",
+  "pybycusCommit": "dd086fb48df822f1f780da66a63464e6676b73c7",
+  "flags": {
+    "strictOnly": true,
+    "includeReprints": false,
+    "includeInlineQuoted": false,
+    "allowMissingBib": false
+  },
+  "workCount": 396,
+  "totalLines": 128457,
+  "stats": {
+    "pdStrictCount": 396,
+    "pdReprintCount": 0,
+    "rawBibMatchedCount": 396,
+    "rawBibMissingIds": [],
+    "documentWorkCount": 0,
+    "descriptorLineCount": 17983,
+    "descriptorKeysSeen": [
+      "0xe3",
+      "0xfa"
+    ],
+    "droppedConstantLevels": {}
+  },
+  "works": [
+    {
+      "workId": "phi-json-lat0004.001",
+      "authorCode": "0004",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 5,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0005.001",
+      "authorCode": "0005",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 11,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0007.001",
+      "authorCode": "0007",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 4,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0010.001",
+      "authorCode": "0010",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 5,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0013.001",
+      "authorCode": "0013",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 341,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0016.001",
+      "authorCode": "0016",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 36,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0022.003",
+      "authorCode": "0022",
+      "workCode": "003",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 18,
+      "idtLevels": [
+        "dictum",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0022.004",
+      "authorCode": "0022",
+      "workCode": "004",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 4,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0022.005",
+      "authorCode": "0022",
+      "workCode": "005",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 13,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0022.006",
+      "authorCode": "0022",
+      "workCode": "006",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 75,
+      "idtLevels": [
+        "work",
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0022.007",
+      "authorCode": "0022",
+      "workCode": "007",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 5,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0022.008",
+      "authorCode": "0022",
+      "workCode": "008",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 17,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0022.009",
+      "authorCode": "0022",
+      "workCode": "009",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 11,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0022.011",
+      "authorCode": "0022",
+      "workCode": "011",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 210,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0022.012",
+      "authorCode": "0022",
+      "workCode": "012",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 3,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0027.001",
+      "authorCode": "0027",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 3,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0028.001",
+      "authorCode": "0028",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 63,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0043.002",
+      "authorCode": "0043",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 7,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0043.003",
+      "authorCode": "0043",
+      "workCode": "003",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 9,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0043.004",
+      "authorCode": "0043",
+      "workCode": "004",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 40,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0043.006",
+      "authorCode": "0043",
+      "workCode": "006",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 155,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0043.007",
+      "authorCode": "0043",
+      "workCode": "007",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 54,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0046.001",
+      "authorCode": "0046",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 4,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0058.001",
+      "authorCode": "0058",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 6,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0061.001",
+      "authorCode": "0061",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 7,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0061.002",
+      "authorCode": "0061",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 20,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0064.001",
+      "authorCode": "0064",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 10,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0070.001",
+      "authorCode": "0070",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 23,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0076.001",
+      "authorCode": "0076",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 46,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0079.001",
+      "authorCode": "0079",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 15,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0091.001",
+      "authorCode": "0091",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 3,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0094.001",
+      "authorCode": "0094",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 71,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0094.002",
+      "authorCode": "0094",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 51,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0094.003",
+      "authorCode": "0094",
+      "workCode": "003",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 12,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0097.001",
+      "authorCode": "0097",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 1373,
+      "idtLevels": [
+        "satire",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0100.001",
+      "authorCode": "0100",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 3,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0103.001",
+      "authorCode": "0103",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 4,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0106.001",
+      "authorCode": "0106",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 2,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0112.001",
+      "authorCode": "0112",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 83,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0112.002",
+      "authorCode": "0112",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 10,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0112.003",
+      "authorCode": "0112",
+      "workCode": "003",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 187,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0112.004",
+      "authorCode": "0112",
+      "workCode": "004",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 11,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0112.005",
+      "authorCode": "0112",
+      "workCode": "005",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 69,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0112.007",
+      "authorCode": "0112",
+      "workCode": "007",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 2,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0116.001",
+      "authorCode": "0116",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 5,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0116.002",
+      "authorCode": "0116",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 447,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0117.001",
+      "authorCode": "0117",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 5,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0119.021",
+      "authorCode": "0119",
+      "workCode": "021",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 126,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0119.022",
+      "authorCode": "0119",
+      "workCode": "022",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 247,
+      "idtLevels": [
+        "play",
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0122.001",
+      "authorCode": "0122",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 2,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0125.001",
+      "authorCode": "0125",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 2,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0137.001",
+      "authorCode": "0137",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 194,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0143.001",
+      "authorCode": "0143",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 7,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0146.001",
+      "authorCode": "0146",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 234,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0149.001",
+      "authorCode": "0149",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 17,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0300.001",
+      "authorCode": "0300",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 42,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0303.001",
+      "authorCode": "0303",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 32,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0312.001",
+      "authorCode": "0312",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 2,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0315.001",
+      "authorCode": "0315",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 24,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0321.001",
+      "authorCode": "0321",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 22,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0327.001",
+      "authorCode": "0327",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 77,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0330.001",
+      "authorCode": "0330",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 21,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0400.001",
+      "authorCode": "0400",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 61,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0400.002",
+      "authorCode": "0400",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 43,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0400.003",
+      "authorCode": "0400",
+      "workCode": "003",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 744,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0401.001",
+      "authorCode": "0401",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 6,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0402.001",
+      "authorCode": "0402",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 11,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0404.001",
+      "authorCode": "0404",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 478,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0405.001",
+      "authorCode": "0405",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 2,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0406.002",
+      "authorCode": "0406",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 9,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0409.001",
+      "authorCode": "0409",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 6,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0410.001",
+      "authorCode": "0410",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 1,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0412.001",
+      "authorCode": "0412",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 2,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0413.001",
+      "authorCode": "0413",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 32,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0413.002",
+      "authorCode": "0413",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 2,
+      "idtLevels": [
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0414.001",
+      "authorCode": "0414",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 10,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0416.001",
+      "authorCode": "0416",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 18,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0418.001",
+      "authorCode": "0418",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 2,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0418.002",
+      "authorCode": "0418",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 35,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0419.001",
+      "authorCode": "0419",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 4,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0420.001",
+      "authorCode": "0420",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 2,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0425.001",
+      "authorCode": "0425",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 534,
+      "idtLevels": [
+        "book",
+        "chapter",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0432.001",
+      "authorCode": "0432",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 43,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0442.002",
+      "authorCode": "0442",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 6,
+      "idtLevels": [
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0448.004",
+      "authorCode": "0448",
+      "workCode": "004",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 36,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0448.005",
+      "authorCode": "0448",
+      "workCode": "005",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 6,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0448.006",
+      "authorCode": "0448",
+      "workCode": "006",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 11,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0448.007",
+      "authorCode": "0448",
+      "workCode": "007",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 53,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0448.008",
+      "authorCode": "0448",
+      "workCode": "008",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 41,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0450.001",
+      "authorCode": "0450",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 4,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0451.001",
+      "authorCode": "0451",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 25,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0452.002",
+      "authorCode": "0452",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 9,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0456.001",
+      "authorCode": "0456",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 29,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0466.001",
+      "authorCode": "0466",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 2,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0474.061",
+      "authorCode": "0474",
+      "workCode": "061",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 40,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0474.066",
+      "authorCode": "0474",
+      "workCode": "066",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 34,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0474.067",
+      "authorCode": "0474",
+      "workCode": "067",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 4,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0474.068",
+      "authorCode": "0474",
+      "workCode": "068",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 636,
+      "idtLevels": [
+        "oration",
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0474.069",
+      "authorCode": "0474",
+      "workCode": "069",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 60,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0474.070",
+      "authorCode": "0474",
+      "workCode": "070",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 125,
+      "idtLevels": [
+        "work",
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0474.073",
+      "authorCode": "0474",
+      "workCode": "073",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 4631,
+      "idtLevels": [
+        "book",
+        "section",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0478.002",
+      "authorCode": "0478",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 21,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0484.001",
+      "authorCode": "0484",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 35,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0484.002",
+      "authorCode": "0484",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 65,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0486.001",
+      "authorCode": "0486",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 24,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0488.001",
+      "authorCode": "0488",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 11,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0492.001",
+      "authorCode": "0492",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 7,
+      "idtLevels": [
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0494.001",
+      "authorCode": "0494",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 8,
+      "idtLevels": [
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0496.001",
+      "authorCode": "0496",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 15,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0502.001",
+      "authorCode": "0502",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 16,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0514.001",
+      "authorCode": "0514",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 5,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0515.001",
+      "authorCode": "0515",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 13,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0518.001",
+      "authorCode": "0518",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 6,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0522.001",
+      "authorCode": "0522",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 78,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0524.001",
+      "authorCode": "0524",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 2,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0527.001",
+      "authorCode": "0527",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 6,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0528.001",
+      "authorCode": "0528",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 18,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0530.002",
+      "authorCode": "0530",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 23,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0532.001",
+      "authorCode": "0532",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 1,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0533.001",
+      "authorCode": "0533",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 101,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0533.002",
+      "authorCode": "0533",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 2,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0534.001",
+      "authorCode": "0534",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 12,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0538.001",
+      "authorCode": "0538",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 107,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0540.001",
+      "authorCode": "0540",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 10,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0546.001",
+      "authorCode": "0546",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 4,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0552.001",
+      "authorCode": "0552",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 11,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0552.002",
+      "authorCode": "0552",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 4,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0556.001",
+      "authorCode": "0556",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 14,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0558.001",
+      "authorCode": "0558",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 22,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0562.001",
+      "authorCode": "0562",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 7,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0564.001",
+      "authorCode": "0564",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 18,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0568.001",
+      "authorCode": "0568",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 31,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0574.001",
+      "authorCode": "0574",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 2,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0576.001",
+      "authorCode": "0576",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 5,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0576.002",
+      "authorCode": "0576",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 44,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0586.001",
+      "authorCode": "0586",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 8,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0587.001",
+      "authorCode": "0587",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 5,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0590.001",
+      "authorCode": "0590",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 134,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0591.001",
+      "authorCode": "0591",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 5,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0592.001",
+      "authorCode": "0592",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 158,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0596.001",
+      "authorCode": "0596",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 4,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0600.002",
+      "authorCode": "0600",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 4,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0616.001",
+      "authorCode": "0616",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 3,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0616.002",
+      "authorCode": "0616",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 1,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0618.001",
+      "authorCode": "0618",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 267,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0622.001",
+      "authorCode": "0622",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 734,
+      "idtLevels": [
+        "letter",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0624.001",
+      "authorCode": "0624",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 175,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0628.001",
+      "authorCode": "0628",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 18,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0630.001",
+      "authorCode": "0630",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 17,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0631.003",
+      "authorCode": "0631",
+      "workCode": "003",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 844,
+      "idtLevels": [
+        "book",
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0634.001",
+      "authorCode": "0634",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 5,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0634.002",
+      "authorCode": "0634",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 13,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0636.001",
+      "authorCode": "0636",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 2,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0638.002",
+      "authorCode": "0638",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 28,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0640.001",
+      "authorCode": "0640",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 8,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0642.001",
+      "authorCode": "0642",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 2,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0644.001",
+      "authorCode": "0644",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 1,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0646.001",
+      "authorCode": "0646",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 203,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0646.002",
+      "authorCode": "0646",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 12,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0648.001",
+      "authorCode": "0648",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 3,
+      "idtLevels": [
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0650.001",
+      "authorCode": "0650",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 22,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0652.001",
+      "authorCode": "0652",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 10,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0656.002",
+      "authorCode": "0656",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 40,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0658.001",
+      "authorCode": "0658",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 14,
+      "idtLevels": [
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0661.001",
+      "authorCode": "0661",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 5,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0662.001",
+      "authorCode": "0662",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 141,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0664.001",
+      "authorCode": "0664",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 22,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0670.001",
+      "authorCode": "0670",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 17,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0670.002",
+      "authorCode": "0670",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 1,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0676.001",
+      "authorCode": "0676",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 24,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0678.001",
+      "authorCode": "0678",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 6,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0680.001",
+      "authorCode": "0680",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 21,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0682.001",
+      "authorCode": "0682",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 17,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0682.002",
+      "authorCode": "0682",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 12,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0684.001",
+      "authorCode": "0684",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 4283,
+      "idtLevels": [
+        "book",
+        "chapter",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0684.002",
+      "authorCode": "0684",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 4716,
+      "idtLevels": [
+        "book",
+        "chapter",
+        "section",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0684.003",
+      "authorCode": "0684",
+      "workCode": "003",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 219,
+      "idtLevels": [
+        "book",
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0684.005",
+      "authorCode": "0684",
+      "workCode": "005",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 3,
+      "idtLevels": [
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0684.006",
+      "authorCode": "0684",
+      "workCode": "006",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 28,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0684.008",
+      "authorCode": "0684",
+      "workCode": "008",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 2,
+      "idtLevels": [
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0684.010",
+      "authorCode": "0684",
+      "workCode": "010",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 23,
+      "idtLevels": [
+        "book",
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0684.012",
+      "authorCode": "0684",
+      "workCode": "012",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 25,
+      "idtLevels": [
+        "letter",
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0684.013",
+      "authorCode": "0684",
+      "workCode": "013",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 6,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0684.014",
+      "authorCode": "0684",
+      "workCode": "014",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 80,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0684.015",
+      "authorCode": "0684",
+      "workCode": "015",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 53,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0684.016",
+      "authorCode": "0684",
+      "workCode": "016",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 32,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0684.017",
+      "authorCode": "0684",
+      "workCode": "017",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 170,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0686.001",
+      "authorCode": "0686",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 56,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0694.001",
+      "authorCode": "0694",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 1,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0703.001",
+      "authorCode": "0703",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 2,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0709.001",
+      "authorCode": "0709",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 21,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0721.001",
+      "authorCode": "0721",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 14,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0724.001",
+      "authorCode": "0724",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 48,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0727.001",
+      "authorCode": "0727",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 17,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0800.001",
+      "authorCode": "0800",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 23,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0803.001",
+      "authorCode": "0803",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 393,
+      "idtLevels": [
+        "page",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0803.002",
+      "authorCode": "0803",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 281,
+      "idtLevels": [
+        "page",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0803.003",
+      "authorCode": "0803",
+      "workCode": "003",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 666,
+      "idtLevels": [
+        "page",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0803.004",
+      "authorCode": "0803",
+      "workCode": "004",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 593,
+      "idtLevels": [
+        "page",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0803.005",
+      "authorCode": "0803",
+      "workCode": "005",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 325,
+      "idtLevels": [
+        "page",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0809.001",
+      "authorCode": "0809",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 12,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0812.001",
+      "authorCode": "0812",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 21,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0812.003",
+      "authorCode": "0812",
+      "workCode": "003",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 48,
+      "idtLevels": [
+        "page",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0812.004",
+      "authorCode": "0812",
+      "workCode": "004",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 51,
+      "idtLevels": [
+        "page",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0812.005",
+      "authorCode": "0812",
+      "workCode": "005",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 106,
+      "idtLevels": [
+        "page",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0812.006",
+      "authorCode": "0812",
+      "workCode": "006",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 4,
+      "idtLevels": [
+        "page",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0812.007",
+      "authorCode": "0812",
+      "workCode": "007",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 3,
+      "idtLevels": [
+        "page",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0815.001",
+      "authorCode": "0815",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 16,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0824.001",
+      "authorCode": "0824",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 18,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0836.001",
+      "authorCode": "0836",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 31,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0836.003",
+      "authorCode": "0836",
+      "workCode": "003",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 5,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0842.001",
+      "authorCode": "0842",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 5,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0845.001",
+      "authorCode": "0845",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 870,
+      "idtLevels": [
+        "chapter",
+        "section",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0851.001",
+      "authorCode": "0851",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 44,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0854.001",
+      "authorCode": "0854",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 1,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0863.001",
+      "authorCode": "0863",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 2,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0866.001",
+      "authorCode": "0866",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 21,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0869.001",
+      "authorCode": "0869",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 6,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0869.002",
+      "authorCode": "0869",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 57,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0875.001",
+      "authorCode": "0875",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 3,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0878.001",
+      "authorCode": "0878",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 2,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0881.003",
+      "authorCode": "0881",
+      "workCode": "003",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 18,
+      "idtLevels": [
+        "poem",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0884.001",
+      "authorCode": "0884",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 8,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0890.001",
+      "authorCode": "0890",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 1084,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0905.002",
+      "authorCode": "0905",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 59,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0908.001",
+      "authorCode": "0908",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 1,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0917.002",
+      "authorCode": "0917",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 23,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0920.001",
+      "authorCode": "0920",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 4,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0923.001",
+      "authorCode": "0923",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 28,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0932.002",
+      "authorCode": "0932",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 4,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0938.001",
+      "authorCode": "0938",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 7,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0944.001",
+      "authorCode": "0944",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 15,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0959.011",
+      "authorCode": "0959",
+      "workCode": "011",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 3,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0959.012",
+      "authorCode": "0959",
+      "workCode": "012",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 18,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0963.002",
+      "authorCode": "0963",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 594,
+      "idtLevels": [
+        "page",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0981.001",
+      "authorCode": "0981",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 1,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0981.004",
+      "authorCode": "0981",
+      "workCode": "004",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 9,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0981.005",
+      "authorCode": "0981",
+      "workCode": "005",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 19,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0987.001",
+      "authorCode": "0987",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 14,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0987.002",
+      "authorCode": "0987",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 2,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0990.001",
+      "authorCode": "0990",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 21,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0993.001",
+      "authorCode": "0993",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 35,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat0996.003",
+      "authorCode": "0996",
+      "workCode": "003",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 206,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1000.001",
+      "authorCode": "1000",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 3,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1005.001",
+      "authorCode": "1005",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 5,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1014.002",
+      "authorCode": "1014",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 2398,
+      "idtLevels": [
+        "book",
+        "chapter",
+        "section",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1017.016",
+      "authorCode": "1017",
+      "workCode": "016",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 7143,
+      "idtLevels": [
+        "book",
+        "chapter",
+        "section",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1017.018",
+      "authorCode": "1017",
+      "workCode": "018",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 9,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1023.001",
+      "authorCode": "1023",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 2,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1029.001",
+      "authorCode": "1029",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 2,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1032.001",
+      "authorCode": "1032",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 4,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1041.001",
+      "authorCode": "1041",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 270,
+      "idtLevels": [
+        "sententia",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1047.001",
+      "authorCode": "1047",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 39,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1050.001",
+      "authorCode": "1050",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 2,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1103.001",
+      "authorCode": "1103",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 709,
+      "idtLevels": [
+        "poem",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1203.001",
+      "authorCode": "1203",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 14,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1209.001",
+      "authorCode": "1209",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 11,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1212.006",
+      "authorCode": "1212",
+      "workCode": "006",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 40,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1218.001",
+      "authorCode": "1218",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 8,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1224.001",
+      "authorCode": "1224",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 1,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1227.001",
+      "authorCode": "1227",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 314,
+      "idtLevels": [
+        "page",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1229.001",
+      "authorCode": "1229",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 299,
+      "idtLevels": [
+        "page",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1229.002",
+      "authorCode": "1229",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 85,
+      "idtLevels": [
+        "page",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1234.001",
+      "authorCode": "1234",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 22,
+      "idtLevels": [
+        "argument",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1234.002",
+      "authorCode": "1234",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 10,
+      "idtLevels": [
+        "argument",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1234.003",
+      "authorCode": "1234",
+      "workCode": "003",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 27,
+      "idtLevels": [
+        "argument",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1234.004",
+      "authorCode": "1234",
+      "workCode": "004",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 11,
+      "idtLevels": [
+        "argument",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1234.005",
+      "authorCode": "1234",
+      "workCode": "005",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 8,
+      "idtLevels": [
+        "argument",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1234.006",
+      "authorCode": "1234",
+      "workCode": "006",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 13,
+      "idtLevels": [
+        "argument",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1234.007",
+      "authorCode": "1234",
+      "workCode": "007",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 10,
+      "idtLevels": [
+        "argument",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1234.008",
+      "authorCode": "1234",
+      "workCode": "008",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 10,
+      "idtLevels": [
+        "argument",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1234.009",
+      "authorCode": "1234",
+      "workCode": "009",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 12,
+      "idtLevels": [
+        "argument",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1234.010",
+      "authorCode": "1234",
+      "workCode": "010",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 26,
+      "idtLevels": [
+        "argument",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1234.011",
+      "authorCode": "1234",
+      "workCode": "011",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 32,
+      "idtLevels": [
+        "argument",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1234.012",
+      "authorCode": "1234",
+      "workCode": "012",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 13,
+      "idtLevels": [
+        "argument",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1234.013",
+      "authorCode": "1234",
+      "workCode": "013",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 21,
+      "idtLevels": [
+        "argument",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1234.014",
+      "authorCode": "1234",
+      "workCode": "014",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 10,
+      "idtLevels": [
+        "argument",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1234.015",
+      "authorCode": "1234",
+      "workCode": "015",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 29,
+      "idtLevels": [
+        "argument",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1234.016",
+      "authorCode": "1234",
+      "workCode": "016",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 8,
+      "idtLevels": [
+        "argument",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1234.017",
+      "authorCode": "1234",
+      "workCode": "017",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 30,
+      "idtLevels": [
+        "argument",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1234.018",
+      "authorCode": "1234",
+      "workCode": "018",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 11,
+      "idtLevels": [
+        "argument",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1234.019",
+      "authorCode": "1234",
+      "workCode": "019",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 13,
+      "idtLevels": [
+        "argument",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1236.001",
+      "authorCode": "1236",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 6701,
+      "idtLevels": [
+        "page",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1242.004",
+      "authorCode": "1242",
+      "workCode": "004",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 4,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1248.017",
+      "authorCode": "1248",
+      "workCode": "017",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 1,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1260.001",
+      "authorCode": "1260",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 10,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1279.001",
+      "authorCode": "1279",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 19,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1285.001",
+      "authorCode": "1285",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 356,
+      "idtLevels": [
+        "chapter",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1291.001",
+      "authorCode": "1291",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 6,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1318.003",
+      "authorCode": "1318",
+      "workCode": "003",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 21,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1327.001",
+      "authorCode": "1327",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 21,
+      "idtLevels": [
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1336.001",
+      "authorCode": "1336",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 2,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1339.001",
+      "authorCode": "1339",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 43,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1348.001",
+      "authorCode": "1348",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 10311,
+      "idtLevels": [
+        "life",
+        "chapter",
+        "section",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1348.002",
+      "authorCode": "1348",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 220,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1348.003",
+      "authorCode": "1348",
+      "workCode": "003",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 12,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1348.005",
+      "authorCode": "1348",
+      "workCode": "005",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 334,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1348.006",
+      "authorCode": "1348",
+      "workCode": "006",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 88,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1357.002",
+      "authorCode": "1357",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 2,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1363.001",
+      "authorCode": "1363",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 108,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1363.002",
+      "authorCode": "1363",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 176,
+      "idtLevels": [
+        "page",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1370.001",
+      "authorCode": "1370",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 327,
+      "idtLevels": [
+        "page",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1370.002",
+      "authorCode": "1370",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 82,
+      "idtLevels": [
+        "page",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1370.003",
+      "authorCode": "1370",
+      "workCode": "003",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 24,
+      "idtLevels": [
+        "page",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1370.004",
+      "authorCode": "1370",
+      "workCode": "004",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 7,
+      "idtLevels": [
+        "page",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1374.001",
+      "authorCode": "1374",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 749,
+      "idtLevels": [
+        "page",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1377.001",
+      "authorCode": "1377",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 53,
+      "idtLevels": [
+        "page",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1377.002",
+      "authorCode": "1377",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 21,
+      "idtLevels": [
+        "page",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1377.003",
+      "authorCode": "1377",
+      "workCode": "003",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 10,
+      "idtLevels": [
+        "page",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1377.004",
+      "authorCode": "1377",
+      "workCode": "004",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 170,
+      "idtLevels": [
+        "page",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1377.005",
+      "authorCode": "1377",
+      "workCode": "005",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 120,
+      "idtLevels": [
+        "page",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1377.006",
+      "authorCode": "1377",
+      "workCode": "006",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 62,
+      "idtLevels": [
+        "page",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1377.007",
+      "authorCode": "1377",
+      "workCode": "007",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 69,
+      "idtLevels": [
+        "page",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1377.008",
+      "authorCode": "1377",
+      "workCode": "008",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 15,
+      "idtLevels": [
+        "page",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1380.001",
+      "authorCode": "1380",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 873,
+      "idtLevels": [
+        "chapter",
+        "page",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1512.001",
+      "authorCode": "1512",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 4619,
+      "idtLevels": [
+        "book",
+        "ode",
+        "lemma",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1512.002",
+      "authorCode": "1512",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 486,
+      "idtLevels": [
+        "lemma",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1512.003",
+      "authorCode": "1512",
+      "workCode": "003",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 121,
+      "idtLevels": [
+        "lemma",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1512.004",
+      "authorCode": "1512",
+      "workCode": "004",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 1128,
+      "idtLevels": [
+        "epode",
+        "lemma",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1512.005",
+      "authorCode": "1512",
+      "workCode": "005",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 2748,
+      "idtLevels": [
+        "book",
+        "poem",
+        "lemma",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1512.006",
+      "authorCode": "1512",
+      "workCode": "006",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 2566,
+      "idtLevels": [
+        "book",
+        "poem",
+        "lemma",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1512.007",
+      "authorCode": "1512",
+      "workCode": "007",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 32,
+      "idtLevels": [
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1515.001",
+      "authorCode": "1515",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 1174,
+      "idtLevels": [
+        "chapter",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1515.002",
+      "authorCode": "1515",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 65,
+      "idtLevels": [
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1518.001",
+      "authorCode": "1518",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 2988,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1604.001",
+      "authorCode": "1604",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 7,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1672.001",
+      "authorCode": "1672",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 92,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat1908.001",
+      "authorCode": "1908",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 1,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat2000.001",
+      "authorCode": "2000",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 3,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat2002.001",
+      "authorCode": "2002",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 4,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat2002.002",
+      "authorCode": "2002",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 3,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat2028.001",
+      "authorCode": "2028",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 58,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat2097.001",
+      "authorCode": "2097",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 4,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat2123.003",
+      "authorCode": "2123",
+      "workCode": "003",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 6,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat2300.001",
+      "authorCode": "2300",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 8,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat2301.001",
+      "authorCode": "2301",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 30,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat2302.001",
+      "authorCode": "2302",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 35,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat2305.001",
+      "authorCode": "2305",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 7,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat2335.001",
+      "authorCode": "2335",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 386,
+      "idtLevels": [
+        "page",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat2349.001",
+      "authorCode": "2349",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 326,
+      "idtLevels": [
+        "page",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat2349.002",
+      "authorCode": "2349",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 1553,
+      "idtLevels": [
+        "page",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat2349.003",
+      "authorCode": "2349",
+      "workCode": "003",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 171,
+      "idtLevels": [
+        "page",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat2349.004",
+      "authorCode": "2349",
+      "workCode": "004",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 145,
+      "idtLevels": [
+        "page",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat2349.005",
+      "authorCode": "2349",
+      "workCode": "005",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 34548,
+      "idtLevels": [
+        "book",
+        "verse",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat2349.006",
+      "authorCode": "2349",
+      "workCode": "006",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 3381,
+      "idtLevels": [
+        "poem",
+        "verse",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat2349.007",
+      "authorCode": "2349",
+      "workCode": "007",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 6410,
+      "idtLevels": [
+        "book",
+        "verse",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat2434.001",
+      "authorCode": "2434",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 4,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat2456.001",
+      "authorCode": "2456",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 14,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat2468.001",
+      "authorCode": "2468",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 4,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9221.001",
+      "authorCode": "9221",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 5,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9254.001",
+      "authorCode": "9254",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 4,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9500.001",
+      "authorCode": "9500",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 40,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9500.002",
+      "authorCode": "9500",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 3,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9500.003",
+      "authorCode": "9500",
+      "workCode": "003",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 2,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9500.004",
+      "authorCode": "9500",
+      "workCode": "004",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 3,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9500.005",
+      "authorCode": "9500",
+      "workCode": "005",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 2,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9500.006",
+      "authorCode": "9500",
+      "workCode": "006",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 2,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9500.007",
+      "authorCode": "9500",
+      "workCode": "007",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 2,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9500.008",
+      "authorCode": "9500",
+      "workCode": "008",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 2,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9500.009",
+      "authorCode": "9500",
+      "workCode": "009",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 6,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9500.010",
+      "authorCode": "9500",
+      "workCode": "010",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 18,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9500.011",
+      "authorCode": "9500",
+      "workCode": "011",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 4,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9500.012",
+      "authorCode": "9500",
+      "workCode": "012",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 5,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9500.013",
+      "authorCode": "9500",
+      "workCode": "013",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 5,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9500.014",
+      "authorCode": "9500",
+      "workCode": "014",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 2,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9500.015",
+      "authorCode": "9500",
+      "workCode": "015",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 2,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9500.016",
+      "authorCode": "9500",
+      "workCode": "016",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 23,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9500.017",
+      "authorCode": "9500",
+      "workCode": "017",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 15,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9500.018",
+      "authorCode": "9500",
+      "workCode": "018",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 11,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9500.019",
+      "authorCode": "9500",
+      "workCode": "019",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 2,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9500.020",
+      "authorCode": "9500",
+      "workCode": "020",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 5,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9500.021",
+      "authorCode": "9500",
+      "workCode": "021",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 4,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9500.022",
+      "authorCode": "9500",
+      "workCode": "022",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 17,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9500.023",
+      "authorCode": "9500",
+      "workCode": "023",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 3,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9500.024",
+      "authorCode": "9500",
+      "workCode": "024",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 3,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9500.025",
+      "authorCode": "9500",
+      "workCode": "025",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 14,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9500.026",
+      "authorCode": "9500",
+      "workCode": "026",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 9,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9500.027",
+      "authorCode": "9500",
+      "workCode": "027",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 8,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9500.028",
+      "authorCode": "9500",
+      "workCode": "028",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 18,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9500.029",
+      "authorCode": "9500",
+      "workCode": "029",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 3,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9500.030",
+      "authorCode": "9500",
+      "workCode": "030",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 77,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9500.031",
+      "authorCode": "9500",
+      "workCode": "031",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 9,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9500.032",
+      "authorCode": "9500",
+      "workCode": "032",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 2,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9500.033",
+      "authorCode": "9500",
+      "workCode": "033",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 3,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9500.034",
+      "authorCode": "9500",
+      "workCode": "034",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 3,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9500.035",
+      "authorCode": "9500",
+      "workCode": "035",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 4,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9500.036",
+      "authorCode": "9500",
+      "workCode": "036",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 5,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9500.037",
+      "authorCode": "9500",
+      "workCode": "037",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 31,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9500.039",
+      "authorCode": "9500",
+      "workCode": "039",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 28,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9500.040",
+      "authorCode": "9500",
+      "workCode": "040",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 56,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9500.041",
+      "authorCode": "9500",
+      "workCode": "041",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 13,
+      "idtLevels": [
+        "fragment",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9505.001",
+      "authorCode": "9505",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 3,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9505.002",
+      "authorCode": "9505",
+      "workCode": "002",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 12,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9505.003",
+      "authorCode": "9505",
+      "workCode": "003",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 108,
+      "idtLevels": [
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9505.004",
+      "authorCode": "9505",
+      "workCode": "004",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 287,
+      "idtLevels": [
+        "section",
+        "verse"
+      ]
+    },
+    {
+      "workId": "phi-json-lat9510.001",
+      "authorCode": "9510",
+      "workCode": "001",
+      "pdStatus": "PD_STRICT",
+      "lineCount": 19,
+      "idtLevels": [
+        "fragment",
+        "line"
+      ]
+    }
+  ]
+}
