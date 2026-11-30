@@ -1,0 +1,6 @@
+# Intermediate raw Beta Code dumps extracted locally from a PHI 5.3 CD-ROM.
+# Not redistributed in this repository; see README.md and checksums/raw_sha256.txt.
+raw/
+
+__pycache__/
+*.py[cod]
